@@ -17,7 +17,7 @@ const graph = await listen(4901, (req, res, b) => { sent.push(JSON.parse(b)); re
 const taskMgr = await listen(4902, (req, res, b) => { forwarded.push({ body: b, sig: req.headers['x-hub-signature-256'] }); res.end('ok'); });
 // minimal fake of Supabase PostgREST for the calls the bot makes
 const supa = await listen(4903, (req, res, b) => {
-  assert.equal(req.headers.apikey, 'svc');
+  assert.equal(req.headers.apikey, 'sb_secret_svc'); assert.equal(req.headers.authorization, undefined);
   const u = new URL(req.url, 'http://x');
   const table = u.pathname.replace('/rest/v1/', '');
   const send = (o) => { res.setHeader('content-type', 'application/json'); res.end(o === undefined ? '' : JSON.stringify(o)); };
@@ -45,7 +45,7 @@ Object.assign(process.env, {
   VERIFY_TOKEN: 'vt', WA_TOKEN: 't', PHONE_NUMBER_ID: '111', APP_SECRET: 'secret',
   GRAPH_BASE: 'http://127.0.0.1:4901', PUBLIC_BASE_URL: 'https://expo.example.com',
   FORWARD_URL: 'http://127.0.0.1:4902/webhook', STAFF_NUMBERS: '919000000001', ADMIN_KEY: 'k',
-  SUPABASE_URL: 'http://127.0.0.1:4903', SUPABASE_SERVICE_ROLE_KEY: 'svc',
+  SUPABASE_URL: 'http://127.0.0.1:4903', SUPABASE_SERVICE_ROLE_KEY: 'sb_secret_svc',
 });
 
 const webhook = await import('../api/webhook.js');

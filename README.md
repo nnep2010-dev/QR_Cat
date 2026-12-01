@@ -33,7 +33,7 @@ No npm packages are needed.
 2. **Vercel:** push this folder to a new GitHub repo → Vercel → Add New Project → import it.
    Framework preset: **Other**. Add the environment variables from `.env.example`, then deploy.
    - The WhatsApp token, Phone Number ID and App Secret are the same ones in the task manager's Vercel settings.
-   - The Supabase URL and service role key are in Supabase → Project Settings → API.
+   - SUPABASE_URL: Supabase → Project Settings → Data API → Project URL. SUPABASE_SERVICE_ROLE_KEY: Project Settings → API Keys → Secret keys (`sb_secret_…`).
 3. **Check it:** open `https://<project>.vercel.app/files/catalogue.pdf`. The PDF should open.
 4. **Copy the task manager's current webhook URL** from Meta Developers → your app → WhatsApp →
    Configuration into `FORWARD_URL` in Vercel, then redeploy.
