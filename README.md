@@ -66,3 +66,16 @@ Put the task manager's webhook URL back on 9943991015.
 ## Notes
 - Visitors see the business name and photo set on 9943991015, so set them to **N N Engineering Products** and the NNEP logo.
 - If a staff member's number is in `STAFF_NUMBERS`, they never get the exhibition flow (unless they're also in `TEST_NUMBERS`).
+
+## Machine lists from the Commodity Process Library
+The product and machine questions are built from `data/commodity-process-library.json`.
+- Product groups (max 10) are set in `lib/flow.js` → `groups`. Each library commodity goes to the
+  group that lists its name, otherwise the group matching its **Group** field, otherwise "Others".
+- Machines for a commodity = the machine steps of its processes (elevators/conveyors hidden,
+  names tidied, e.g. "3 IN 1 (ADG)" → "3-in-1 Cleaner"), plus Dryer, Elevator / Conveyor,
+  Complete cleaning plant and Not sure – advise me.
+- A commodity with no process yet (e.g. Carbon) shows the standard list: Destoner, Grader, Aspirator + the four above.
+
+**To update:** open the Commodity Process Library → **Export backup** → upload the downloaded
+`commodity-process-library.json` into this repo's `data/` folder (replace the old one) → Commit.
+Vercel redeploys and the bot uses the new lists.

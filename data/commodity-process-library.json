@@ -1,0 +1,1234 @@
+{
+ "exportedAt": "2026-12-07T10:00:00Z",
+ "note": "Machine steps only. Replace with the Export backup file from the Commodity Process Library.",
+ "commodities": [
+  {
+   "id": "ajwain-6axr",
+   "name": "Ajwain",
+   "category": "Spices"
+  },
+  {
+   "id": "animal-feed-ig4g",
+   "name": "Animal Feed",
+   "category": "Feed for animals"
+  },
+  {
+   "id": "areca-nut-v8j6",
+   "name": "Areca Nut (Broken pieces only)",
+   "category": "Nuts and Beans"
+  },
+  {
+   "id": "beads-kilinjal-z8fe",
+   "name": "Beads/Kilinjal",
+   "category": "Beads"
+  },
+  {
+   "id": "bengal-gram-kabul-channa-48il",
+   "name": "Bengal Gram / Kabul channa",
+   "category": "Pulses"
+  },
+  {
+   "id": "big-cumin-seeds-bo3q",
+   "name": "Big Cumin seeds",
+   "category": "Seeds"
+  },
+  {
+   "id": "bio-waste-j2d3",
+   "name": "Bio waste",
+   "category": "Waste"
+  },
+  {
+   "id": "cardamom-cwzw",
+   "name": "Cardamom",
+   "category": "Spices"
+  },
+  {
+   "id": "cardamom-seeds-rdq6",
+   "name": "Cardamom seeds",
+   "category": "Seeds"
+  },
+  {
+   "id": "cashewnut-gc9c",
+   "name": "Cashewnut",
+   "category": "Nuts and Beans"
+  },
+  {
+   "id": "channa-dal-fpi9",
+   "name": "Channa Dal",
+   "category": "Pulses"
+  },
+  {
+   "id": "chia-seeds-f163",
+   "name": "Chia Seeds",
+   "category": "Seeds"
+  },
+  {
+   "id": "chicken-feed-55rp",
+   "name": "Chicken Feed",
+   "category": "Feed for animals"
+  },
+  {
+   "id": "clove-5xy5",
+   "name": "Clove",
+   "category": "Spices"
+  },
+  {
+   "id": "cocoa-bean-vp8n",
+   "name": "Cocoa Bean",
+   "category": "Nuts and Beans"
+  },
+  {
+   "id": "coffee-btni",
+   "name": "Coffee",
+   "category": "Nuts and Beans"
+  },
+  {
+   "id": "coin-5xpq",
+   "name": "Coin",
+   "category": "Coins"
+  },
+  {
+   "id": "coir-ggnf",
+   "name": "Coir",
+   "category": "Coir"
+  },
+  {
+   "id": "coriander-seeds-vdh1",
+   "name": "Coriander seeds",
+   "category": "Seeds"
+  },
+  {
+   "id": "corn-yw7p",
+   "name": "Corn",
+   "category": "Grains"
+  },
+  {
+   "id": "cucumber-seeds-sa86",
+   "name": "Cucumber Seeds",
+   "category": "Seeds"
+  },
+  {
+   "id": "cumin-seeds-bgwd",
+   "name": "Cumin seeds",
+   "category": "Seeds"
+  },
+  {
+   "id": "fenugreek-seeds-iys2",
+   "name": "Fenugreek Seeds",
+   "category": "Seeds"
+  },
+  {
+   "id": "fried-gram-aaa9",
+   "name": "Fried Gram",
+   "category": "Pulses"
+  },
+  {
+   "id": "green-gram-aatm",
+   "name": "Green Gram",
+   "category": "Pulses"
+  },
+  {
+   "id": "green-peas-qgvc",
+   "name": "Green Peas",
+   "category": "Pulses"
+  },
+  {
+   "id": "groundnut-rnco",
+   "name": "Groundnut",
+   "category": "Nuts and Beans"
+  },
+  {
+   "id": "herbal-dried-leaves-gsbb",
+   "name": "Herbal Dried Leaves",
+   "category": "Dried Leaves"
+  },
+  {
+   "id": "jatropha-bpqb",
+   "name": "Jatropha",
+   "category": "Nuts and Beans"
+  },
+  {
+   "id": "kadukkai-2p3v",
+   "name": "kadukkai",
+   "category": "Nuts and Beans"
+  },
+  {
+   "id": "kambu-on3c",
+   "name": "Kambu",
+   "category": "Millets"
+  },
+  {
+   "id": "kusumba-seeds-gusbi-i9ix",
+   "name": "Kusumba Seeds/Gusbi",
+   "category": "Seeds"
+  },
+  {
+   "id": "maize-va2a",
+   "name": "Maize",
+   "category": "Grains"
+  },
+  {
+   "id": "moong-dal-cqq8",
+   "name": "Moong Dal",
+   "category": "Pulses"
+  },
+  {
+   "id": "mustard-seeds-g1mv",
+   "name": "Mustard Seeds",
+   "category": "Seeds"
+  },
+  {
+   "id": "nari-paruppu-0s0z",
+   "name": "Nari Paruppu",
+   "category": "Pulses"
+  },
+  {
+   "id": "neem",
+   "name": "Neem",
+   "category": "Neem seed & neem kernel"
+  },
+  {
+   "id": "paddy-bo8f",
+   "name": "Paddy",
+   "category": "Grains"
+  },
+  {
+   "id": "pepper",
+   "name": "Pepper",
+   "category": "Spices"
+  },
+  {
+   "id": "pvc-9qfz",
+   "name": "PVC",
+   "category": ""
+  },
+  {
+   "id": "ragi-fmlf",
+   "name": "Ragi",
+   "category": "Grains"
+  },
+  {
+   "id": "rice-yogh",
+   "name": "Rice",
+   "category": "Grains"
+  },
+  {
+   "id": "safflower-seeds-3wgc",
+   "name": "Safflower Seeds",
+   "category": "Seeds"
+  },
+  {
+   "id": "sago-ee8u",
+   "name": "Sago",
+   "category": "Grains"
+  },
+  {
+   "id": "samai-n0cp",
+   "name": "Samai",
+   "category": "Millets"
+  },
+  {
+   "id": "sesame-seeds-atc0",
+   "name": "Sesame seeds",
+   "category": "Seeds"
+  },
+  {
+   "id": "solam-glb1",
+   "name": "Solam",
+   "category": "Millets"
+  },
+  {
+   "id": "sunflower-seeds-tjsr",
+   "name": "Sunflower seeds",
+   "category": "Seeds"
+  },
+  {
+   "id": "tarmarind-seeds-wxtu",
+   "name": "Tarmarind Seeds",
+   "category": "Seeds"
+  },
+  {
+   "id": "thinai-vhhg",
+   "name": "Thinai",
+   "category": "Millets"
+  },
+  {
+   "id": "toor-dhal-b22z",
+   "name": "Toor Dhal",
+   "category": "Pulses"
+  },
+  {
+   "id": "turmeric-k2ik",
+   "name": "Turmeric",
+   "category": "Spices"
+  },
+  {
+   "id": "urad-dal-9m7o",
+   "name": "Urad Dal",
+   "category": "Pulses"
+  },
+  {
+   "id": "wheat-6kyh",
+   "name": "Wheat",
+   "category": "Grains"
+  }
+ ],
+ "processes": [
+  {
+   "id": "after-polishing-bxmn",
+   "commodityId": "thinai-vhhg",
+   "order": 2,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "DESTONER WITH HOPPER"
+    }
+   ]
+  },
+  {
+   "id": "after-polishing-wu43",
+   "commodityId": "ragi-fmlf",
+   "order": 2,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "ASPIRATOR WITH GRADER"
+    }
+   ]
+  },
+  {
+   "id": "after-sortex-rnxz",
+   "commodityId": "fried-gram-aaa9",
+   "order": 2,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "GRADER"
+    }
+   ]
+  },
+  {
+   "id": "after-threashing-6thz",
+   "commodityId": "sunflower-seeds-tjsr",
+   "order": 2,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "DESTONER WITH HOPPER"
+    }
+   ]
+  },
+  {
+   "id": "after-threashing-bztu",
+   "commodityId": "safflower-seeds-3wgc",
+   "order": 2,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "DESTONER WITH HOPPER"
+    }
+   ]
+  },
+  {
+   "id": "ajwain-cleaning-process-28hh",
+   "commodityId": "ajwain-6axr",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "Grader with Aspirator"
+    },
+    {
+     "kind": "machine",
+     "title": "Destoner"
+    }
+   ]
+  },
+  {
+   "id": "areca-nut-cleaning-process-99jc",
+   "commodityId": "areca-nut-v8j6",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "Grader with Aspirator"
+    },
+    {
+     "kind": "machine",
+     "title": "Destoner"
+    }
+   ]
+  },
+  {
+   "id": "bulk-wheat-cleaning-process-z5zw",
+   "commodityId": "wheat-6kyh",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "Grader with Aspirator"
+    },
+    {
+     "kind": "machine",
+     "title": "Destoner with hopper"
+    },
+    {
+     "kind": "machine",
+     "title": "Destoner with hopper"
+    }
+   ]
+  },
+  {
+   "id": "cleaning-8x8x",
+   "commodityId": "safflower-seeds-3wgc",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "NEW TYPE (AGD)"
+    }
+   ]
+  },
+  {
+   "id": "cleaning-and-stone-removing-kwn1",
+   "commodityId": "nari-paruppu-0s0z",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "BUCKET ELEVATOR"
+    },
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG)"
+    }
+   ]
+  },
+  {
+   "id": "cleaning-process-scsy",
+   "commodityId": "bengal-gram-kabul-channa-48il",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 in 1"
+    }
+   ]
+  },
+  {
+   "id": "cleaning-urad-dal-after-threashing-k57y",
+   "commodityId": "urad-dal-9m7o",
+   "order": 2,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "DESTONER"
+    }
+   ]
+  },
+  {
+   "id": "cleaning-zzaa",
+   "commodityId": "sago-ee8u",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG)"
+    }
+   ]
+  },
+  {
+   "id": "fine-dust-powder-and-stonen-removing-vedw",
+   "commodityId": "thinai-vhhg",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG)"
+    }
+   ]
+  },
+  {
+   "id": "for-small-units-buying-from-whole-sale-s-sod5",
+   "commodityId": "areca-nut-v8j6",
+   "order": 2,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 in 1"
+    }
+   ]
+  },
+  {
+   "id": "fried-gram-mara",
+   "commodityId": "fried-gram-aaa9",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "ASPIRATOR WITH GRADER"
+    },
+    {
+     "kind": "machine",
+     "title": "DESTONER WITH HOPPER"
+    }
+   ]
+  },
+  {
+   "id": "grading-6naj",
+   "commodityId": "coin-5xpq",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "GRADER WITH HOPPER"
+    }
+   ]
+  },
+  {
+   "id": "grading-cik9",
+   "commodityId": "beads-kilinjal-z8fe",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "GRADER WITH HOPPER"
+    }
+   ]
+  },
+  {
+   "id": "grading-from-pvc-pcvq",
+   "commodityId": "pvc-9qfz",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "GRADER WITH HOPPER"
+    }
+   ]
+  },
+  {
+   "id": "grading-izrq",
+   "commodityId": "cardamom-seeds-rdq6",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "GRADER WITH HOPPER"
+    }
+   ]
+  },
+  {
+   "id": "grading-oje5",
+   "commodityId": "cardamom-cwzw",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "GRADER WITH HOPPER"
+    }
+   ]
+  },
+  {
+   "id": "grading-r5sm",
+   "commodityId": "coffee-btni",
+   "order": 2,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "HOPPER WITH GRADER"
+    }
+   ]
+  },
+  {
+   "id": "grading-rk1c",
+   "commodityId": "cashewnut-gc9c",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "GRADER WITH HOPPER"
+    }
+   ]
+  },
+  {
+   "id": "grading-with-stone-removing-0n8y",
+   "commodityId": "coffee-btni",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "ASPIRATOR WITH DESTONER"
+    }
+   ]
+  },
+  {
+   "id": "green-gram-c8bb",
+   "commodityId": "green-gram-aatm",
+   "order": 2,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "DESTONER WITH HOPPER"
+    }
+   ]
+  },
+  {
+   "id": "husk-removing-cxmv",
+   "commodityId": "cucumber-seeds-sa86",
+   "order": 2,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "DESTONER WITH HOPPER"
+    }
+   ]
+  },
+  {
+   "id": "neem-cake-process",
+   "commodityId": "neem",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "Aspirator with grader"
+    },
+    {
+     "kind": "machine",
+     "title": "Destoner"
+    }
+   ]
+  },
+  {
+   "id": "neem-kernel-process",
+   "commodityId": "neem",
+   "order": 2,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "Aspirator with grader"
+    },
+    {
+     "kind": "machine",
+     "title": "Destoner"
+    },
+    {
+     "kind": "machine",
+     "title": "Pulveriser"
+    },
+    {
+     "kind": "machine",
+     "title": "Screw conveyor"
+    },
+    {
+     "kind": "machine",
+     "title": "Grader with aspirator"
+    },
+    {
+     "kind": "machine",
+     "title": "Destoner"
+    }
+   ]
+  },
+  {
+   "id": "paddy-cleaning-process-pp5f",
+   "commodityId": "paddy-bo8f",
+   "order": 2,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "Grader with Aspirator"
+    }
+   ]
+  },
+  {
+   "id": "paddy-pre-cleaner-3xyw",
+   "commodityId": "paddy-bo8f",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "Grader with Aspirator"
+    },
+    {
+     "kind": "machine",
+     "title": "Soaking Tank"
+    },
+    {
+     "kind": "machine",
+     "title": "Boiling Tank"
+    },
+    {
+     "kind": "machine",
+     "title": "Paddy Cart"
+    },
+    {
+     "kind": "machine",
+     "title": "Bed Cooler"
+    },
+    {
+     "kind": "machine",
+     "title": "Paddy Dryer"
+    }
+   ]
+  },
+  {
+   "id": "pepper-cleaning-grading",
+   "commodityId": "pepper",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "Classifier"
+    },
+    {
+     "kind": "machine",
+     "title": "Destoner"
+    },
+    {
+     "kind": "machine",
+     "title": "Double spiral separator"
+    }
+   ]
+  },
+  {
+   "id": "pepper-cleaning-grading-destoner-last",
+   "commodityId": "pepper",
+   "order": 2,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "Classifier"
+    },
+    {
+     "kind": "machine",
+     "title": "Double spiral separator"
+    },
+    {
+     "kind": "machine",
+     "title": "Destoner"
+    }
+   ]
+  },
+  {
+   "id": "removing-of-stone-powder-and-husk-o4uq",
+   "commodityId": "toor-dhal-b22z",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG)"
+    }
+   ]
+  },
+  {
+   "id": "selling-neem-kernel-commercially",
+   "commodityId": "neem",
+   "order": 3,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "Destoner"
+    },
+    {
+     "kind": "machine",
+     "title": "Destoner"
+    }
+   ]
+  },
+  {
+   "id": "skin-and-weight-less-particles-removing-3qln",
+   "commodityId": "cashewnut-gc9c",
+   "order": 2,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "DESTONER WITH ASPIRATOR"
+    }
+   ]
+  },
+  {
+   "id": "skin-removing-and-cleaning-2j08",
+   "commodityId": "corn-yw7p",
+   "order": 2,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "DESTONER WITH HOPPER"
+    }
+   ]
+  },
+  {
+   "id": "stick-and-weight-less-particles-removing-1exq",
+   "commodityId": "big-cumin-seeds-bo3q",
+   "order": 2,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "HOPPER WITH DESTONER"
+    }
+   ]
+  },
+  {
+   "id": "stick-and-weight-less-particles-removing-t1ch",
+   "commodityId": "cumin-seeds-bgwd",
+   "order": 2,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "DESTONER WITH HOPPER"
+    }
+   ]
+  },
+  {
+   "id": "ston-e-removing-and-fine-dust-removing-yarm",
+   "commodityId": "fenugreek-seeds-iys2",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG)"
+    }
+   ]
+  },
+  {
+   "id": "stone-and-fine-dust-removing-r1km",
+   "commodityId": "chia-seeds-f163",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG)"
+    }
+   ]
+  },
+  {
+   "id": "stone-and-fine-particles-removing-f5jj",
+   "commodityId": "channa-dal-fpi9",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG)"
+    }
+   ]
+  },
+  {
+   "id": "stone-and-fine-powder-removing-en0k",
+   "commodityId": "mustard-seeds-g1mv",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 IN 1(ADG)"
+    }
+   ]
+  },
+  {
+   "id": "stone-and-husk-removing-broken-rice-sepa-xvyb",
+   "commodityId": "rice-yogh",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG)"
+    }
+   ]
+  },
+  {
+   "id": "stone-dust-and-broken-dal-removing-d32w",
+   "commodityId": "moong-dal-cqq8",
+   "order": 2,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG)"
+    }
+   ]
+  },
+  {
+   "id": "stone-dust-and-fine-powder-cleaning-grad-81kk",
+   "commodityId": "kambu-on3c",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "BUCKET ELVATOR"
+    },
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG)"
+    }
+   ]
+  },
+  {
+   "id": "stone-dust-removing-and-grading-1gp6",
+   "commodityId": "jatropha-bpqb",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "BUCKET ELEVATOR"
+    },
+    {
+     "kind": "machine",
+     "title": "3 IN 1"
+    }
+   ]
+  },
+  {
+   "id": "stone-fine-dust-and-grading-1z1c",
+   "commodityId": "maize-va2a",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG)"
+    }
+   ]
+  },
+  {
+   "id": "stone-fine-dust-broken-dal-removing-4kr8",
+   "commodityId": "moong-dal-cqq8",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "BUCKET ELVATOR"
+    },
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (AGD)"
+    },
+    {
+     "kind": "machine",
+     "title": "DESTONER"
+    }
+   ]
+  },
+  {
+   "id": "stone-removing-73n6",
+   "commodityId": "tarmarind-seeds-wxtu",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG)"
+    }
+   ]
+  },
+  {
+   "id": "stone-removing-and-cleaning-8f0b",
+   "commodityId": "green-gram-aatm",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG)"
+    }
+   ]
+  },
+  {
+   "id": "stone-removing-and-cleaning-amu2",
+   "commodityId": "green-peas-qgvc",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG)"
+    }
+   ]
+  },
+  {
+   "id": "stone-removing-and-fine-dust-e51k",
+   "commodityId": "herbal-dried-leaves-gsbb",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "DESTONER WITH GRADER"
+    }
+   ]
+  },
+  {
+   "id": "stone-removing-and-fine-dust-from-whole--urlj",
+   "commodityId": "turmeric-k2ik",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "DESTONER (PPC)"
+    }
+   ]
+  },
+  {
+   "id": "stone-removing-and-garding-eajx",
+   "commodityId": "kadukkai-2p3v",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG)"
+    }
+   ]
+  },
+  {
+   "id": "stone-removing-and-skin-husk-removing-tdub",
+   "commodityId": "corn-yw7p",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG)"
+    }
+   ]
+  },
+  {
+   "id": "stone-removing-fine-dust-and-sand-with-g-nr8s",
+   "commodityId": "sunflower-seeds-tjsr",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG)"
+    }
+   ]
+  },
+  {
+   "id": "stone-removing-from-broken-turmeric-iblm",
+   "commodityId": "turmeric-k2ik",
+   "order": 2,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "ASPIRATOR WITH DESTONER (PPC)"
+    }
+   ]
+  },
+  {
+   "id": "stone-removing-mo7k",
+   "commodityId": "cardamom-seeds-rdq6",
+   "order": 2,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "DESTONER WITH HOPPER"
+    }
+   ]
+  },
+  {
+   "id": "stone-removing-rssb",
+   "commodityId": "cocoa-bean-vp8n",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "GRADER WITH ASPIRATOR"
+    },
+    {
+     "kind": "machine",
+     "title": "DESTONER WITH HOPPER"
+    }
+   ]
+  },
+  {
+   "id": "stone-removing-u0b0",
+   "commodityId": "coriander-seeds-vdh1",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "ASPIRATOR WITH PPC"
+    }
+   ]
+  },
+  {
+   "id": "stone-removing-ve2f",
+   "commodityId": "cardamom-cwzw",
+   "order": 2,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "DESTONER WITH HOPPER"
+    }
+   ]
+  },
+  {
+   "id": "stone-removing-with-grading-z9dr",
+   "commodityId": "groundnut-rnco",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "BUCKET ELVATOR"
+    },
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG)"
+    }
+   ]
+  },
+  {
+   "id": "stone-removing-zbfq",
+   "commodityId": "solam-glb1",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG) (PPC)"
+    }
+   ]
+  },
+  {
+   "id": "stone-reoving-and-dust-removing-qnbw",
+   "commodityId": "cumin-seeds-bgwd",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG)"
+    }
+   ]
+  },
+  {
+   "id": "stone-sand-and-fine-dust-cleaning-xs6g",
+   "commodityId": "ragi-fmlf",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG)"
+    }
+   ]
+  },
+  {
+   "id": "stone-sand-and-fine-dust-removing-ichy",
+   "commodityId": "samai-n0cp",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG)"
+    }
+   ]
+  },
+  {
+   "id": "stone-sand-and-fine-dust-removing-jxa1",
+   "commodityId": "sesame-seeds-atc0",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "GRADER WITH ASPIRATOR"
+    },
+    {
+     "kind": "machine",
+     "title": "DESTONER WITH HOPPER"
+    }
+   ]
+  },
+  {
+   "id": "stone-sand-and-fine-dust-removing-zwbt",
+   "commodityId": "sesame-seeds-atc0",
+   "order": 3,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "NEW TYPE (ASPIRATOR GRADER DESTONER)"
+    }
+   ]
+  },
+  {
+   "id": "stone-sand-and-weight-particles-removing-mqp6",
+   "commodityId": "coir-ggnf",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "DESTONER WITH HOPPER"
+    }
+   ]
+  },
+  {
+   "id": "stone-sand-fine-dust-removing-90x2",
+   "commodityId": "sesame-seeds-atc0",
+   "order": 2,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "BUCKET ELEVATOR"
+    },
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG)"
+    }
+   ]
+  },
+  {
+   "id": "stone-skin-and-dust-removing-o22d",
+   "commodityId": "cucumber-seeds-sa86",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 IN 1"
+    }
+   ]
+  },
+  {
+   "id": "stone-stick-and-fine-dust-removing-o5a4",
+   "commodityId": "clove-5xy5",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG)"
+    }
+   ]
+  },
+  {
+   "id": "stone-with-grading-and-finr-dust-removin-peuz",
+   "commodityId": "big-cumin-seeds-bo3q",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG)"
+    }
+   ]
+  },
+  {
+   "id": "urad-dal-cleaning-andn",
+   "commodityId": "urad-dal-9m7o",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG)"
+    }
+   ]
+  },
+  {
+   "id": "weight-less-particles-wyrg",
+   "commodityId": "chia-seeds-f163",
+   "order": 2,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "DESTONER WITH HOPPER"
+    }
+   ]
+  },
+  {
+   "id": "wheat-cleaning-g0cj",
+   "commodityId": "wheat-6kyh",
+   "order": 2,
+   "steps": [
+    {
+     "kind": "machine",
+     "title": "3 IN 1 (ADG)"
+    }
+   ]
+  }
+ ]
+}
