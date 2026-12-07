@@ -1,1234 +1,3603 @@
 {
- "exportedAt": "2026-12-07T10:00:00Z",
- "note": "Machine steps only. Replace with the Export backup file from the Commodity Process Library.",
- "commodities": [
-  {
-   "id": "ajwain-6axr",
-   "name": "Ajwain",
-   "category": "Spices"
-  },
-  {
-   "id": "animal-feed-ig4g",
-   "name": "Animal Feed",
-   "category": "Feed for animals"
-  },
-  {
-   "id": "areca-nut-v8j6",
-   "name": "Areca Nut (Broken pieces only)",
-   "category": "Nuts and Beans"
-  },
-  {
-   "id": "beads-kilinjal-z8fe",
-   "name": "Beads/Kilinjal",
-   "category": "Beads"
-  },
-  {
-   "id": "bengal-gram-kabul-channa-48il",
-   "name": "Bengal Gram / Kabul channa",
-   "category": "Pulses"
-  },
-  {
-   "id": "big-cumin-seeds-bo3q",
-   "name": "Big Cumin seeds",
-   "category": "Seeds"
-  },
-  {
-   "id": "bio-waste-j2d3",
-   "name": "Bio waste",
-   "category": "Waste"
-  },
-  {
-   "id": "cardamom-cwzw",
-   "name": "Cardamom",
-   "category": "Spices"
-  },
-  {
-   "id": "cardamom-seeds-rdq6",
-   "name": "Cardamom seeds",
-   "category": "Seeds"
-  },
-  {
-   "id": "cashewnut-gc9c",
-   "name": "Cashewnut",
-   "category": "Nuts and Beans"
-  },
-  {
-   "id": "channa-dal-fpi9",
-   "name": "Channa Dal",
-   "category": "Pulses"
-  },
-  {
-   "id": "chia-seeds-f163",
-   "name": "Chia Seeds",
-   "category": "Seeds"
-  },
-  {
-   "id": "chicken-feed-55rp",
-   "name": "Chicken Feed",
-   "category": "Feed for animals"
-  },
-  {
-   "id": "clove-5xy5",
-   "name": "Clove",
-   "category": "Spices"
-  },
-  {
-   "id": "cocoa-bean-vp8n",
-   "name": "Cocoa Bean",
-   "category": "Nuts and Beans"
-  },
-  {
-   "id": "coffee-btni",
-   "name": "Coffee",
-   "category": "Nuts and Beans"
-  },
-  {
-   "id": "coin-5xpq",
-   "name": "Coin",
-   "category": "Coins"
-  },
-  {
-   "id": "coir-ggnf",
-   "name": "Coir",
-   "category": "Coir"
-  },
-  {
-   "id": "coriander-seeds-vdh1",
-   "name": "Coriander seeds",
-   "category": "Seeds"
-  },
-  {
-   "id": "corn-yw7p",
-   "name": "Corn",
-   "category": "Grains"
-  },
-  {
-   "id": "cucumber-seeds-sa86",
-   "name": "Cucumber Seeds",
-   "category": "Seeds"
-  },
-  {
-   "id": "cumin-seeds-bgwd",
-   "name": "Cumin seeds",
-   "category": "Seeds"
-  },
-  {
-   "id": "fenugreek-seeds-iys2",
-   "name": "Fenugreek Seeds",
-   "category": "Seeds"
-  },
-  {
-   "id": "fried-gram-aaa9",
-   "name": "Fried Gram",
-   "category": "Pulses"
-  },
-  {
-   "id": "green-gram-aatm",
-   "name": "Green Gram",
-   "category": "Pulses"
-  },
-  {
-   "id": "green-peas-qgvc",
-   "name": "Green Peas",
-   "category": "Pulses"
-  },
-  {
-   "id": "groundnut-rnco",
-   "name": "Groundnut",
-   "category": "Nuts and Beans"
-  },
-  {
-   "id": "herbal-dried-leaves-gsbb",
-   "name": "Herbal Dried Leaves",
-   "category": "Dried Leaves"
-  },
-  {
-   "id": "jatropha-bpqb",
-   "name": "Jatropha",
-   "category": "Nuts and Beans"
-  },
-  {
-   "id": "kadukkai-2p3v",
-   "name": "kadukkai",
-   "category": "Nuts and Beans"
-  },
-  {
-   "id": "kambu-on3c",
-   "name": "Kambu",
-   "category": "Millets"
-  },
-  {
-   "id": "kusumba-seeds-gusbi-i9ix",
-   "name": "Kusumba Seeds/Gusbi",
-   "category": "Seeds"
-  },
-  {
-   "id": "maize-va2a",
-   "name": "Maize",
-   "category": "Grains"
-  },
-  {
-   "id": "moong-dal-cqq8",
-   "name": "Moong Dal",
-   "category": "Pulses"
-  },
-  {
-   "id": "mustard-seeds-g1mv",
-   "name": "Mustard Seeds",
-   "category": "Seeds"
-  },
-  {
-   "id": "nari-paruppu-0s0z",
-   "name": "Nari Paruppu",
-   "category": "Pulses"
-  },
-  {
-   "id": "neem",
-   "name": "Neem",
-   "category": "Neem seed & neem kernel"
-  },
-  {
-   "id": "paddy-bo8f",
-   "name": "Paddy",
-   "category": "Grains"
-  },
-  {
-   "id": "pepper",
-   "name": "Pepper",
-   "category": "Spices"
-  },
-  {
-   "id": "pvc-9qfz",
-   "name": "PVC",
-   "category": ""
-  },
-  {
-   "id": "ragi-fmlf",
-   "name": "Ragi",
-   "category": "Grains"
-  },
-  {
-   "id": "rice-yogh",
-   "name": "Rice",
-   "category": "Grains"
-  },
-  {
-   "id": "safflower-seeds-3wgc",
-   "name": "Safflower Seeds",
-   "category": "Seeds"
-  },
-  {
-   "id": "sago-ee8u",
-   "name": "Sago",
-   "category": "Grains"
-  },
-  {
-   "id": "samai-n0cp",
-   "name": "Samai",
-   "category": "Millets"
-  },
-  {
-   "id": "sesame-seeds-atc0",
-   "name": "Sesame seeds",
-   "category": "Seeds"
-  },
-  {
-   "id": "solam-glb1",
-   "name": "Solam",
-   "category": "Millets"
-  },
-  {
-   "id": "sunflower-seeds-tjsr",
-   "name": "Sunflower seeds",
-   "category": "Seeds"
-  },
-  {
-   "id": "tarmarind-seeds-wxtu",
-   "name": "Tarmarind Seeds",
-   "category": "Seeds"
-  },
-  {
-   "id": "thinai-vhhg",
-   "name": "Thinai",
-   "category": "Millets"
-  },
-  {
-   "id": "toor-dhal-b22z",
-   "name": "Toor Dhal",
-   "category": "Pulses"
-  },
-  {
-   "id": "turmeric-k2ik",
-   "name": "Turmeric",
-   "category": "Spices"
-  },
-  {
-   "id": "urad-dal-9m7o",
-   "name": "Urad Dal",
-   "category": "Pulses"
-  },
-  {
-   "id": "wheat-6kyh",
-   "name": "Wheat",
-   "category": "Grains"
-  }
- ],
- "processes": [
-  {
-   "id": "after-polishing-bxmn",
-   "commodityId": "thinai-vhhg",
-   "order": 2,
-   "steps": [
+  "exportedAt": "2026-12-07T13:01:23.883Z",
+  "commodities": [
     {
-     "kind": "machine",
-     "title": "DESTONER WITH HOPPER"
-    }
-   ]
-  },
-  {
-   "id": "after-polishing-wu43",
-   "commodityId": "ragi-fmlf",
-   "order": 2,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "ASPIRATOR WITH GRADER"
-    }
-   ]
-  },
-  {
-   "id": "after-sortex-rnxz",
-   "commodityId": "fried-gram-aaa9",
-   "order": 2,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "GRADER"
-    }
-   ]
-  },
-  {
-   "id": "after-threashing-6thz",
-   "commodityId": "sunflower-seeds-tjsr",
-   "order": 2,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "DESTONER WITH HOPPER"
-    }
-   ]
-  },
-  {
-   "id": "after-threashing-bztu",
-   "commodityId": "safflower-seeds-3wgc",
-   "order": 2,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "DESTONER WITH HOPPER"
-    }
-   ]
-  },
-  {
-   "id": "ajwain-cleaning-process-28hh",
-   "commodityId": "ajwain-6axr",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "Grader with Aspirator"
+      "id": "ajwain-6axr",
+      "category": "Spices",
+      "createdAt": "2026-11-03T06:43:32.689Z",
+      "name": "Ajwain",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:43:32.689Z"
     },
     {
-     "kind": "machine",
-     "title": "Destoner"
-    }
-   ]
-  },
-  {
-   "id": "areca-nut-cleaning-process-99jc",
-   "commodityId": "areca-nut-v8j6",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "Grader with Aspirator"
+      "id": "animal-feed-ig4g",
+      "category": "Feed for animals",
+      "createdAt": "2026-11-04T05:47:13.383Z",
+      "name": "Animal Feed",
+      "notes": "",
+      "updatedAt": "2026-11-04T05:47:13.383Z"
     },
     {
-     "kind": "machine",
-     "title": "Destoner"
-    }
-   ]
-  },
-  {
-   "id": "bulk-wheat-cleaning-process-z5zw",
-   "commodityId": "wheat-6kyh",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "Grader with Aspirator"
+      "id": "areca-nut-v8j6",
+      "category": "Nuts and Beans",
+      "createdAt": "2026-11-03T05:56:14.745Z",
+      "name": "Areca Nut (Broken pieces only)",
+      "notes": "",
+      "updatedAt": "2026-11-03T12:03:27.304Z"
     },
     {
-     "kind": "machine",
-     "title": "Destoner with hopper"
+      "id": "beads-kilinjal-z8fe",
+      "category": "Beads",
+      "createdAt": "2026-11-04T05:48:22.335Z",
+      "name": "Beads/Kilinjal",
+      "notes": "",
+      "updatedAt": "2026-11-04T05:48:22.335Z"
     },
     {
-     "kind": "machine",
-     "title": "Destoner with hopper"
-    }
-   ]
-  },
-  {
-   "id": "cleaning-8x8x",
-   "commodityId": "safflower-seeds-3wgc",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "NEW TYPE (AGD)"
-    }
-   ]
-  },
-  {
-   "id": "cleaning-and-stone-removing-kwn1",
-   "commodityId": "nari-paruppu-0s0z",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "BUCKET ELEVATOR"
+      "id": "bengal-gram-kabul-channa-48il",
+      "category": "Pulses",
+      "createdAt": "2026-11-03T06:23:10.505Z",
+      "name": "Bengal Gram / Kabul channa",
+      "notes": "",
+      "updatedAt": "2026-11-04T05:15:09.699Z"
     },
     {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG)"
-    }
-   ]
-  },
-  {
-   "id": "cleaning-process-scsy",
-   "commodityId": "bengal-gram-kabul-channa-48il",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "3 in 1"
-    }
-   ]
-  },
-  {
-   "id": "cleaning-urad-dal-after-threashing-k57y",
-   "commodityId": "urad-dal-9m7o",
-   "order": 2,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "DESTONER"
-    }
-   ]
-  },
-  {
-   "id": "cleaning-zzaa",
-   "commodityId": "sago-ee8u",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG)"
-    }
-   ]
-  },
-  {
-   "id": "fine-dust-powder-and-stonen-removing-vedw",
-   "commodityId": "thinai-vhhg",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG)"
-    }
-   ]
-  },
-  {
-   "id": "for-small-units-buying-from-whole-sale-s-sod5",
-   "commodityId": "areca-nut-v8j6",
-   "order": 2,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "3 in 1"
-    }
-   ]
-  },
-  {
-   "id": "fried-gram-mara",
-   "commodityId": "fried-gram-aaa9",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "ASPIRATOR WITH GRADER"
+      "id": "big-cumin-seeds-bo3q",
+      "category": "Seeds",
+      "createdAt": "2026-11-03T06:14:01.441Z",
+      "name": "Big Cumin seeds",
+      "notes": "",
+      "updatedAt": "2026-11-04T05:50:40.015Z"
     },
     {
-     "kind": "machine",
-     "title": "DESTONER WITH HOPPER"
-    }
-   ]
-  },
-  {
-   "id": "grading-6naj",
-   "commodityId": "coin-5xpq",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "GRADER WITH HOPPER"
-    }
-   ]
-  },
-  {
-   "id": "grading-cik9",
-   "commodityId": "beads-kilinjal-z8fe",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "GRADER WITH HOPPER"
-    }
-   ]
-  },
-  {
-   "id": "grading-from-pvc-pcvq",
-   "commodityId": "pvc-9qfz",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "GRADER WITH HOPPER"
-    }
-   ]
-  },
-  {
-   "id": "grading-izrq",
-   "commodityId": "cardamom-seeds-rdq6",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "GRADER WITH HOPPER"
-    }
-   ]
-  },
-  {
-   "id": "grading-oje5",
-   "commodityId": "cardamom-cwzw",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "GRADER WITH HOPPER"
-    }
-   ]
-  },
-  {
-   "id": "grading-r5sm",
-   "commodityId": "coffee-btni",
-   "order": 2,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "HOPPER WITH GRADER"
-    }
-   ]
-  },
-  {
-   "id": "grading-rk1c",
-   "commodityId": "cashewnut-gc9c",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "GRADER WITH HOPPER"
-    }
-   ]
-  },
-  {
-   "id": "grading-with-stone-removing-0n8y",
-   "commodityId": "coffee-btni",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "ASPIRATOR WITH DESTONER"
-    }
-   ]
-  },
-  {
-   "id": "green-gram-c8bb",
-   "commodityId": "green-gram-aatm",
-   "order": 2,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "DESTONER WITH HOPPER"
-    }
-   ]
-  },
-  {
-   "id": "husk-removing-cxmv",
-   "commodityId": "cucumber-seeds-sa86",
-   "order": 2,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "DESTONER WITH HOPPER"
-    }
-   ]
-  },
-  {
-   "id": "neem-cake-process",
-   "commodityId": "neem",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "Aspirator with grader"
+      "id": "bio-waste-j2d3",
+      "category": "Waste",
+      "createdAt": "2026-11-04T05:48:36.927Z",
+      "name": "Bio waste",
+      "notes": "",
+      "updatedAt": "2026-11-04T05:48:36.927Z"
     },
     {
-     "kind": "machine",
-     "title": "Destoner"
-    }
-   ]
-  },
-  {
-   "id": "neem-kernel-process",
-   "commodityId": "neem",
-   "order": 2,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "Aspirator with grader"
+      "id": "carbon-xc8v",
+      "category": "",
+      "createdAt": "2026-12-07T10:50:45.427Z",
+      "name": "Activated carbon",
+      "notes": "CHARCOAL , WOOD , COCONUT SHELL , COAL",
+      "updatedAt": "2026-12-07T11:03:49.403Z"
     },
     {
-     "kind": "machine",
-     "title": "Destoner"
+      "id": "cardamom-cwzw",
+      "category": "Spices",
+      "createdAt": "2026-11-03T06:41:18.982Z",
+      "name": "Cardamom",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:41:18.982Z"
     },
     {
-     "kind": "machine",
-     "title": "Pulveriser"
+      "id": "cardamom-seeds-rdq6",
+      "category": "Seeds",
+      "createdAt": "2026-11-03T06:11:38.929Z",
+      "name": "Cardamom seeds",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:11:38.929Z"
     },
     {
-     "kind": "machine",
-     "title": "Screw conveyor"
+      "id": "cashewnut-gc9c",
+      "category": "Nuts and Beans",
+      "createdAt": "2026-11-03T05:56:49.629Z",
+      "name": "Cashewnut",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:02:57.701Z"
     },
     {
-     "kind": "machine",
-     "title": "Grader with aspirator"
+      "id": "channa-dal-fpi9",
+      "category": "Pulses",
+      "createdAt": "2026-11-03T06:22:22.913Z",
+      "name": "Channa Dal",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:22:22.913Z"
     },
     {
-     "kind": "machine",
-     "title": "Destoner"
-    }
-   ]
-  },
-  {
-   "id": "paddy-cleaning-process-pp5f",
-   "commodityId": "paddy-bo8f",
-   "order": 2,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "Grader with Aspirator"
-    }
-   ]
-  },
-  {
-   "id": "paddy-pre-cleaner-3xyw",
-   "commodityId": "paddy-bo8f",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "Grader with Aspirator"
+      "id": "chia-seeds-f163",
+      "category": "Seeds",
+      "createdAt": "2026-11-03T06:11:57.914Z",
+      "name": "Chia Seeds",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:11:57.914Z"
     },
     {
-     "kind": "machine",
-     "title": "Soaking Tank"
+      "id": "chicken-feed-55rp",
+      "category": "Feed for animals",
+      "createdAt": "2026-11-04T05:47:28.759Z",
+      "name": "Chicken Feed",
+      "notes": "",
+      "updatedAt": "2026-11-04T05:47:28.759Z"
     },
     {
-     "kind": "machine",
-     "title": "Boiling Tank"
+      "id": "clove-5xy5",
+      "category": "Spices",
+      "createdAt": "2026-11-03T06:43:24.634Z",
+      "name": "Clove",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:43:24.634Z"
     },
     {
-     "kind": "machine",
-     "title": "Paddy Cart"
+      "id": "cocoa-bean-vp8n",
+      "category": "Nuts and Beans",
+      "createdAt": "2026-11-03T05:57:36.241Z",
+      "name": "Cocoa Bean",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:02:40.145Z"
     },
     {
-     "kind": "machine",
-     "title": "Bed Cooler"
+      "id": "coffee-btni",
+      "category": "Nuts and Beans",
+      "createdAt": "2026-11-03T06:18:27.157Z",
+      "name": "Coffee",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:18:27.157Z"
     },
     {
-     "kind": "machine",
-     "title": "Paddy Dryer"
-    }
-   ]
-  },
-  {
-   "id": "pepper-cleaning-grading",
-   "commodityId": "pepper",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "Classifier"
+      "id": "coin-5xpq",
+      "category": "Coins",
+      "createdAt": "2026-11-04T05:48:52.211Z",
+      "name": "Coin",
+      "notes": "",
+      "updatedAt": "2026-11-04T05:48:52.211Z"
     },
     {
-     "kind": "machine",
-     "title": "Destoner"
+      "id": "coir-ggnf",
+      "category": "Coir",
+      "createdAt": "2026-11-04T05:49:23.563Z",
+      "name": "Coir",
+      "notes": "",
+      "updatedAt": "2026-11-04T05:49:50.771Z"
     },
     {
-     "kind": "machine",
-     "title": "Double spiral separator"
-    }
-   ]
-  },
-  {
-   "id": "pepper-cleaning-grading-destoner-last",
-   "commodityId": "pepper",
-   "order": 2,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "Classifier"
+      "id": "coriander-seeds-vdh1",
+      "category": "Seeds",
+      "createdAt": "2026-11-03T06:13:21.777Z",
+      "name": "Coriander seeds",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:13:21.777Z"
     },
     {
-     "kind": "machine",
-     "title": "Double spiral separator"
+      "id": "corn-yw7p",
+      "category": "Grains",
+      "createdAt": "2026-11-03T06:25:24.126Z",
+      "name": "Corn",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:25:24.126Z"
     },
     {
-     "kind": "machine",
-     "title": "Destoner"
-    }
-   ]
-  },
-  {
-   "id": "removing-of-stone-powder-and-husk-o4uq",
-   "commodityId": "toor-dhal-b22z",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG)"
-    }
-   ]
-  },
-  {
-   "id": "selling-neem-kernel-commercially",
-   "commodityId": "neem",
-   "order": 3,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "Destoner"
+      "id": "cucumber-seeds-sa86",
+      "category": "Seeds",
+      "createdAt": "2026-11-03T06:11:09.913Z",
+      "name": "Cucumber Seeds",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:11:09.913Z"
     },
     {
-     "kind": "machine",
-     "title": "Destoner"
-    }
-   ]
-  },
-  {
-   "id": "skin-and-weight-less-particles-removing-3qln",
-   "commodityId": "cashewnut-gc9c",
-   "order": 2,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "DESTONER WITH ASPIRATOR"
-    }
-   ]
-  },
-  {
-   "id": "skin-removing-and-cleaning-2j08",
-   "commodityId": "corn-yw7p",
-   "order": 2,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "DESTONER WITH HOPPER"
-    }
-   ]
-  },
-  {
-   "id": "stick-and-weight-less-particles-removing-1exq",
-   "commodityId": "big-cumin-seeds-bo3q",
-   "order": 2,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "HOPPER WITH DESTONER"
-    }
-   ]
-  },
-  {
-   "id": "stick-and-weight-less-particles-removing-t1ch",
-   "commodityId": "cumin-seeds-bgwd",
-   "order": 2,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "DESTONER WITH HOPPER"
-    }
-   ]
-  },
-  {
-   "id": "ston-e-removing-and-fine-dust-removing-yarm",
-   "commodityId": "fenugreek-seeds-iys2",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG)"
-    }
-   ]
-  },
-  {
-   "id": "stone-and-fine-dust-removing-r1km",
-   "commodityId": "chia-seeds-f163",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG)"
-    }
-   ]
-  },
-  {
-   "id": "stone-and-fine-particles-removing-f5jj",
-   "commodityId": "channa-dal-fpi9",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG)"
-    }
-   ]
-  },
-  {
-   "id": "stone-and-fine-powder-removing-en0k",
-   "commodityId": "mustard-seeds-g1mv",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "3 IN 1(ADG)"
-    }
-   ]
-  },
-  {
-   "id": "stone-and-husk-removing-broken-rice-sepa-xvyb",
-   "commodityId": "rice-yogh",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG)"
-    }
-   ]
-  },
-  {
-   "id": "stone-dust-and-broken-dal-removing-d32w",
-   "commodityId": "moong-dal-cqq8",
-   "order": 2,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG)"
-    }
-   ]
-  },
-  {
-   "id": "stone-dust-and-fine-powder-cleaning-grad-81kk",
-   "commodityId": "kambu-on3c",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "BUCKET ELVATOR"
+      "id": "cumin-seeds-bgwd",
+      "category": "Seeds",
+      "createdAt": "2026-11-03T06:13:31.497Z",
+      "name": "Cumin seeds",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:13:31.497Z"
     },
     {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG)"
-    }
-   ]
-  },
-  {
-   "id": "stone-dust-removing-and-grading-1gp6",
-   "commodityId": "jatropha-bpqb",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "BUCKET ELEVATOR"
+      "id": "fenugreek-seeds-iys2",
+      "category": "Seeds",
+      "createdAt": "2026-11-03T06:13:47.629Z",
+      "name": "Fenugreek Seeds",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:13:47.629Z"
     },
     {
-     "kind": "machine",
-     "title": "3 IN 1"
-    }
-   ]
-  },
-  {
-   "id": "stone-fine-dust-and-grading-1z1c",
-   "commodityId": "maize-va2a",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG)"
-    }
-   ]
-  },
-  {
-   "id": "stone-fine-dust-broken-dal-removing-4kr8",
-   "commodityId": "moong-dal-cqq8",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "BUCKET ELVATOR"
+      "id": "fried-gram-aaa9",
+      "category": "Pulses",
+      "createdAt": "2026-11-03T06:23:38.693Z",
+      "name": "Fried Gram",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:23:38.693Z"
     },
     {
-     "kind": "machine",
-     "title": "3 IN 1 (AGD)"
+      "id": "green-gram-aatm",
+      "category": "Pulses",
+      "createdAt": "2026-11-03T06:23:55.290Z",
+      "name": "Green Gram",
+      "notes": "",
+      "updatedAt": "2026-11-28T05:58:53.811Z"
     },
     {
-     "kind": "machine",
-     "title": "DESTONER"
-    }
-   ]
-  },
-  {
-   "id": "stone-removing-73n6",
-   "commodityId": "tarmarind-seeds-wxtu",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG)"
-    }
-   ]
-  },
-  {
-   "id": "stone-removing-and-cleaning-8f0b",
-   "commodityId": "green-gram-aatm",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG)"
-    }
-   ]
-  },
-  {
-   "id": "stone-removing-and-cleaning-amu2",
-   "commodityId": "green-peas-qgvc",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG)"
-    }
-   ]
-  },
-  {
-   "id": "stone-removing-and-fine-dust-e51k",
-   "commodityId": "herbal-dried-leaves-gsbb",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "DESTONER WITH GRADER"
-    }
-   ]
-  },
-  {
-   "id": "stone-removing-and-fine-dust-from-whole--urlj",
-   "commodityId": "turmeric-k2ik",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "DESTONER (PPC)"
-    }
-   ]
-  },
-  {
-   "id": "stone-removing-and-garding-eajx",
-   "commodityId": "kadukkai-2p3v",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG)"
-    }
-   ]
-  },
-  {
-   "id": "stone-removing-and-skin-husk-removing-tdub",
-   "commodityId": "corn-yw7p",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG)"
-    }
-   ]
-  },
-  {
-   "id": "stone-removing-fine-dust-and-sand-with-g-nr8s",
-   "commodityId": "sunflower-seeds-tjsr",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG)"
-    }
-   ]
-  },
-  {
-   "id": "stone-removing-from-broken-turmeric-iblm",
-   "commodityId": "turmeric-k2ik",
-   "order": 2,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "ASPIRATOR WITH DESTONER (PPC)"
-    }
-   ]
-  },
-  {
-   "id": "stone-removing-mo7k",
-   "commodityId": "cardamom-seeds-rdq6",
-   "order": 2,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "DESTONER WITH HOPPER"
-    }
-   ]
-  },
-  {
-   "id": "stone-removing-rssb",
-   "commodityId": "cocoa-bean-vp8n",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "GRADER WITH ASPIRATOR"
+      "id": "green-peas-qgvc",
+      "category": "Pulses",
+      "createdAt": "2026-11-03T06:40:39.310Z",
+      "name": "Green Peas",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:40:39.310Z"
     },
     {
-     "kind": "machine",
-     "title": "DESTONER WITH HOPPER"
-    }
-   ]
-  },
-  {
-   "id": "stone-removing-u0b0",
-   "commodityId": "coriander-seeds-vdh1",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "ASPIRATOR WITH PPC"
-    }
-   ]
-  },
-  {
-   "id": "stone-removing-ve2f",
-   "commodityId": "cardamom-cwzw",
-   "order": 2,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "DESTONER WITH HOPPER"
-    }
-   ]
-  },
-  {
-   "id": "stone-removing-with-grading-z9dr",
-   "commodityId": "groundnut-rnco",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "BUCKET ELVATOR"
+      "id": "groundnut-rnco",
+      "category": "Nuts and Beans",
+      "createdAt": "2026-11-03T05:58:03.281Z",
+      "name": "Groundnut",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:02:25.032Z"
     },
     {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG)"
-    }
-   ]
-  },
-  {
-   "id": "stone-removing-zbfq",
-   "commodityId": "solam-glb1",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG) (PPC)"
-    }
-   ]
-  },
-  {
-   "id": "stone-reoving-and-dust-removing-qnbw",
-   "commodityId": "cumin-seeds-bgwd",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG)"
-    }
-   ]
-  },
-  {
-   "id": "stone-sand-and-fine-dust-cleaning-xs6g",
-   "commodityId": "ragi-fmlf",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG)"
-    }
-   ]
-  },
-  {
-   "id": "stone-sand-and-fine-dust-removing-ichy",
-   "commodityId": "samai-n0cp",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG)"
-    }
-   ]
-  },
-  {
-   "id": "stone-sand-and-fine-dust-removing-jxa1",
-   "commodityId": "sesame-seeds-atc0",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "GRADER WITH ASPIRATOR"
+      "id": "herbal-dried-leaves-gsbb",
+      "category": "Dried Leaves",
+      "createdAt": "2026-11-04T05:45:53.516Z",
+      "name": "Herbal Dried Leaves",
+      "notes": "",
+      "updatedAt": "2026-11-04T05:45:53.516Z"
     },
     {
-     "kind": "machine",
-     "title": "DESTONER WITH HOPPER"
-    }
-   ]
-  },
-  {
-   "id": "stone-sand-and-fine-dust-removing-zwbt",
-   "commodityId": "sesame-seeds-atc0",
-   "order": 3,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "NEW TYPE (ASPIRATOR GRADER DESTONER)"
-    }
-   ]
-  },
-  {
-   "id": "stone-sand-and-weight-particles-removing-mqp6",
-   "commodityId": "coir-ggnf",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "DESTONER WITH HOPPER"
-    }
-   ]
-  },
-  {
-   "id": "stone-sand-fine-dust-removing-90x2",
-   "commodityId": "sesame-seeds-atc0",
-   "order": 2,
-   "steps": [
-    {
-     "kind": "machine",
-     "title": "BUCKET ELEVATOR"
+      "id": "jatropha-bpqb",
+      "category": "Nuts and Beans",
+      "createdAt": "2026-11-03T05:59:43.706Z",
+      "name": "Jatropha",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:02:13.577Z"
     },
     {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG)"
-    }
-   ]
-  },
-  {
-   "id": "stone-skin-and-dust-removing-o22d",
-   "commodityId": "cucumber-seeds-sa86",
-   "order": 1,
-   "steps": [
+      "id": "kadukkai-2p3v",
+      "category": "Nuts and Beans",
+      "createdAt": "2026-11-03T06:01:01.109Z",
+      "name": "kadukkai",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:02:00.493Z"
+    },
     {
-     "kind": "machine",
-     "title": "3 IN 1"
-    }
-   ]
-  },
-  {
-   "id": "stone-stick-and-fine-dust-removing-o5a4",
-   "commodityId": "clove-5xy5",
-   "order": 1,
-   "steps": [
+      "id": "kambu-on3c",
+      "category": "Millets",
+      "createdAt": "2026-11-03T06:30:24.345Z",
+      "name": "Kambu",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:30:24.345Z"
+    },
     {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG)"
-    }
-   ]
-  },
-  {
-   "id": "stone-with-grading-and-finr-dust-removin-peuz",
-   "commodityId": "big-cumin-seeds-bo3q",
-   "order": 1,
-   "steps": [
+      "id": "kusumba-seeds-gusbi-i9ix",
+      "category": "Seeds",
+      "createdAt": "2026-11-03T06:13:02.025Z",
+      "name": "Kusumba Seeds/Gusbi",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:13:02.025Z"
+    },
     {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG)"
-    }
-   ]
-  },
-  {
-   "id": "urad-dal-cleaning-andn",
-   "commodityId": "urad-dal-9m7o",
-   "order": 1,
-   "steps": [
+      "id": "maize-va2a",
+      "category": "Grains",
+      "createdAt": "2026-11-03T06:29:55.502Z",
+      "name": "Maize",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:29:55.502Z"
+    },
     {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG)"
-    }
-   ]
-  },
-  {
-   "id": "weight-less-particles-wyrg",
-   "commodityId": "chia-seeds-f163",
-   "order": 2,
-   "steps": [
+      "id": "moong-dal-cqq8",
+      "category": "Pulses",
+      "createdAt": "2026-11-03T06:21:42.121Z",
+      "name": "Moong Dal",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:22:04.481Z"
+    },
     {
-     "kind": "machine",
-     "title": "DESTONER WITH HOPPER"
-    }
-   ]
-  },
-  {
-   "id": "wheat-cleaning-g0cj",
-   "commodityId": "wheat-6kyh",
-   "order": 2,
-   "steps": [
+      "id": "mustard-seeds-g1mv",
+      "category": "Seeds",
+      "createdAt": "2026-11-03T06:12:35.577Z",
+      "name": "Mustard Seeds",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:12:35.577Z"
+    },
     {
-     "kind": "machine",
-     "title": "3 IN 1 (ADG)"
+      "id": "nari-paruppu-0s0z",
+      "category": "Pulses",
+      "createdAt": "2026-11-03T06:24:20.849Z",
+      "name": "Nari Paruppu",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:24:20.849Z"
+    },
+    {
+      "id": "neem",
+      "category": "Neem seed & neem kernel",
+      "createdAt": "2026-10-24T07:30:00Z",
+      "name": "Neem",
+      "notes": "",
+      "updatedAt": "2026-10-24T07:30:00Z"
+    },
+    {
+      "id": "paddy-bo8f",
+      "category": "Grains",
+      "createdAt": "2026-11-03T06:27:53.754Z",
+      "name": "Paddy",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:27:53.754Z"
+    },
+    {
+      "id": "pepper",
+      "category": "Spices",
+      "createdAt": "2026-10-28T06:30:00Z",
+      "name": "Pepper",
+      "notes": "",
+      "updatedAt": "2026-10-28T06:30:00Z"
+    },
+    {
+      "id": "pvc-9qfz",
+      "category": "",
+      "createdAt": "2026-11-17T06:34:31.323Z",
+      "name": "PVC",
+      "notes": "",
+      "updatedAt": "2026-11-17T06:34:31.323Z"
+    },
+    {
+      "id": "ragi-fmlf",
+      "category": "Grains",
+      "createdAt": "2026-11-03T06:26:29.461Z",
+      "name": "Ragi",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:26:29.461Z"
+    },
+    {
+      "id": "rice-yogh",
+      "category": "Grains",
+      "createdAt": "2026-11-03T06:26:42.641Z",
+      "name": "Rice",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:26:42.641Z"
+    },
+    {
+      "id": "safflower-seeds-3wgc",
+      "category": "Seeds",
+      "createdAt": "2026-11-03T06:10:36.930Z",
+      "name": "Safflower Seeds",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:10:36.930Z"
+    },
+    {
+      "id": "sago-ee8u",
+      "category": "Grains",
+      "createdAt": "2026-11-03T06:39:27.651Z",
+      "name": "Sago",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:39:27.651Z"
+    },
+    {
+      "id": "samai-n0cp",
+      "category": "Millets",
+      "createdAt": "2026-11-03T06:28:47.889Z",
+      "name": "Samai",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:28:47.889Z"
+    },
+    {
+      "id": "sesame-seeds-atc0",
+      "category": "Seeds",
+      "createdAt": "2026-11-03T06:14:40.325Z",
+      "name": "Sesame seeds",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:18:15.637Z"
+    },
+    {
+      "id": "solam-glb1",
+      "category": "Millets",
+      "createdAt": "2026-11-03T06:29:45.401Z",
+      "name": "Solam",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:29:45.401Z"
+    },
+    {
+      "id": "sunflower-seeds-tjsr",
+      "category": "Seeds",
+      "createdAt": "2026-11-03T06:10:47.673Z",
+      "name": "Sunflower seeds",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:10:47.673Z"
+    },
+    {
+      "id": "tarmarind-seeds-wxtu",
+      "category": "Seeds",
+      "createdAt": "2026-11-03T06:14:24.837Z",
+      "name": "Tarmarind Seeds",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:14:24.837Z"
+    },
+    {
+      "id": "thinai-vhhg",
+      "category": "Millets",
+      "createdAt": "2026-11-03T06:37:28.098Z",
+      "name": "Thinai",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:37:28.098Z"
+    },
+    {
+      "id": "toor-dhal-b22z",
+      "category": "Pulses",
+      "createdAt": "2026-11-03T06:22:41.058Z",
+      "name": "Toor Dhal",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:22:41.058Z"
+    },
+    {
+      "id": "turmeric-k2ik",
+      "category": "Spices",
+      "createdAt": "2026-11-03T06:41:51.618Z",
+      "name": "Turmeric",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:41:51.618Z"
+    },
+    {
+      "id": "urad-dal-9m7o",
+      "category": "Pulses",
+      "createdAt": "2026-11-03T06:21:09.421Z",
+      "name": "Urad Dal",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:21:09.421Z"
+    },
+    {
+      "id": "wheat-6kyh",
+      "category": "Grains",
+      "createdAt": "2026-11-03T06:28:20.081Z",
+      "name": "Wheat",
+      "notes": "",
+      "updatedAt": "2026-11-03T06:28:20.081Z"
     }
-   ]
-  }
- ]
+  ],
+  "processes": [
+    {
+      "id": "after-polishing-bxmn",
+      "commodityId": "thinai-vhhg",
+      "createdAt": "2026-11-25T06:21:43.308Z",
+      "media": [],
+      "name": "AFTER POLISHING",
+      "notes": "",
+      "order": 2,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-qitx",
+          "kind": "input",
+          "title": "THINAI"
+        },
+        {
+          "id": "s-1o3e",
+          "kind": "machine",
+          "model": "NN1000",
+          "notes": "REVERSE PROCESS (SKIN REMOVING)",
+          "title": "DESTONER WITH HOPPER"
+        },
+        {
+          "id": "s-shge",
+          "kind": "output",
+          "title": "THINAI"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-25T06:21:43.308Z"
+    },
+    {
+      "id": "after-polishing-wu43",
+      "commodityId": "ragi-fmlf",
+      "createdAt": "2026-11-25T06:54:02.467Z",
+      "media": [],
+      "name": "AFTER POLISHING",
+      "notes": "",
+      "order": 2,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-cvba",
+          "kind": "input",
+          "title": "RAGI"
+        },
+        {
+          "id": "s-yzku",
+          "kind": "machine",
+          "model": "NN3000 , 8X3",
+          "title": "ASPIRATOR WITH GRADER"
+        },
+        {
+          "id": "s-w3ia",
+          "kind": "output",
+          "title": "RAGI"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-25T06:54:02.467Z"
+    },
+    {
+      "id": "after-sortex-rnxz",
+      "commodityId": "fried-gram-aaa9",
+      "createdAt": "2026-11-28T06:06:38.891Z",
+      "media": [],
+      "name": "AFTER SORTEX",
+      "notes": "",
+      "order": 2,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-ee3y",
+          "kind": "input",
+          "title": "FRIED GRAM"
+        },
+        {
+          "id": "s-ui20",
+          "kind": "machine",
+          "model": "1000 & 3000",
+          "notes": "FINE DUST CLEANING",
+          "title": "GRADER"
+        },
+        {
+          "id": "s-5rm9",
+          "kind": "output",
+          "title": "FRIED GRAM"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T06:06:38.891Z"
+    },
+    {
+      "id": "after-threashing-6thz",
+      "commodityId": "sunflower-seeds-tjsr",
+      "createdAt": "2026-11-25T06:29:06.004Z",
+      "media": [],
+      "name": "AFTER THREASHING",
+      "notes": "",
+      "order": 2,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-zbrz",
+          "kind": "input",
+          "title": "SUNFLOWER SEEDS"
+        },
+        {
+          "id": "s-ch7g",
+          "kind": "machine",
+          "model": "250 & 3000",
+          "notes": "REVERSE PROCESS (SEED AND SKIN SEPARATING)",
+          "title": "DESTONER WITH HOPPER"
+        },
+        {
+          "id": "s-en3o",
+          "kind": "output",
+          "title": "SUNFLOWER SEEDS"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T09:59:19.968Z"
+    },
+    {
+      "id": "after-threashing-bztu",
+      "commodityId": "safflower-seeds-3wgc",
+      "createdAt": "2026-11-25T06:47:53.483Z",
+      "media": [],
+      "name": "AFTER THREASHING",
+      "notes": "",
+      "order": 2,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-xfae",
+          "kind": "input",
+          "title": "SAFFLOWER SEEDS"
+        },
+        {
+          "id": "s-de3j",
+          "kind": "machine",
+          "model": "NN3000",
+          "notes": "REVERSE PROCESS (SEED AND HUSK REMOVING)",
+          "title": "DESTONER WITH HOPPER"
+        },
+        {
+          "id": "s-kib5",
+          "kind": "output",
+          "title": "SAFFLOWER SEEDS"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-25T06:47:53.483Z"
+    },
+    {
+      "id": "ajwain-cleaning-process-28hh",
+      "commodityId": "ajwain-6axr",
+      "createdAt": "2026-11-03T12:01:27.596Z",
+      "media": [],
+      "name": "Ajwain cleaning process",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-7vnf",
+          "kind": "input",
+          "title": "AJWAIN"
+        },
+        {
+          "addons": [
+            "Cylone should be added to the aspirator"
+          ],
+          "id": "s-8ayb",
+          "kind": "machine",
+          "model": "NN1000",
+          "notes": "1.2mm Bottom Screen and 3mm top screen. Aspirator output is also important material",
+          "title": "Grader with Aspirator"
+        },
+        {
+          "id": "s-mami",
+          "kind": "machine",
+          "model": "NN1000",
+          "notes": "Ragi Screen",
+          "title": "Destoner"
+        },
+        {
+          "id": "s-o8xb",
+          "kind": "output",
+          "title": "AJWAIN"
+        }
+      ],
+      "summary": "Only for cleaning purposes majorly used in karnataka(Bijapur and Hubli)",
+      "updatedAt": "2026-11-28T07:09:28.662Z"
+    },
+    {
+      "id": "areca-nut-cleaning-process-99jc",
+      "commodityId": "areca-nut-v8j6",
+      "createdAt": "2026-11-03T12:08:42.525Z",
+      "media": [],
+      "name": "Areca nut cleaning process",
+      "notes": "This is maximum used in shimoga, davankare and arisikare",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-orq7",
+          "kind": "input",
+          "title": "Raw material"
+        },
+        {
+          "id": "s-0qoa",
+          "kind": "elevator",
+          "spec": "5 Inch MS cup cotton nylon belt",
+          "title": "Bucket Elevator"
+        },
+        {
+          "addons": [
+            "Cyclone should be used to collect dust"
+          ],
+          "id": "s-5552",
+          "kind": "machine",
+          "model": "NN3000",
+          "spec": "3 outlet top side outlet",
+          "title": "Grader with Aspirator"
+        },
+        {
+          "id": "s-848x",
+          "kind": "elevator",
+          "spec": "5 Inch MS cup cotton nylon belt",
+          "title": "Bucket Elevator"
+        },
+        {
+          "id": "s-2mf7",
+          "kind": "machine",
+          "model": "NN2000",
+          "notes": "This same destoner can be used for reverse process as well",
+          "power": "5HP",
+          "spec": "Rice Dimple Screen",
+          "title": "Destoner"
+        },
+        {
+          "id": "s-0zb7",
+          "kind": "output",
+          "title": "Bag Storage"
+        }
+      ],
+      "summary": "This is used only for the cut areca nuts only.",
+      "updatedAt": "2026-11-03T12:11:55.276Z"
+    },
+    {
+      "id": "bulk-wheat-cleaning-process-z5zw",
+      "commodityId": "wheat-6kyh",
+      "createdAt": "2026-11-17T06:33:41.283Z",
+      "media": [],
+      "name": "Bulk Wheat Cleaning Process",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-51f8",
+          "kind": "input",
+          "title": "Wheat Raw Material"
+        },
+        {
+          "id": "s-4ki9",
+          "kind": "elevator",
+          "model": "5 Inch Cup",
+          "spec": "Cotton Nylon",
+          "title": "Bucket Elevator"
+        },
+        {
+          "addons": [
+            "Cyclone Separator"
+          ],
+          "id": "s-e947",
+          "kind": "machine",
+          "model": "NN3000",
+          "spec": "3 Outlet Top outlet Side",
+          "title": "Grader with Aspirator"
+        },
+        {
+          "id": "s-5sca",
+          "kind": "elevator",
+          "model": "5 Inch Cup",
+          "spec": "Cotton Nylon",
+          "title": "Bucket elevator"
+        },
+        {
+          "id": "s-09a7",
+          "kind": "machine",
+          "model": "NN3000",
+          "notes": "Stone removing",
+          "spec": "Dimple Screen",
+          "title": "Destoner with hopper"
+        },
+        {
+          "id": "s-frbz",
+          "kind": "elevator",
+          "model": "5 Inch cup",
+          "spec": "Cotton Nylon",
+          "title": "Bucket Elevator"
+        },
+        {
+          "id": "s-iquw",
+          "kind": "machine",
+          "model": "NN 3000",
+          "notes": "Small stem and white skin removing",
+          "spec": "Reverse process",
+          "title": "Destoner with hopper"
+        },
+        {
+          "id": "s-27iz",
+          "kind": "elevator",
+          "model": "5 inch cup",
+          "spec": "Cotton Nylon",
+          "title": "Bucket elevator"
+        },
+        {
+          "id": "s-130s",
+          "kind": "storage",
+          "title": "Storage bin"
+        }
+      ],
+      "summary": "Stone, dust and grading",
+      "updatedAt": "2026-11-28T09:47:14.091Z"
+    },
+    {
+      "id": "cleaning-8x8x",
+      "commodityId": "safflower-seeds-3wgc",
+      "createdAt": "2026-11-25T06:46:30.371Z",
+      "media": [],
+      "name": "CLEANING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-8qbb",
+          "kind": "input",
+          "title": "SAFFLOWER SEEDS"
+        },
+        {
+          "id": "s-3ero",
+          "kind": "elevator",
+          "spec": "5 INCH CUP",
+          "title": "BUCKET ELEVATOR"
+        },
+        {
+          "id": "s-q6lc",
+          "kind": "machine",
+          "model": "NN3000",
+          "title": "NEW TYPE (AGD)"
+        },
+        {
+          "id": "s-ih0w",
+          "kind": "output",
+          "title": "SAFFLOWER SEEDS"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-25T08:44:06.340Z"
+    },
+    {
+      "id": "cleaning-and-stone-removing-kwn1",
+      "commodityId": "nari-paruppu-0s0z",
+      "createdAt": "2026-11-25T07:00:05.698Z",
+      "media": [],
+      "name": "CLEANING AND STONE REMOVING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-0m11",
+          "kind": "input",
+          "title": "NARI PARUPPU"
+        },
+        {
+          "id": "s-groq",
+          "kind": "machine",
+          "spec": "5 INCH CUP",
+          "title": "BUCKET ELEVATOR"
+        },
+        {
+          "id": "s-iovo",
+          "kind": "machine",
+          "model": "NN3000",
+          "title": "3 IN 1 (ADG)"
+        },
+        {
+          "id": "s-2277",
+          "kind": "output",
+          "title": "NARI PARUPPU"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-25T07:00:05.699Z"
+    },
+    {
+      "id": "cleaning-process-scsy",
+      "commodityId": "bengal-gram-kabul-channa-48il",
+      "createdAt": "2026-11-03T12:16:11.189Z",
+      "media": [],
+      "name": "Cleaning Process",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-0z1x",
+          "kind": "input",
+          "title": "Raw Material"
+        },
+        {
+          "id": "s-g7vv",
+          "kind": "elevator",
+          "notes": "But Z type elevator is recommended",
+          "spec": "5 Inch Cup PVC with 5 inch cotton nylon belt",
+          "title": "Bucket elevator"
+        },
+        {
+          "id": "s-mwm0",
+          "kind": "machine",
+          "model": "NN1000",
+          "spec": "3 outlet top side outlet. Destoner rice dimple screen. But the blower should be powerful",
+          "title": "3 in 1"
+        },
+        {
+          "id": "s-ewcl",
+          "kind": "output",
+          "title": "Bag Storage"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-03T12:16:11.189Z"
+    },
+    {
+      "id": "cleaning-urad-dal-after-threashing-k57y",
+      "commodityId": "urad-dal-9m7o",
+      "createdAt": "2026-11-25T06:09:31.949Z",
+      "media": [],
+      "name": "CLEANING URAD DAL AFTER THREASHING",
+      "notes": "",
+      "order": 2,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-wsv7",
+          "kind": "input",
+          "title": "URAD DAL"
+        },
+        {
+          "id": "s-zgp0",
+          "kind": "elevator",
+          "spec": "5 INCH CUP",
+          "title": "BUCKET ELEVATOR"
+        },
+        {
+          "id": "s-r5f8",
+          "kind": "machine",
+          "model": "NN3000",
+          "notes": "REVERSE PROCESS",
+          "spec": "REVERSE PROCESS",
+          "title": "DESTONER"
+        },
+        {
+          "id": "s-u37d",
+          "kind": "output",
+          "title": "URAD DAL"
+        }
+      ],
+      "summary": "SEPARATING HUSK FROM URAD DAL",
+      "updatedAt": "2026-11-25T08:41:42.596Z"
+    },
+    {
+      "id": "cleaning-zzaa",
+      "commodityId": "sago-ee8u",
+      "createdAt": "2026-11-25T06:44:44.259Z",
+      "media": [],
+      "name": "CLEANING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-apwn",
+          "kind": "input",
+          "title": "SAGO"
+        },
+        {
+          "id": "s-9ib4",
+          "kind": "machine",
+          "model": "NN3000",
+          "title": "3 IN 1 (ADG)"
+        },
+        {
+          "id": "s-r1o1",
+          "kind": "output",
+          "title": "SAGO"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-25T06:44:44.259Z"
+    },
+    {
+      "id": "fine-dust-powder-and-stonen-removing-vedw",
+      "commodityId": "thinai-vhhg",
+      "createdAt": "2026-11-25T06:20:14.116Z",
+      "media": [],
+      "name": "FINE DUST POWDER AND STONEN REMOVING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-ije7",
+          "kind": "input",
+          "title": "THINAI"
+        },
+        {
+          "id": "s-25n7",
+          "kind": "machine",
+          "model": "NN1000",
+          "spec": "RAGI SCREEN",
+          "title": "3 IN 1 (ADG)"
+        },
+        {
+          "id": "s-tbvs",
+          "kind": "output",
+          "title": "THINAI"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T09:54:10.770Z"
+    },
+    {
+      "id": "for-small-units-buying-from-whole-sale-s-sod5",
+      "commodityId": "areca-nut-v8j6",
+      "createdAt": "2026-11-03T12:09:06.244Z",
+      "media": [],
+      "name": "For Small units buying from whole sale supplier",
+      "notes": "",
+      "order": 2,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-7k8g",
+          "kind": "input",
+          "title": "Broken Areca Nut"
+        },
+        {
+          "id": "s-digr",
+          "kind": "elevator",
+          "power": "1 Hp 960 rpm",
+          "spec": "5 Inch MS cup with 5 inch cotton nylon belt",
+          "title": "Bucket Elevator"
+        },
+        {
+          "addons": [
+            "cyclone shoud be added"
+          ],
+          "id": "s-3ms9",
+          "kind": "machine",
+          "model": "NN1000",
+          "power": "5 Hp + 1 HP",
+          "spec": "3 outlet top side outlet. Rice dimple screen for destoner.",
+          "title": "3 in 1"
+        },
+        {
+          "id": "s-lnbj",
+          "kind": "output",
+          "title": "Bag Storage"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-03T12:11:40.845Z"
+    },
+    {
+      "id": "fried-gram-mara",
+      "commodityId": "fried-gram-aaa9",
+      "createdAt": "2026-11-28T06:05:10.979Z",
+      "media": [],
+      "name": "STONE REMOVING AND CLEANING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-38a5",
+          "kind": "input",
+          "title": "FRIED GRAM"
+        },
+        {
+          "id": "s-h4u4",
+          "kind": "elevator",
+          "spec": "5 INCH CUP",
+          "title": "BUCKET ELEVATOR"
+        },
+        {
+          "id": "s-awou",
+          "kind": "machine",
+          "model": "250 & 3000",
+          "title": "ASPIRATOR WITH GRADER"
+        },
+        {
+          "id": "s-2at2",
+          "kind": "output",
+          "title": "FRIED GRAM"
+        },
+        {
+          "id": "s-va9r",
+          "kind": "elevator",
+          "spec": "5 INCH CUP",
+          "title": "BUCKET ELEVATOR"
+        },
+        {
+          "id": "s-29s4",
+          "kind": "machine",
+          "model": "1000 & 3000",
+          "spec": "STONE AND HARD GRAM REMOVING",
+          "title": "DESTONER WITH HOPPER"
+        },
+        {
+          "id": "s-qhcv",
+          "kind": "output",
+          "title": "FRIED GRAM"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-30T03:45:19.679Z"
+    },
+    {
+      "id": "grading-6naj",
+      "commodityId": "coin-5xpq",
+      "createdAt": "2026-11-28T06:29:51.692Z",
+      "media": [],
+      "name": "GRADING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-tqof",
+          "kind": "input",
+          "title": "COIN"
+        },
+        {
+          "id": "s-qc2d",
+          "kind": "machine",
+          "model": "8X3",
+          "title": "GRADER WITH HOPPER"
+        },
+        {
+          "id": "s-kxfj",
+          "kind": "output",
+          "title": "COIN"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T06:29:51.692Z"
+    },
+    {
+      "id": "grading-cik9",
+      "commodityId": "beads-kilinjal-z8fe",
+      "createdAt": "2026-11-28T07:06:34.174Z",
+      "media": [],
+      "name": "GRADING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-1eq6",
+          "kind": "input",
+          "title": "Beads/Kilinjal"
+        },
+        {
+          "addons": [
+            "SS MATERIAL"
+          ],
+          "id": "s-wmdv",
+          "kind": "machine",
+          "model": "8X3",
+          "title": "GRADER WITH HOPPER"
+        },
+        {
+          "id": "s-m2ig",
+          "kind": "output",
+          "title": "Beads/Kilinjal"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T07:06:34.174Z"
+    },
+    {
+      "id": "grading-from-pvc-pcvq",
+      "commodityId": "pvc-9qfz",
+      "createdAt": "2026-11-25T06:57:29.299Z",
+      "media": [],
+      "name": "GRADING FROM PVC",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-28rm",
+          "kind": "input",
+          "title": "PVC"
+        },
+        {
+          "id": "s-y5it",
+          "kind": "elevator",
+          "model": "SYNTHETIC NYLON",
+          "spec": "5 INCH CUP",
+          "title": "BUCKET ELEVATOR"
+        },
+        {
+          "id": "s-6cws",
+          "kind": "machine",
+          "model": "8X3",
+          "title": "GRADER WITH HOPPER"
+        },
+        {
+          "id": "s-0l4n",
+          "kind": "output",
+          "title": "PVC"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-26T04:37:02.965Z"
+    },
+    {
+      "id": "grading-gb74",
+      "commodityId": "carbon-xc8v",
+      "createdAt": "2026-12-07T10:55:03.307Z",
+      "media": [],
+      "name": "GRADING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-h27d",
+          "kind": "input",
+          "title": "CARBON"
+        },
+        {
+          "id": "s-lwkl",
+          "kind": "elevator",
+          "title": "BUCKET ELEVATOR"
+        },
+        {
+          "id": "s-tlum",
+          "kind": "machine",
+          "model": "NN3000",
+          "spec": "8x3",
+          "title": "GRADER WITH HOPPER OR CLASSIFIER"
+        },
+        {
+          "id": "s-75vg",
+          "kind": "output",
+          "title": "CARBON"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-12-07T11:00:17.707Z"
+    },
+    {
+      "id": "grading-izrq",
+      "commodityId": "cardamom-seeds-rdq6",
+      "createdAt": "2026-11-28T06:53:06.237Z",
+      "media": [],
+      "name": "GRADING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-qf6k",
+          "kind": "input",
+          "title": "CARDAMOM SEEDS"
+        },
+        {
+          "id": "s-rpah",
+          "kind": "machine",
+          "model": "8X3",
+          "title": "GRADER WITH HOPPER"
+        },
+        {
+          "id": "s-n4y9",
+          "kind": "output",
+          "title": "CARDAMOM SEEDS"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T06:53:06.237Z"
+    },
+    {
+      "id": "grading-oje5",
+      "commodityId": "cardamom-cwzw",
+      "createdAt": "2026-11-28T06:57:00.030Z",
+      "media": [],
+      "name": "GRADING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-rp6g",
+          "kind": "input",
+          "title": "CARDAMOM"
+        },
+        {
+          "id": "s-fw73",
+          "kind": "elevator",
+          "title": "Z TYPE CONVEYOR"
+        },
+        {
+          "id": "s-br7k",
+          "kind": "machine",
+          "model": "8X3",
+          "title": "GRADER WITH HOPPER"
+        },
+        {
+          "id": "s-z4vz",
+          "kind": "output",
+          "title": "CARDAMOM SEEDS"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T06:57:00.030Z"
+    },
+    {
+      "id": "grading-r5sm",
+      "commodityId": "coffee-btni",
+      "createdAt": "2026-11-28T06:34:24.972Z",
+      "media": [],
+      "name": "GRADING",
+      "notes": "",
+      "order": 2,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-l9gq",
+          "kind": "input",
+          "title": "COFFEE"
+        },
+        {
+          "id": "s-rvoh",
+          "kind": "machine",
+          "model": "1000 & 3000",
+          "title": "HOPPER WITH GRADER"
+        },
+        {
+          "id": "s-0li5",
+          "kind": "storage",
+          "title": "COFFEE"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T06:34:24.972Z"
+    },
+    {
+      "id": "grading-rk1c",
+      "commodityId": "cashewnut-gc9c",
+      "createdAt": "2026-11-28T06:48:50.949Z",
+      "media": [],
+      "name": "GRADING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-seu7",
+          "kind": "input",
+          "title": "CASHEWNUT"
+        },
+        {
+          "id": "s-77gx",
+          "kind": "elevator",
+          "title": "Z TYPE CONVEYOR"
+        },
+        {
+          "id": "s-71an",
+          "kind": "machine",
+          "model": "8X3",
+          "title": "GRADER WITH HOPPER"
+        },
+        {
+          "id": "s-i6w1",
+          "kind": "output",
+          "title": "CASHEWNUT"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T06:48:50.949Z"
+    },
+    {
+      "id": "grading-with-stone-removing-0n8y",
+      "commodityId": "coffee-btni",
+      "createdAt": "2026-11-28T06:32:58.964Z",
+      "media": [],
+      "name": "FINE DUST AND STONE REMOVING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-vpss",
+          "kind": "input",
+          "title": "COFFEE"
+        },
+        {
+          "id": "s-aw30",
+          "kind": "elevator",
+          "title": "Z TYPE CONVEYOR"
+        },
+        {
+          "id": "s-u4d0",
+          "kind": "machine",
+          "model": "1000 & 3000",
+          "title": "ASPIRATOR WITH DESTONER"
+        },
+        {
+          "id": "s-p8an",
+          "kind": "output",
+          "title": "COFFEE"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T06:33:41.956Z"
+    },
+    {
+      "id": "green-gram-c8bb",
+      "commodityId": "green-gram-aatm",
+      "createdAt": "2026-11-28T06:01:53.307Z",
+      "media": [],
+      "name": "GREEN GRAM",
+      "notes": "",
+      "order": 2,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-p8gs",
+          "kind": "input",
+          "title": "GREEN GRAM"
+        },
+        {
+          "id": "s-0i79",
+          "kind": "elevator",
+          "spec": "5 INCH CUP",
+          "title": "BUCKET ELEVATOR"
+        },
+        {
+          "id": "s-3xpo",
+          "kind": "machine",
+          "model": "250 & 3000",
+          "notes": "REVERSE PROCESS",
+          "title": "DESTONER WITH HOPPER"
+        },
+        {
+          "id": "s-1pfh",
+          "kind": "output",
+          "title": "GREEN GRAM"
+        }
+      ],
+      "summary": "REVERSE PROCESS",
+      "updatedAt": "2026-11-28T06:02:16.475Z"
+    },
+    {
+      "id": "husk-removing-cxmv",
+      "commodityId": "cucumber-seeds-sa86",
+      "createdAt": "2026-11-28T06:14:49.356Z",
+      "media": [],
+      "name": "HUSK REMOVING",
+      "notes": "",
+      "order": 2,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-fpbx",
+          "kind": "input",
+          "title": "CUCUMBER SEEDS"
+        },
+        {
+          "id": "s-5nn1",
+          "kind": "machine",
+          "model": "250 & 3000",
+          "notes": "REVERSE PROCESS",
+          "title": "DESTONER WITH HOPPER"
+        },
+        {
+          "id": "s-8pv0",
+          "kind": "output",
+          "title": "CUCUMBER SEEDS"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T06:14:49.356Z"
+    },
+    {
+      "id": "neem-cake-process",
+      "commodityId": "neem",
+      "createdAt": "2026-10-24T07:30:00Z",
+      "media": [
+        {
+          "assetId": "ed193266fc5ef3cd3223171daf05fb12",
+          "category": "process",
+          "contentType": "video/mp4",
+          "title": "Neem Cake Process — explainer video"
+        },
+        {
+          "assetId": "f42c2ef4ba305811e9eeadec27770f7e",
+          "category": "process",
+          "contentType": "video/mp4",
+          "title": "Animated flowchart — all three neem processes"
+        },
+        {
+          "assetId": "02fc43350dd82142522a6aec901fc5e7",
+          "category": "model",
+          "contentType": "video/mp4",
+          "step": "02",
+          "title": "Input bucket elevator (6-inch cup) — 3D view"
+        },
+        {
+          "assetId": "880fb922d34cf3895345072f856a8526",
+          "category": "model",
+          "contentType": "video/mp4",
+          "step": "03",
+          "title": "NN3000 Aspirator with NN3000 Grader — 3D view"
+        }
+      ],
+      "name": "Neem Cake Process",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s01",
+          "kind": "input",
+          "spec": "Dried neem fruit",
+          "title": "Raw material"
+        },
+        {
+          "id": "s02",
+          "kind": "elevator",
+          "spec": "6-inch cup",
+          "title": "Input bucket elevator"
+        },
+        {
+          "addons": [
+            "Cyclone separator"
+          ],
+          "id": "s03",
+          "kind": "machine",
+          "model": "NN3000 Aspirator + NN3000 Grader",
+          "spec": "Aspirator: no shutter adjustment, input opening 100 mm. Grader: 3-outlet, top side outlet.",
+          "title": "Aspirator with grader"
+        },
+        {
+          "id": "s04",
+          "kind": "elevator",
+          "spec": "5-inch cup",
+          "title": "Bucket elevator"
+        },
+        {
+          "id": "s05",
+          "kind": "machine",
+          "model": "NN3000",
+          "spec": "Bearing type, with butterfly screen",
+          "title": "Destoner"
+        },
+        {
+          "id": "s06",
+          "kind": "elevator",
+          "spec": "5-inch cup",
+          "title": "Bucket elevator"
+        },
+        {
+          "id": "s07",
+          "kind": "output",
+          "title": "Neem oil expeller"
+        }
+      ],
+      "summary": "Dried neem fruit is cleaned and graded, then fed to the neem oil expeller.",
+      "updatedAt": "2026-10-24T11:25:00Z"
+    },
+    {
+      "id": "neem-kernel-process",
+      "commodityId": "neem",
+      "createdAt": "2026-10-24T07:30:00Z",
+      "media": [
+        {
+          "assetId": "f42c2ef4ba305811e9eeadec27770f7e",
+          "category": "process",
+          "contentType": "video/mp4",
+          "title": "Animated flowchart — all three neem processes"
+        }
+      ],
+      "name": "Neem Kernel Process",
+      "notes": "",
+      "order": 2,
+      "outputs": [
+        {
+          "name": "Neem kernel",
+          "note": "Back side"
+        },
+        {
+          "name": "Husk",
+          "note": "Front side"
+        }
+      ],
+      "steps": [
+        {
+          "id": "s01",
+          "kind": "input",
+          "spec": "Dried neem fruit",
+          "title": "Raw material"
+        },
+        {
+          "id": "s02",
+          "kind": "elevator",
+          "spec": "6-inch cup",
+          "title": "Input bucket elevator"
+        },
+        {
+          "addons": [
+            "Cyclone separator"
+          ],
+          "id": "s03",
+          "kind": "machine",
+          "model": "NN3000 Aspirator + NN3000 Grader",
+          "spec": "Aspirator: no shutter adjustment, input opening 100 mm. Grader: 3-outlet, top side outlet.",
+          "title": "Aspirator with grader"
+        },
+        {
+          "id": "s04",
+          "kind": "elevator",
+          "spec": "5-inch cup",
+          "title": "Bucket elevator"
+        },
+        {
+          "id": "s05",
+          "kind": "machine",
+          "model": "NN3000",
+          "spec": "Bearing type, with butterfly screen",
+          "title": "Destoner"
+        },
+        {
+          "id": "s06",
+          "kind": "elevator",
+          "spec": "5-inch cup",
+          "title": "Bucket elevator"
+        },
+        {
+          "id": "s07",
+          "kind": "storage",
+          "title": "Storage bin"
+        },
+        {
+          "id": "s08",
+          "kind": "machine",
+          "title": "Pulveriser"
+        },
+        {
+          "id": "s09",
+          "kind": "machine",
+          "spec": "Diameter depends on the number of pulverisers",
+          "title": "Screw conveyor"
+        },
+        {
+          "id": "s10",
+          "kind": "elevator",
+          "spec": "5-inch cup",
+          "title": "Bucket elevator"
+        },
+        {
+          "id": "s11",
+          "kind": "machine",
+          "spec": "Capacity based on the number of pulverisers",
+          "title": "Grader with aspirator"
+        },
+        {
+          "id": "s12",
+          "kind": "elevator",
+          "spec": "5-inch cup",
+          "title": "Bucket elevator"
+        },
+        {
+          "id": "s13",
+          "kind": "machine",
+          "model": "NN3000",
+          "spec": "Reverse process, with rice dimple screen — separates neem kernel and husk",
+          "title": "Destoner"
+        }
+      ],
+      "summary": "Steps 01–05 are the same as the Neem Cake Process; the line then pulverises, grades and separates neem kernel from husk.",
+      "updatedAt": "2026-10-24T07:30:00Z"
+    },
+    {
+      "id": "paddy-cleaning-process-pp5f",
+      "commodityId": "paddy-bo8f",
+      "createdAt": "2026-11-03T11:56:41.692Z",
+      "media": [],
+      "name": "Paddy Cleaning Process",
+      "notes": "",
+      "order": 2,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-gmgz",
+          "kind": "input",
+          "notes": "upto 30 bag processing",
+          "title": "Raw Paddy"
+        },
+        {
+          "capacity": "3TPH",
+          "id": "s-j7db",
+          "kind": "elevator",
+          "power": "1 Hp 960 Rpm",
+          "spec": "5 Inch MS cup with 5 Inch Cotton nylon belt",
+          "title": "Bucket elevator"
+        },
+        {
+          "addons": [
+            "Cyclone can be used for dust separation"
+          ],
+          "id": "s-e8eb",
+          "kind": "machine",
+          "model": "NN3000",
+          "title": "Grader with Aspirator"
+        },
+        {
+          "id": "s-rk3u",
+          "kind": "elevator",
+          "spec": "5 Inch MS cup with 5 Inch Cotton nylon belt",
+          "title": "Bucket Elevator"
+        },
+        {
+          "id": "s-a0k8",
+          "kind": "output",
+          "title": "For manual boiling and drying"
+        }
+      ],
+      "summary": "For small mills",
+      "updatedAt": "2026-11-03T11:56:41.692Z"
+    },
+    {
+      "id": "paddy-pre-cleaner-3xyw",
+      "commodityId": "paddy-bo8f",
+      "createdAt": "2026-11-03T11:35:37.691Z",
+      "media": [],
+      "name": "Par Boiling + Dryer ( outside Process)",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-x8s0",
+          "kind": "input",
+          "notes": "After threshing",
+          "title": "Input Raw Paddy"
+        },
+        {
+          "id": "s-mvx9",
+          "kind": "elevator",
+          "power": "1Hp 960 Rpm",
+          "spec": "6 Inch Cup",
+          "title": "Bucket Elevator"
+        },
+        {
+          "addons": [
+            "Cyclone to remove the dust"
+          ],
+          "capacity": "3TPH",
+          "id": "s-1lzr",
+          "kind": "machine",
+          "model": "NN3000",
+          "notes": "1st Screen is Slotted screen (4mm recommended) but it will vary based on the paddy",
+          "power": "2HP + 1 HP",
+          "spec": "3 outlet top side outlet model",
+          "title": "Grader with Aspirator"
+        },
+        {
+          "id": "s-f4tm",
+          "kind": "elevator",
+          "spec": "6 Inch Cup",
+          "title": "Bucket Elevator"
+        },
+        {
+          "id": "s-dzlt",
+          "kind": "machine",
+          "spec": "Number of tanks Depends on the varieties used",
+          "title": "Soaking Tank"
+        },
+        {
+          "id": "s-a1rp",
+          "kind": "machine",
+          "notes": "Start the boiler 45 mins before dropping the paddy into the boiling tank",
+          "spec": "Either 180 or 250 model based on the customer's requirement",
+          "title": "Boiling Tank"
+        },
+        {
+          "id": "s-l7g8",
+          "kind": "machine",
+          "spec": "either 180 or 250 based on the boiling tank",
+          "title": "Paddy Cart"
+        },
+        {
+          "id": "s-luen",
+          "kind": "elevator",
+          "model": "SS202",
+          "power": "1.5 Hp",
+          "spec": "6 Inch cup Rubber Nylon belt with SS Cup",
+          "title": "Bucket Elevator"
+        },
+        {
+          "id": "s-3u4t",
+          "kind": "machine",
+          "power": "3HP 1440 RPM",
+          "spec": "6x2 Bed",
+          "title": "Bed Cooler"
+        },
+        {
+          "id": "s-qjtl",
+          "kind": "elevator",
+          "spec": "6 Inch Cup Rubber Nylon Belt",
+          "title": "Bucket Elevator"
+        },
+        {
+          "id": "s-1ent",
+          "kind": "machine",
+          "spec": "Depending on the customer we have dual or single tower",
+          "title": "Paddy Dryer"
+        },
+        {
+          "id": "s-vd35",
+          "kind": "storage",
+          "spec": "Depending on the capacity of the mill",
+          "title": "Storage Bin"
+        }
+      ],
+      "summary": "Cleans paddy after threshing to remove the stem and dust and bigger impurities",
+      "updatedAt": "2026-11-03T11:49:51.393Z"
+    },
+    {
+      "id": "pepper-cleaning-grading",
+      "commodityId": "pepper",
+      "createdAt": "2026-10-28T06:30:00Z",
+      "media": [],
+      "name": "Pepper Cleaning and Grading Process",
+      "notes": "Steps 05 and 06 (destoner and its bucket elevator) are added only when stones are present in the input pepper.",
+      "order": 1,
+      "outputs": [
+        {
+          "name": "Pepper stem",
+          "note": "Classifier top screen"
+        },
+        {
+          "name": "Bold pepper",
+          "note": "Classifier second screen"
+        },
+        {
+          "name": "Extra grade",
+          "note": "Optional screen, as per customer need"
+        },
+        {
+          "name": "Dust",
+          "note": "Classifier bottom"
+        },
+        {
+          "name": "Cleaned pepper",
+          "note": "For packing or further process"
+        }
+      ],
+      "steps": [
+        {
+          "id": "s01",
+          "kind": "input",
+          "spec": "Input pepper",
+          "title": "Raw material"
+        },
+        {
+          "id": "s02",
+          "kind": "elevator",
+          "spec": "5-inch PVC cup",
+          "title": "Input bucket elevator"
+        },
+        {
+          "id": "s03",
+          "kind": "machine",
+          "model": "NN3000",
+          "spec": "3 screens: pepper stem on top, then bold pepper; an extra screen can be added as per customer need; dust collected at the bottom",
+          "title": "Classifier"
+        },
+        {
+          "id": "s04",
+          "kind": "elevator",
+          "spec": "5-inch PVC cup",
+          "title": "Bucket elevator"
+        },
+        {
+          "id": "s05",
+          "kind": "machine",
+          "model": "NN3000",
+          "spec": "Optional — add only if stones are present",
+          "title": "Destoner"
+        },
+        {
+          "id": "s06",
+          "kind": "elevator",
+          "spec": "5-inch PVC cup — only if the destoner is present",
+          "title": "Bucket elevator"
+        },
+        {
+          "id": "s07",
+          "kind": "storage",
+          "title": "Storage bin"
+        },
+        {
+          "id": "s08",
+          "kind": "machine",
+          "title": "Double spiral separator"
+        },
+        {
+          "id": "s09",
+          "kind": "output",
+          "spec": "As per customer need",
+          "title": "Packing or further process"
+        }
+      ],
+      "summary": "Pepper is classified into stem, bold pepper and dust, destoned if stones are present, then passed through a double spiral separator before packing or further processing.",
+      "updatedAt": "2026-10-28T06:30:00Z"
+    },
+    {
+      "id": "pepper-cleaning-grading-destoner-last",
+      "commodityId": "pepper",
+      "createdAt": "2026-10-28T06:30:00Z",
+      "media": [],
+      "name": "Pepper Cleaning and Grading — Destoner After Spiral Separator",
+      "notes": "When stones are present, the destoner is placed after the final process (the double spiral separator) instead of after the classifier.",
+      "order": 2,
+      "outputs": [
+        {
+          "name": "Pepper stem",
+          "note": "Classifier top screen"
+        },
+        {
+          "name": "Bold pepper",
+          "note": "Classifier second screen"
+        },
+        {
+          "name": "Extra grade",
+          "note": "Optional screen, as per customer need"
+        },
+        {
+          "name": "Dust",
+          "note": "Classifier bottom"
+        },
+        {
+          "name": "Cleaned, destoned pepper",
+          "note": "For packing or further process"
+        }
+      ],
+      "steps": [
+        {
+          "id": "s01",
+          "kind": "input",
+          "spec": "Input pepper",
+          "title": "Raw material"
+        },
+        {
+          "id": "s02",
+          "kind": "elevator",
+          "spec": "5-inch PVC cup",
+          "title": "Input bucket elevator"
+        },
+        {
+          "id": "s03",
+          "kind": "machine",
+          "model": "NN3000",
+          "spec": "3 screens: pepper stem on top, then bold pepper; an extra screen can be added as per customer need; dust collected at the bottom",
+          "title": "Classifier"
+        },
+        {
+          "id": "s04",
+          "kind": "elevator",
+          "spec": "5-inch PVC cup",
+          "title": "Bucket elevator"
+        },
+        {
+          "id": "s05",
+          "kind": "storage",
+          "title": "Storage bin"
+        },
+        {
+          "id": "s06",
+          "kind": "machine",
+          "title": "Double spiral separator"
+        },
+        {
+          "id": "s07",
+          "kind": "elevator",
+          "spec": "5-inch PVC cup",
+          "title": "Bucket elevator"
+        },
+        {
+          "id": "s08",
+          "kind": "machine",
+          "model": "NN3000",
+          "spec": "After the double spiral separator, as the final cleaning step",
+          "title": "Destoner"
+        },
+        {
+          "id": "s09",
+          "kind": "output",
+          "spec": "As per customer need",
+          "title": "Packing or further process"
+        }
+      ],
+      "summary": "Similar to the Pepper Cleaning and Grading Process, but the destoner comes after the double spiral separator as the final step.",
+      "updatedAt": "2026-10-28T06:33:00Z"
+    },
+    {
+      "id": "removing-of-stone-powder-and-husk-o4uq",
+      "commodityId": "toor-dhal-b22z",
+      "createdAt": "2026-11-25T06:18:08.252Z",
+      "media": [],
+      "name": "REMOVING OF STONE POWDER AND HUSK",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-3jlc",
+          "kind": "input",
+          "title": "TOOR DAL"
+        },
+        {
+          "id": "s-h8la",
+          "kind": "machine",
+          "model": "NN3000(250 & 3000)",
+          "title": "3 IN 1 (ADG)"
+        },
+        {
+          "id": "s-bmcg",
+          "kind": "output",
+          "title": "TOOR DAL"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-25T06:18:08.252Z"
+    },
+    {
+      "id": "selling-neem-kernel-commercially",
+      "commodityId": "neem",
+      "createdAt": "2026-10-24T07:30:00Z",
+      "media": [
+        {
+          "assetId": "f42c2ef4ba305811e9eeadec27770f7e",
+          "category": "process",
+          "contentType": "video/mp4",
+          "title": "Animated flowchart — all three neem processes"
+        }
+      ],
+      "name": "Selling Neem Kernel Commercially",
+      "notes": "",
+      "order": 3,
+      "outputs": [
+        {
+          "name": "Cleaned neem kernel",
+          "note": "Ready to sell"
+        }
+      ],
+      "steps": [
+        {
+          "id": "s01",
+          "kind": "ref",
+          "ref": "neem-kernel-process",
+          "spec": "Neem kernel from Step 13",
+          "title": "Neem Kernel Process"
+        },
+        {
+          "id": "s14",
+          "kind": "elevator",
+          "spec": "5-inch cup",
+          "title": "Bucket elevator"
+        },
+        {
+          "id": "s15",
+          "kind": "storage",
+          "title": "Storage bin"
+        },
+        {
+          "id": "s16",
+          "kind": "machine",
+          "model": "NN3000",
+          "spec": "Reverse process, with rice dimple screen",
+          "title": "Destoner"
+        },
+        {
+          "id": "s17",
+          "kind": "elevator",
+          "spec": "5-inch cup",
+          "title": "Bucket elevator"
+        },
+        {
+          "id": "s18",
+          "kind": "machine",
+          "model": "NN3000",
+          "spec": "Removing stones",
+          "title": "Destoner"
+        }
+      ],
+      "summary": "The Neem Kernel Process, followed by a second cleaning line for the kernel.",
+      "updatedAt": "2026-10-24T07:30:00Z"
+    },
+    {
+      "id": "skin-and-weight-less-particles-removing-3qln",
+      "commodityId": "cashewnut-gc9c",
+      "createdAt": "2026-11-28T06:50:44.694Z",
+      "media": [],
+      "name": "SKIN AND WEIGHT LESS PARTICLES REMOVING",
+      "notes": "",
+      "order": 2,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-5ou7",
+          "kind": "input",
+          "title": "CASHEWNUT"
+        },
+        {
+          "id": "s-tfs0",
+          "kind": "machine",
+          "model": "500 & 3000",
+          "notes": "REVERSE PROCESS",
+          "title": "DESTONER WITH ASPIRATOR"
+        },
+        {
+          "id": "s-3bn8",
+          "kind": "output",
+          "title": "CASHEWNUT"
+        }
+      ],
+      "summary": "REVERSE PROCESS",
+      "updatedAt": "2026-11-28T06:50:44.694Z"
+    },
+    {
+      "id": "skin-removing-and-cleaning-2j08",
+      "commodityId": "corn-yw7p",
+      "createdAt": "2026-11-28T06:21:21.388Z",
+      "media": [],
+      "name": "SKIN AND UNMATURE SEEDS REMOVING",
+      "notes": "",
+      "order": 2,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-b62b",
+          "kind": "input",
+          "title": "CORN"
+        },
+        {
+          "id": "s-ecgo",
+          "kind": "machine",
+          "model": "250 & 3000",
+          "title": "DESTONER WITH HOPPER"
+        },
+        {
+          "id": "s-6efq",
+          "kind": "output",
+          "title": "CORN"
+        }
+      ],
+      "summary": "REVERSE PROCESS",
+      "updatedAt": "2026-11-28T06:22:10.044Z"
+    },
+    {
+      "id": "stick-and-weight-less-particles-removing-1exq",
+      "commodityId": "big-cumin-seeds-bo3q",
+      "createdAt": "2026-11-28T07:03:23.214Z",
+      "media": [],
+      "name": "STICK AND WEIGHT LESS PARTICLES REMOVING",
+      "notes": "",
+      "order": 2,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-j9ds",
+          "kind": "input",
+          "title": "BIG CUMIN SEEDS"
+        },
+        {
+          "id": "s-ln3a",
+          "kind": "machine",
+          "model": "250 & 3000",
+          "title": "HOPPER WITH DESTONER"
+        },
+        {
+          "id": "s-xr95",
+          "kind": "output",
+          "title": "BIG CUMIN SEEDS"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T08:48:14.955Z"
+    },
+    {
+      "id": "stick-and-weight-less-particles-removing-t1ch",
+      "commodityId": "cumin-seeds-bgwd",
+      "createdAt": "2026-11-28T06:11:57.083Z",
+      "media": [],
+      "name": "STICK AND WEIGHT LESS PARTICLES REMOVING",
+      "notes": "",
+      "order": 2,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-r8dv",
+          "kind": "input",
+          "title": "CUMIN SEEDS"
+        },
+        {
+          "id": "s-ujhg",
+          "kind": "machine",
+          "model": "250 & 3000",
+          "notes": "REVERSE PROCESS",
+          "title": "DESTONER WITH HOPPER"
+        },
+        {
+          "id": "s-saef",
+          "kind": "output",
+          "title": "CUMIN SEEDS"
+        }
+      ],
+      "summary": "REVERSE PROCESS",
+      "updatedAt": "2026-11-28T06:12:10.796Z"
+    },
+    {
+      "id": "ston-e-removing-and-fine-dust-removing-yarm",
+      "commodityId": "fenugreek-seeds-iys2",
+      "createdAt": "2026-11-28T06:08:55.451Z",
+      "media": [],
+      "name": "STONE REMOVING AND FINE DUST REMOVING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-ywyw",
+          "kind": "input",
+          "title": "FENUGREEK SEEDS"
+        },
+        {
+          "id": "s-iuso",
+          "kind": "elevator",
+          "spec": "5 INCH CUP",
+          "title": "BUCKET ELEVATOR"
+        },
+        {
+          "id": "s-v0pi",
+          "kind": "machine",
+          "model": "250 & 3000",
+          "title": "3 IN 1 (ADG)"
+        },
+        {
+          "id": "s-mudx",
+          "kind": "output",
+          "title": "FENUGREEK SEEDS"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T12:18:07.883Z"
+    },
+    {
+      "id": "stone-and-fine-dust-removing-r1km",
+      "commodityId": "chia-seeds-f163",
+      "createdAt": "2026-11-28T06:41:51.629Z",
+      "media": [],
+      "name": "STONE AND FINE DUST REMOVING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-pr91",
+          "kind": "input",
+          "title": "CHIA SEEDS"
+        },
+        {
+          "id": "s-gsso",
+          "kind": "machine",
+          "notes": "RAGI SCREEN",
+          "title": "3 IN 1 (ADG)"
+        },
+        {
+          "id": "s-shbu",
+          "kind": "output",
+          "title": "CHIA SEEDS"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T06:41:51.629Z"
+    },
+    {
+      "id": "stone-and-fine-particles-removing-f5jj",
+      "commodityId": "channa-dal-fpi9",
+      "createdAt": "2026-11-28T06:44:49.693Z",
+      "media": [],
+      "name": "STONE AND FINE PARTICLES REMOVING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-yqtg",
+          "kind": "input",
+          "title": "CHANNA DAL"
+        },
+        {
+          "id": "s-ex8z",
+          "kind": "elevator",
+          "title": "Z TYPE CONVEYOR"
+        },
+        {
+          "id": "s-x5pe",
+          "kind": "machine",
+          "model": "250 & 3000",
+          "title": "3 IN 1 (ADG)"
+        },
+        {
+          "id": "s-m4k5",
+          "kind": "output",
+          "title": "CHANNA DAL"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T06:44:49.693Z"
+    },
+    {
+      "id": "stone-and-fine-powder-removing-en0k",
+      "commodityId": "mustard-seeds-g1mv",
+      "createdAt": "2026-11-25T07:02:28.923Z",
+      "media": [],
+      "name": "STONE AND FINE POWDER REMOVING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-zmiq",
+          "kind": "input",
+          "title": "MUSTARD SEEDS"
+        },
+        {
+          "id": "s-m17h",
+          "kind": "elevator",
+          "title": "BELT CONVEYOR"
+        },
+        {
+          "id": "s-0fys",
+          "kind": "machine",
+          "model": "NN3000 (250&3000)",
+          "notes": "RAGI SCREEN",
+          "title": "3 IN 1(ADG)"
+        },
+        {
+          "id": "s-m0l7",
+          "kind": "output",
+          "title": "MUSTARD SEEDS"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-25T07:02:28.923Z"
+    },
+    {
+      "id": "stone-and-husk-removing-broken-rice-sepa-xvyb",
+      "commodityId": "rice-yogh",
+      "createdAt": "2026-11-25T06:50:27.499Z",
+      "media": [],
+      "name": "STONE AND HUSK REMOVING , BROKEN RICE SEPARATING AND",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-ehtf",
+          "kind": "input",
+          "title": "RICE"
+        },
+        {
+          "id": "s-cmq6",
+          "kind": "elevator",
+          "spec": "5 INCH CUP",
+          "title": "BUCKET ELEVATOR"
+        },
+        {
+          "id": "s-phne",
+          "kind": "machine",
+          "model": "NN3000",
+          "title": "3 IN 1 (ADG)"
+        },
+        {
+          "id": "s-megh",
+          "kind": "output",
+          "title": "RICE"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-25T06:50:27.499Z"
+    },
+    {
+      "id": "stone-dust-and-broken-dal-removing-d32w",
+      "commodityId": "moong-dal-cqq8",
+      "createdAt": "2026-11-25T07:06:33.970Z",
+      "media": [],
+      "name": "STONE DUST AND BROKEN DAL REMOVING",
+      "notes": "",
+      "order": 2,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-qs4z",
+          "kind": "input",
+          "title": "MOONG DAL"
+        },
+        {
+          "id": "s-gf0o",
+          "kind": "elevator",
+          "spec": "5 INCH CUP",
+          "title": "BUCKET ELVATOR"
+        },
+        {
+          "id": "s-7ypf",
+          "kind": "machine",
+          "model": "NN3000",
+          "title": "3 IN 1 (ADG)"
+        },
+        {
+          "id": "s-p9b9",
+          "kind": "output",
+          "title": "MOONG DAL"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T10:26:08.331Z"
+    },
+    {
+      "id": "stone-dust-and-fine-powder-cleaning-grad-81kk",
+      "commodityId": "kambu-on3c",
+      "createdAt": "2026-11-25T07:14:23.050Z",
+      "media": [],
+      "name": "STONE DUST AND FINE POWDER CLEANING GRADING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-u6d9",
+          "kind": "input",
+          "title": "KAMBU"
+        },
+        {
+          "id": "s-m9nr",
+          "kind": "machine",
+          "spec": "5 INCH CUP",
+          "title": "BUCKET ELVATOR"
+        },
+        {
+          "id": "s-e14n",
+          "kind": "machine",
+          "model": "NN3000",
+          "notes": "RAGI SCREEN",
+          "title": "3 IN 1 (ADG)"
+        },
+        {
+          "id": "s-mgg4",
+          "kind": "output",
+          "title": "KAMBU"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T10:26:52.371Z"
+    },
+    {
+      "id": "stone-dust-removing-and-grading-1gp6",
+      "commodityId": "jatropha-bpqb",
+      "createdAt": "2026-11-25T07:18:57.154Z",
+      "media": [],
+      "name": "STONE DUST REMOVING AND GRADING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-wu64",
+          "kind": "input",
+          "title": "JATROPHA"
+        },
+        {
+          "id": "s-fa0o",
+          "kind": "machine",
+          "spec": "5 INCH CUP",
+          "title": "BUCKET ELEVATOR"
+        },
+        {
+          "id": "s-a5ml",
+          "kind": "machine",
+          "model": "NN3000",
+          "title": "3 IN 1"
+        },
+        {
+          "id": "s-d1lb",
+          "kind": "output",
+          "title": "JATROPHA"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-25T07:18:57.154Z"
+    },
+    {
+      "id": "stone-fine-dust-and-grading-1z1c",
+      "commodityId": "maize-va2a",
+      "createdAt": "2026-11-25T07:11:39.746Z",
+      "media": [],
+      "name": "STONE FINE DUST AND GRADING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-13vw",
+          "kind": "input",
+          "title": "MAIZE"
+        },
+        {
+          "id": "s-65vy",
+          "kind": "elevator",
+          "spec": "5 INCH CUP",
+          "title": "BUCKET ELEVATOR"
+        },
+        {
+          "id": "s-pz4w",
+          "kind": "machine",
+          "model": "NN3000",
+          "title": "3 IN 1 (ADG)"
+        },
+        {
+          "id": "s-jl4b",
+          "kind": "output",
+          "title": "MAIZE"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T10:26:25.931Z"
+    },
+    {
+      "id": "stone-fine-dust-broken-dal-removing-4kr8",
+      "commodityId": "moong-dal-cqq8",
+      "createdAt": "2026-11-25T07:05:18.682Z",
+      "media": [],
+      "name": "STONE , FINE DUST BROKEN DAL REMOVING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-z1t9",
+          "kind": "input",
+          "title": "MOONG DAL"
+        },
+        {
+          "id": "s-gs4m",
+          "kind": "machine",
+          "spec": "5 INCH CUP",
+          "title": "BUCKET ELVATOR"
+        },
+        {
+          "id": "s-5ohi",
+          "kind": "machine",
+          "model": "NN3000",
+          "title": "3 IN 1 (AGD)"
+        },
+        {
+          "id": "s-4fkw",
+          "kind": "elevator",
+          "spec": "5 INCH CUP",
+          "title": "BUCKET ELEVATOR"
+        },
+        {
+          "id": "s-hdg8",
+          "kind": "machine",
+          "model": "NN3000",
+          "notes": "STONE REMOVING",
+          "title": "DESTONER"
+        },
+        {
+          "id": "s-z0oa",
+          "kind": "output",
+          "title": "MOONG DAL"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-25T07:05:18.682Z"
+    },
+    {
+      "id": "stone-removing-5d67",
+      "commodityId": "carbon-xc8v",
+      "createdAt": "2026-12-07T10:56:53.459Z",
+      "media": [],
+      "name": "STONE REMOVING",
+      "notes": "",
+      "order": 2,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-pi0y",
+          "kind": "input",
+          "title": "CARBON"
+        },
+        {
+          "id": "s-po7g",
+          "kind": "elevator",
+          "spec": "5 INCH CUP",
+          "title": "BUCKET ELEVATOR / Z TYPE ELEVATOR"
+        },
+        {
+          "id": "s-hm5l",
+          "kind": "machine",
+          "model": "NN3000",
+          "title": "DESTONER WITH HOPPER"
+        },
+        {
+          "id": "s-18h1",
+          "kind": "output",
+          "title": "CARBON"
+        }
+      ],
+      "summary": "BELOW 8mm",
+      "updatedAt": "2026-12-07T10:56:53.459Z"
+    },
+    {
+      "id": "stone-removing-73n6",
+      "commodityId": "tarmarind-seeds-wxtu",
+      "createdAt": "2026-11-25T06:23:46.212Z",
+      "media": [],
+      "name": "STONE REMOVING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-7afx",
+          "kind": "input",
+          "title": "TARMARIND SEEDS"
+        },
+        {
+          "id": "s-b3fi",
+          "kind": "elevator",
+          "spec": "5 INCH CUP",
+          "title": "BUCKET ELEVATOR"
+        },
+        {
+          "id": "s-2eui",
+          "kind": "machine",
+          "model": "NN3000",
+          "notes": "BUTTERFLY OR RICE SCREEN",
+          "title": "3 IN 1 (ADG)"
+        },
+        {
+          "id": "s-32hv",
+          "kind": "output",
+          "title": "TARMARIND SEEDS"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-25T08:42:52.564Z"
+    },
+    {
+      "id": "stone-removing-7hqj",
+      "commodityId": "carbon-xc8v",
+      "createdAt": "2026-12-07T10:58:33.091Z",
+      "media": [],
+      "name": "STONE REMOVING",
+      "notes": "",
+      "order": 3,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-9kfd",
+          "kind": "input",
+          "title": "CARBON"
+        },
+        {
+          "id": "s-qsdi",
+          "kind": "elevator",
+          "spec": "5 INCH CUP",
+          "title": "BUCKET ELEVATOR / Z TYPE ELEVATOR"
+        },
+        {
+          "id": "s-128h",
+          "kind": "machine",
+          "model": "NN4000",
+          "title": "PPC"
+        },
+        {
+          "id": "s-e59a",
+          "kind": "output",
+          "title": "CARBON"
+        }
+      ],
+      "summary": "ABOVE 8mm",
+      "updatedAt": "2026-12-07T10:58:33.091Z"
+    },
+    {
+      "id": "stone-removing-and-cleaning-8f0b",
+      "commodityId": "green-gram-aatm",
+      "createdAt": "2026-11-28T06:00:25.347Z",
+      "media": [],
+      "name": "STONE REMOVING AND CLEANING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-9dgb",
+          "kind": "input",
+          "title": "GREEN GRAM"
+        },
+        {
+          "id": "s-fr2h",
+          "kind": "elevator",
+          "spec": "5 INCH CUP",
+          "title": "BUCKET ELEVATOR"
+        },
+        {
+          "id": "s-s3jt",
+          "kind": "machine",
+          "model": "250 & 3000",
+          "title": "3 IN 1 (ADG)"
+        },
+        {
+          "id": "s-m836",
+          "kind": "output",
+          "title": "GREEN GRAM"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T06:00:25.347Z"
+    },
+    {
+      "id": "stone-removing-and-cleaning-amu2",
+      "commodityId": "green-peas-qgvc",
+      "createdAt": "2026-11-25T07:26:48.562Z",
+      "media": [],
+      "name": "STONE REMOVING AND CLEANING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-6azv",
+          "kind": "input",
+          "title": "GREEN PEAS"
+        },
+        {
+          "id": "s-q4ny",
+          "kind": "elevator",
+          "title": "Z TYPE COVEYOR"
+        },
+        {
+          "id": "s-4p4m",
+          "kind": "machine",
+          "model": "NN3000",
+          "notes": "FINE DUST AND BROKEN PEAS REMOVING",
+          "title": "3 IN 1 (ADG)"
+        },
+        {
+          "id": "s-u6t8",
+          "kind": "output",
+          "title": "GREEN PEAS"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T10:29:15.091Z"
+    },
+    {
+      "id": "stone-removing-and-fine-dust-e51k",
+      "commodityId": "herbal-dried-leaves-gsbb",
+      "createdAt": "2026-11-25T07:22:30.650Z",
+      "media": [],
+      "name": "STONE REMOVING AND FINE DUST",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-8gou",
+          "kind": "input",
+          "title": "HERBAL DRIED LEAVES"
+        },
+        {
+          "id": "s-qjqk",
+          "kind": "machine",
+          "model": "NN1000",
+          "title": "DESTONER WITH GRADER"
+        },
+        {
+          "id": "s-krbi",
+          "kind": "output",
+          "title": "HERBAL DRIED LEAVES"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-25T07:22:30.650Z"
+    },
+    {
+      "id": "stone-removing-and-fine-dust-from-whole--urlj",
+      "commodityId": "turmeric-k2ik",
+      "createdAt": "2026-11-25T06:13:50.740Z",
+      "media": [],
+      "name": "STONE REMOVING AND FINE DUST FROM WHOLE TURMERIC",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-oub0",
+          "kind": "input",
+          "title": "TURMERIC"
+        },
+        {
+          "id": "s-kdw7",
+          "kind": "elevator",
+          "title": "BELT CONVEYOR"
+        },
+        {
+          "id": "s-qtzf",
+          "kind": "machine",
+          "model": "NN4000",
+          "spec": "BUTTERFLY SCREEN",
+          "title": "DESTONER (PPC)"
+        },
+        {
+          "id": "s-xl2y",
+          "kind": "output",
+          "title": "TURMERIC"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-25T08:42:10.788Z"
+    },
+    {
+      "id": "stone-removing-and-garding-eajx",
+      "commodityId": "kadukkai-2p3v",
+      "createdAt": "2026-11-25T07:16:53.298Z",
+      "media": [],
+      "name": "STONE REMOVING AND GARDING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-efmg",
+          "kind": "input",
+          "title": "KADUKKAI"
+        },
+        {
+          "id": "s-lrab",
+          "kind": "elevator",
+          "spec": "5 INCH CUP",
+          "title": "BUCKET ELEVATOR"
+        },
+        {
+          "id": "s-5awv",
+          "kind": "machine",
+          "model": "NN3000",
+          "title": "3 IN 1 (ADG)"
+        },
+        {
+          "id": "s-yk3c",
+          "kind": "output",
+          "title": "KADUKKAI"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T10:27:17.155Z"
+    },
+    {
+      "id": "stone-removing-and-skin-husk-removing-tdub",
+      "commodityId": "corn-yw7p",
+      "createdAt": "2026-11-28T06:19:17.276Z",
+      "media": [],
+      "name": "STONE REMOVING AND SKIN HUSK REMOVING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-hvz4",
+          "kind": "input",
+          "title": "CORN"
+        },
+        {
+          "id": "s-49pc",
+          "kind": "machine",
+          "model": "250 & 3000",
+          "title": "3 IN 1 (ADG)"
+        },
+        {
+          "id": "s-nt6v",
+          "kind": "output",
+          "title": "CORN"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T06:19:17.276Z"
+    },
+    {
+      "id": "stone-removing-fine-dust-and-sand-with-g-nr8s",
+      "commodityId": "sunflower-seeds-tjsr",
+      "createdAt": "2026-11-25T06:27:42.988Z",
+      "media": [],
+      "name": "STONE REMOVING(FINE DUST AND SAND) WITH GRADING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-3i51",
+          "kind": "input",
+          "title": "SUNFLOWER SEEDS"
+        },
+        {
+          "id": "s-ldv8",
+          "kind": "elevator",
+          "spec": "5 INCH CUP",
+          "title": "BUCKET ELEVATOR"
+        },
+        {
+          "id": "s-wpr1",
+          "kind": "machine",
+          "model": "NN3000",
+          "title": "3 IN 1 (ADG)"
+        },
+        {
+          "id": "s-3x6c",
+          "kind": "output",
+          "title": "SUNFLOWER SEEDS"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-25T08:43:04.596Z"
+    },
+    {
+      "id": "stone-removing-from-broken-turmeric-iblm",
+      "commodityId": "turmeric-k2ik",
+      "createdAt": "2026-11-25T06:15:47.092Z",
+      "media": [],
+      "name": "STONE REMOVING FROM BROKEN TURMERIC",
+      "notes": "",
+      "order": 2,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-o2st",
+          "kind": "input",
+          "title": "TURMERIC"
+        },
+        {
+          "id": "s-gn4l",
+          "kind": "elevator",
+          "model": "NN4000",
+          "title": "BELT CONVEYOR"
+        },
+        {
+          "id": "s-cfzk",
+          "kind": "machine",
+          "model": "NN4000",
+          "title": "ASPIRATOR WITH DESTONER (PPC)"
+        },
+        {
+          "id": "s-qh8r",
+          "kind": "output",
+          "title": "TURMERIC"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-25T06:15:47.092Z"
+    },
+    {
+      "id": "stone-removing-mo7k",
+      "commodityId": "cardamom-seeds-rdq6",
+      "createdAt": "2026-11-28T06:55:58.926Z",
+      "media": [],
+      "name": "STONE REMOVING",
+      "notes": "",
+      "order": 2,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-r7os",
+          "kind": "input",
+          "title": "CARDAMOM SEEDS"
+        },
+        {
+          "id": "s-uvg9",
+          "kind": "machine",
+          "model": "250 & 3000",
+          "title": "DESTONER WITH HOPPER"
+        },
+        {
+          "id": "s-ii9p",
+          "kind": "output",
+          "title": "CARDAMOM SEEDS"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T06:55:58.926Z"
+    },
+    {
+      "id": "stone-removing-rssb",
+      "commodityId": "cocoa-bean-vp8n",
+      "createdAt": "2026-11-28T06:37:40.109Z",
+      "media": [],
+      "name": "STONE REMOVING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-pets",
+          "kind": "input",
+          "title": "COCOA BEAN"
+        },
+        {
+          "id": "s-y9v9",
+          "kind": "elevator",
+          "title": "Z TYPE CONVEYOR"
+        },
+        {
+          "id": "s-oa8d",
+          "kind": "machine",
+          "model": "500 & 3000",
+          "title": "GRADER WITH ASPIRATOR"
+        },
+        {
+          "id": "s-3a56",
+          "kind": "elevator",
+          "title": "Z TYPE CONVEYOR"
+        },
+        {
+          "id": "s-yelm",
+          "kind": "machine",
+          "model": "500 & 3000",
+          "title": "DESTONER WITH HOPPER"
+        },
+        {
+          "id": "s-5env",
+          "kind": "output",
+          "title": "COCOA BEAN"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T06:37:40.109Z"
+    },
+    {
+      "id": "stone-removing-u0b0",
+      "commodityId": "coriander-seeds-vdh1",
+      "createdAt": "2026-11-28T06:24:40.484Z",
+      "media": [],
+      "name": "STONE REMOVING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-40yx",
+          "kind": "input",
+          "title": "CORIANDER SEEDS"
+        },
+        {
+          "id": "s-ldja",
+          "kind": "elevator",
+          "title": "Z TYPE CONVEYOR"
+        },
+        {
+          "id": "s-33lv",
+          "kind": "machine",
+          "model": "4000",
+          "title": "ASPIRATOR WITH PPC"
+        },
+        {
+          "id": "s-2sol",
+          "kind": "output",
+          "title": "CORIANDER SEEDS"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T06:24:40.484Z"
+    },
+    {
+      "id": "stone-removing-ve2f",
+      "commodityId": "cardamom-cwzw",
+      "createdAt": "2026-11-28T06:58:03.701Z",
+      "media": [],
+      "name": "STONE REMOVING",
+      "notes": "",
+      "order": 2,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-02ga",
+          "kind": "input",
+          "title": "CARDAMOM"
+        },
+        {
+          "id": "s-f2rb",
+          "kind": "elevator",
+          "title": "Z TYPE CONVEYOR"
+        },
+        {
+          "id": "s-dji0",
+          "kind": "machine",
+          "model": "250 & 3000",
+          "title": "DESTONER WITH HOPPER"
+        },
+        {
+          "id": "s-mmcc",
+          "kind": "output",
+          "title": "CARDAMOM"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T06:58:03.701Z"
+    },
+    {
+      "id": "stone-removing-with-grading-z9dr",
+      "commodityId": "groundnut-rnco",
+      "createdAt": "2026-11-25T07:24:52.970Z",
+      "media": [],
+      "name": "STONE REMOVING WITH GRADING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-rmgh",
+          "kind": "input",
+          "title": "GROUNDNUT"
+        },
+        {
+          "id": "s-3kyk",
+          "kind": "machine",
+          "notes": "(ONLY FOR OIL PURPOSE USING)",
+          "spec": "5 INCH CUP",
+          "title": "BUCKET ELVATOR"
+        },
+        {
+          "id": "s-ugwj",
+          "kind": "machine",
+          "model": "NN 3000",
+          "title": "3 IN 1 (ADG)"
+        },
+        {
+          "id": "s-rofs",
+          "kind": "output",
+          "title": "GROUND NUT"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T10:28:23.299Z"
+    },
+    {
+      "id": "stone-removing-zbfq",
+      "commodityId": "solam-glb1",
+      "createdAt": "2026-11-25T06:31:11.467Z",
+      "media": [],
+      "name": "STONE REMOVING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-zx84",
+          "kind": "input",
+          "title": "SOLAM"
+        },
+        {
+          "id": "s-20m2",
+          "kind": "elevator",
+          "spec": "5 INCH CUP",
+          "title": "BUCKET ELEVATOR"
+        },
+        {
+          "id": "s-bmdx",
+          "kind": "machine",
+          "model": "NN3000",
+          "notes": "(STONE AND SKIN REMOVING)",
+          "title": "3 IN 1 (ADG) (PPC)"
+        },
+        {
+          "id": "s-q80x",
+          "kind": "output",
+          "title": "SOLAM"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-25T08:43:17.532Z"
+    },
+    {
+      "id": "stone-reoving-and-dust-removing-qnbw",
+      "commodityId": "cumin-seeds-bgwd",
+      "createdAt": "2026-11-28T06:10:43.147Z",
+      "media": [],
+      "name": "STONE REOVING AND DUST REMOVING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-jia9",
+          "kind": "input",
+          "title": "CUMIN SEEDS"
+        },
+        {
+          "id": "s-w9mq",
+          "kind": "machine",
+          "title": "3 IN 1 (ADG)"
+        },
+        {
+          "id": "s-g4ls",
+          "kind": "output",
+          "title": "CUMIN SEEDS"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T06:10:43.147Z"
+    },
+    {
+      "id": "stone-sand-and-fine-dust-cleaning-xs6g",
+      "commodityId": "ragi-fmlf",
+      "createdAt": "2026-11-25T06:52:00.499Z",
+      "media": [],
+      "name": "STONE SAND AND FINE DUST CLEANING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-7dme",
+          "kind": "input",
+          "title": "RAGI"
+        },
+        {
+          "id": "s-d04c",
+          "kind": "elevator",
+          "spec": "5 INCH CUP",
+          "title": "BUCKET ELEVATOR"
+        },
+        {
+          "id": "s-aq2n",
+          "kind": "machine",
+          "model": "NN3000",
+          "notes": "RAGI SCREEN",
+          "title": "3 IN 1 (ADG)"
+        },
+        {
+          "id": "s-v50i",
+          "kind": "output",
+          "title": "RAGI"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-25T06:52:00.499Z"
+    },
+    {
+      "id": "stone-sand-and-fine-dust-removing-ichy",
+      "commodityId": "samai-n0cp",
+      "createdAt": "2026-11-25T06:42:46.355Z",
+      "media": [],
+      "name": "STONE SAND AND FINE DUST REMOVING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-9v7b",
+          "kind": "input",
+          "title": "SAMAI"
+        },
+        {
+          "id": "s-om0r",
+          "kind": "machine",
+          "model": "NN3000 (250&3000)",
+          "title": "3 IN 1 (ADG)"
+        },
+        {
+          "id": "s-qk4e",
+          "kind": "output",
+          "title": "SAMAI"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T10:00:56.647Z"
+    },
+    {
+      "id": "stone-sand-and-fine-dust-removing-jxa1",
+      "commodityId": "sesame-seeds-atc0",
+      "createdAt": "2026-11-25T06:35:12.859Z",
+      "media": [],
+      "name": "STONE , SAND AND FINE DUST REMOVING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-9cde",
+          "kind": "input",
+          "title": "SESAME SEEDS"
+        },
+        {
+          "id": "s-hei1",
+          "kind": "elevator",
+          "spec": "5INCH CUP",
+          "title": "BUCKET ELEVATOR"
+        },
+        {
+          "id": "s-yjl9",
+          "kind": "machine",
+          "model": "8X3",
+          "title": "GRADER WITH ASPIRATOR"
+        },
+        {
+          "id": "s-jg9v",
+          "kind": "machine",
+          "model": "NN3000",
+          "notes": "RAGI SCREEN",
+          "title": "DESTONER WITH HOPPER"
+        },
+        {
+          "id": "s-2xkr",
+          "kind": "output",
+          "title": "SESAME SEEDS"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-25T08:43:27.933Z"
+    },
+    {
+      "id": "stone-sand-and-fine-dust-removing-zwbt",
+      "commodityId": "sesame-seeds-atc0",
+      "createdAt": "2026-11-25T06:40:05.259Z",
+      "media": [],
+      "name": "STONE SAND AND FINE DUST REMOVING",
+      "notes": "",
+      "order": 3,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-f3j6",
+          "kind": "input",
+          "title": "SESAME SEEDS"
+        },
+        {
+          "id": "s-2k7x",
+          "kind": "elevator",
+          "spec": "5 INCH CUP",
+          "title": "BUCKET ELVATOR"
+        },
+        {
+          "id": "s-nb13",
+          "kind": "machine",
+          "model": "NN2000",
+          "notes": "RAGI SCREEN",
+          "title": "NEW TYPE (ASPIRATOR GRADER DESTONER)"
+        },
+        {
+          "id": "s-tbdn",
+          "kind": "output",
+          "title": "SESAME SEEDS"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-25T08:43:46.972Z"
+    },
+    {
+      "id": "stone-sand-and-weight-particles-removing-mqp6",
+      "commodityId": "coir-ggnf",
+      "createdAt": "2026-11-28T06:27:47.284Z",
+      "media": [],
+      "name": "STONE  SAND AND WEIGHT PARTICLES REMOVING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-gvwr",
+          "kind": "input",
+          "title": "COIR"
+        },
+        {
+          "id": "s-hhy9",
+          "kind": "machine",
+          "model": "3000",
+          "notes": "COIR DIMPLE SCREEN",
+          "title": "DESTONER WITH HOPPER"
+        },
+        {
+          "id": "s-ksku",
+          "kind": "output",
+          "title": "COIR"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T06:27:47.284Z"
+    },
+    {
+      "id": "stone-sand-fine-dust-removing-90x2",
+      "commodityId": "sesame-seeds-atc0",
+      "createdAt": "2026-11-25T06:37:23.371Z",
+      "media": [],
+      "name": "STONE SAND FINE DUST REMOVING",
+      "notes": "",
+      "order": 2,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-x5x7",
+          "kind": "input",
+          "title": "SESAME SEEDS"
+        },
+        {
+          "id": "s-ys5v",
+          "kind": "machine",
+          "spec": "5 INCH CUP",
+          "title": "BUCKET ELEVATOR"
+        },
+        {
+          "id": "s-94fr",
+          "kind": "machine",
+          "model": "NN3000 (250&3000)",
+          "notes": "RAGI SCREEN",
+          "title": "3 IN 1 (ADG)"
+        },
+        {
+          "id": "s-x06m",
+          "kind": "output",
+          "title": "SESAME SEEDS"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T10:00:35.776Z"
+    },
+    {
+      "id": "stone-skin-and-dust-removing-o22d",
+      "commodityId": "cucumber-seeds-sa86",
+      "createdAt": "2026-11-28T06:13:32.115Z",
+      "media": [],
+      "name": "STONE SKIN AND DUST REMOVING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-sexk",
+          "kind": "input",
+          "title": "CUCUMBER SEEDS"
+        },
+        {
+          "id": "s-tzpx",
+          "kind": "machine",
+          "model": "250 & 3000",
+          "title": "3 IN 1"
+        },
+        {
+          "id": "s-8vuu",
+          "kind": "output",
+          "title": "CUCUMBR SEEDS"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T06:13:32.115Z"
+    },
+    {
+      "id": "stone-stick-and-fine-dust-removing-o5a4",
+      "commodityId": "clove-5xy5",
+      "createdAt": "2026-11-28T06:39:22.541Z",
+      "media": [],
+      "name": "STONE STICK AND FINE DUST REMOVING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-o26l",
+          "kind": "input",
+          "title": "CLOVE"
+        },
+        {
+          "id": "s-ngud",
+          "kind": "elevator",
+          "title": "Z TYPE CONVEYOR"
+        },
+        {
+          "id": "s-fs60",
+          "kind": "machine",
+          "model": "250 & 3000",
+          "title": "3 IN 1 (ADG)"
+        },
+        {
+          "id": "s-hdf9",
+          "kind": "output",
+          "title": "CLOVE"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T06:39:22.541Z"
+    },
+    {
+      "id": "stone-with-grading-and-finr-dust-removin-peuz",
+      "commodityId": "big-cumin-seeds-bo3q",
+      "createdAt": "2026-11-28T07:02:18.222Z",
+      "media": [],
+      "name": "STONE WITH GRADING AND FINR DUST REMOVING",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-zlue",
+          "kind": "input",
+          "title": "BIG CUMIN SEEDS"
+        },
+        {
+          "id": "s-ds4g",
+          "kind": "machine",
+          "model": "250 & 3000",
+          "title": "3 IN 1 (ADG)"
+        },
+        {
+          "id": "s-1bwq",
+          "kind": "output",
+          "title": "BIG CUMIN SEEDS"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-28T07:04:03.246Z"
+    },
+    {
+      "id": "urad-dal-cleaning-andn",
+      "commodityId": "urad-dal-9m7o",
+      "createdAt": "2026-11-25T06:04:47.309Z",
+      "media": [],
+      "name": "urad dal cleaning",
+      "notes": "",
+      "order": 1,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-p4zs",
+          "kind": "input",
+          "title": "urad dal"
+        },
+        {
+          "id": "s-3qgf",
+          "kind": "elevator",
+          "spec": "5 INCH CUP",
+          "title": "Bucket elevator"
+        },
+        {
+          "id": "s-1a2y",
+          "kind": "machine",
+          "model": "NN3000",
+          "title": "3 IN 1 (ADG)"
+        },
+        {
+          "id": "s-pu18",
+          "kind": "output",
+          "title": "CLEANED URAD"
+        }
+      ],
+      "summary": "",
+      "updatedAt": "2026-11-25T08:41:32.845Z"
+    },
+    {
+      "id": "weight-less-particles-wyrg",
+      "commodityId": "chia-seeds-f163",
+      "createdAt": "2026-11-28T06:43:09.541Z",
+      "media": [],
+      "name": "WEIGHT LESS PARTICLES REMOVING",
+      "notes": "",
+      "order": 2,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-tbhp",
+          "kind": "input",
+          "title": "CHIA SEEDS"
+        },
+        {
+          "id": "s-m0oa",
+          "kind": "machine",
+          "notes": "RAGI SCREEN",
+          "title": "DESTONER WITH HOPPER"
+        },
+        {
+          "id": "s-ipx6",
+          "kind": "output",
+          "title": "CHIA SEEDS"
+        }
+      ],
+      "summary": "REVERSE PROCESS",
+      "updatedAt": "2026-11-30T03:43:56.672Z"
+    },
+    {
+      "id": "wheat-cleaning-g0cj",
+      "commodityId": "wheat-6kyh",
+      "createdAt": "2026-11-25T06:00:31.133Z",
+      "media": [],
+      "name": "Wheat cleaning",
+      "notes": "",
+      "order": 2,
+      "outputs": [],
+      "steps": [
+        {
+          "id": "s-qe4x",
+          "kind": "input",
+          "title": "wheat"
+        },
+        {
+          "id": "s-m1s7",
+          "kind": "elevator",
+          "model": "5 inch cup",
+          "power": "1 HP 960 RPM",
+          "spec": "cotton nylon",
+          "title": "bucket elevator"
+        },
+        {
+          "id": "s-7yys",
+          "kind": "machine",
+          "notes": "capacity depends on customer",
+          "title": "3 IN 1 (ADG)"
+        },
+        {
+          "id": "s-nlbh",
+          "kind": "output",
+          "title": "clean wheat"
+        }
+      ],
+      "summary": "to remove dust stone and broken",
+      "updatedAt": "2026-11-25T06:00:31.133Z"
+    }
+  ]
 }
