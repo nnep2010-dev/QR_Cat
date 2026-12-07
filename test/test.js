@@ -5,7 +5,7 @@ import crypto from 'node:crypto';
 import assert from 'node:assert';
 
 const sent = [], forwarded = [];
-const db = { expo_sessions: {}, expo_seen_messages: new Set(), expo_leads: [] };
+const db = { expo_sessions: {}, expo_seen_messages: new Set(), expo_leads: [], expo_scans: [] };
 
 const listen = (port, fn) => new Promise((r) => {
   const s = http.createServer((req, res) => {
@@ -21,6 +21,9 @@ const supa = await listen(4903, (req, res, b) => {
   const u = new URL(req.url, 'http://x');
   const table = u.pathname.replace('/rest/v1/', '');
   const send = (o) => { res.setHeader('content-type', 'application/json'); res.end(o === undefined ? '' : JSON.stringify(o)); };
+  if (table === 'expo_sessions' && req.method === 'GET' && !u.searchParams.get('phone')) return send(Object.values(db.expo_sessions));
+  if (table === 'expo_scans' && req.method === 'POST') { db.expo_scans.push({ created_at: new Date().toISOString(), ...JSON.parse(b) }); res.statusCode = 201; return send(); }
+  if (table === 'expo_scans' && req.method === 'GET') return send(db.expo_scans);
   if (table === 'expo_sessions' && req.method === 'GET') {
     const phone = u.searchParams.get('phone').replace('eq.', '');
     return send(db.expo_sessions[phone] ? [db.expo_sessions[phone]] : []);
@@ -51,6 +54,7 @@ Object.assign(process.env, {
 const webhook = await import('../api/webhook.js');
 const leads = await import('../api/leads.js');
 const qr = await import('../api/qr.js');
+const stats = await import('../api/stats.js');
 
 let n = 0;
 const sign = (body) => 'sha256=' + crypto.createHmac('sha256', 'secret').update(body).digest('hex');
@@ -101,6 +105,7 @@ try {
 
   r = await leads.GET(new Request('https://x/leads.csv?key=k'));
   const csv = await r.text();
+  assert.match(csv, /"9876543210","Ravi"/);
   assert.match(csv, /Paddy \/ Rice.*Destoner.*1000 kg\/hr.*Within 3 months.*Sri Murugan Rice Mill.*Factory visit/);
   assert.equal((await leads.GET(new Request('https://x/leads.csv?key=wrong'))).status, 404);
 
@@ -125,12 +130,42 @@ try {
   // bad signature
   assert.equal((await post('{}', 'sha256=bad')).status, 401);
 
+  // incomplete visitor: sends catalogue, answers 2 questions, stops
+  const I = '919555500000';
+  await inbound(I, text('Hi, please send me the catalogue'));
+  await inbound(I, lst('expo:commodity:1'));
+  await inbound(I, lst('expo:machine:0'));
+  r = await leads.GET(new Request('https://x/leads.csv?key=k'));
+  const csv2 = await r.text();
+  assert.match(csv2, /"Incomplete \(2 of 6 answered\)","9555500000","Ravi","Wheat","Grain cleaning machine"/);
+  assert.match(csv2, /"Completed","9876543210"/);
+  assert.ok(!/Incomplete[^\n]*9876543210/.test(csv2), 'completed visitor not listed as incomplete');
+  console.log(csv2);
+
+  // scan counting: phones counted, link-preview robots ignored
+  const ua = (u) => new Request('https://x/', { headers: { 'user-agent': u } });
+  await qr.GET(ua('Mozilla/5.0 (Linux; Android 14; SM-A146B) AppleWebKit/537.36 Chrome/131 Mobile Safari/537.36'));
+  await qr.GET(ua('Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148'));
+  await qr.GET(ua('WhatsApp/2.24.1 A'));
+  await qr.GET(ua('facebookexternalhit/1.1'));
+  assert.equal(db.expo_scans.length, 2);
+  assert.deepEqual(db.expo_scans.map((x) => x.device), ['Android', 'iPhone']);
+
+  r = await stats.GET(new Request('https://x/stats?key=k'));
+  const html = await r.text();
+  assert.equal(r.status, 200);
+  assert.match(html, /<div class="n">2<\/div><div class="l">QR scans/);
+  assert.match(html, /<div class="n">1<\/div><div class="l">Completed questions/);
+  assert.match(html, /<div class="n">1<\/div><div class="l">Incomplete/);
+  assert.equal((await stats.GET(new Request('https://x/stats?key=bad'))).status, 404);
+  globalThis.statsHtml = html;
+
   // QR redirect
-  r = qr.GET();
+  r = await qr.GET(ua('Mozilla/5.0 (Linux; Android 14)'));
   assert.equal(r.status, 302);
   assert.equal(r.headers.get('location'), 'https://wa.me/919943991015?text=Hi%2C%20please%20send%20me%20the%20catalogue');
 
-  console.log(csv);
+  (await import('node:fs')).writeFileSync('/tmp/stats.html', globalThis.statsHtml);
   console.log('ALL TESTS PASSED ✅');
 } catch (e) {
   console.error('TEST FAILED ❌', e);

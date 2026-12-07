@@ -42,3 +42,11 @@ select created_at at time zone 'Asia/Kolkata' as time_ist,
        answers->>'details'   as details,
        answers->>'followup'  as followup
 from expo_leads order by created_at desc;
+
+-- ── Added later: QR scan counting ──
+create table if not exists expo_scans (
+  id         bigint generated always as identity primary key,
+  created_at timestamptz not null default now(),
+  device     text
+);
+alter table expo_scans enable row level security;
