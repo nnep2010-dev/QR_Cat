@@ -1,5 +1,5 @@
 {
- "exportedAt": "2026-12-07T10:00:00Z",
+ "exportedAt": "2026-12-08T02:30:00+05:30",
  "note": "Machine steps only. Replace with the Export backup file from the Commodity Process Library.",
  "commodities": [
   {
@@ -286,6 +286,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "destoner-hopper",
      "title": "DESTONER WITH HOPPER"
     }
    ]
@@ -297,6 +298,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "aspirator-grader",
      "title": "ASPIRATOR WITH GRADER"
     }
    ]
@@ -308,6 +310,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "grader",
      "title": "GRADER"
     }
    ]
@@ -319,6 +322,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "destoner-hopper",
      "title": "DESTONER WITH HOPPER"
     }
    ]
@@ -330,6 +334,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "destoner-hopper",
      "title": "DESTONER WITH HOPPER"
     }
    ]
@@ -341,11 +346,13 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "Grader with Aspirator"
+     "machineId": "aspirator-grader",
+     "title": "ASPIRATOR WITH GRADER"
     },
     {
      "kind": "machine",
-     "title": "Destoner"
+     "machineId": "destoner",
+     "title": "DESTONER"
     }
    ]
   },
@@ -356,11 +363,13 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "Grader with Aspirator"
+     "machineId": "aspirator-grader",
+     "title": "ASPIRATOR WITH GRADER"
     },
     {
      "kind": "machine",
-     "title": "Destoner"
+     "machineId": "destoner",
+     "title": "DESTONER"
     }
    ]
   },
@@ -371,15 +380,18 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "Grader with Aspirator"
+     "machineId": "aspirator-grader",
+     "title": "ASPIRATOR WITH GRADER"
     },
     {
      "kind": "machine",
-     "title": "Destoner with hopper"
+     "machineId": "destoner-hopper",
+     "title": "DESTONER WITH HOPPER"
     },
     {
      "kind": "machine",
-     "title": "Destoner with hopper"
+     "machineId": "destoner-hopper",
+     "title": "DESTONER WITH HOPPER"
     }
    ]
   },
@@ -390,7 +402,8 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "NEW TYPE (AGD)"
+     "machineId": "new-type-adg",
+     "title": "NEW TYPE 3 IN 1 (AGD)"
     }
    ]
   },
@@ -401,10 +414,12 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "bucket-elevator",
      "title": "BUCKET ELEVATOR"
     },
     {
      "kind": "machine",
+     "machineId": "adg-3-in-1",
      "title": "3 IN 1 (ADG)"
     }
    ]
@@ -416,7 +431,8 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "3 in 1"
+     "machineId": "adg-3-in-1",
+     "title": "3 IN 1 (ADG)"
     }
    ]
   },
@@ -427,6 +443,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "destoner",
      "title": "DESTONER"
     }
    ]
@@ -438,6 +455,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "adg-3-in-1",
      "title": "3 IN 1 (ADG)"
     }
    ]
@@ -449,6 +467,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "adg-3-in-1",
      "title": "3 IN 1 (ADG)"
     }
    ]
@@ -460,7 +479,8 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "3 in 1"
+     "machineId": "adg-3-in-1",
+     "title": "3 IN 1 (ADG)"
     }
    ]
   },
@@ -471,10 +491,12 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "aspirator-grader",
      "title": "ASPIRATOR WITH GRADER"
     },
     {
      "kind": "machine",
+     "machineId": "destoner-hopper",
      "title": "DESTONER WITH HOPPER"
     }
    ]
@@ -486,6 +508,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "grader-hopper",
      "title": "GRADER WITH HOPPER"
     }
    ]
@@ -497,6 +520,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "grader-hopper",
      "title": "GRADER WITH HOPPER"
     }
    ]
@@ -508,6 +532,19 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "grader-hopper",
+     "title": "GRADER WITH HOPPER"
+    }
+   ]
+  },
+  {
+   "id": "grading-gb74",
+   "commodityId": "carbon-xc8v",
+   "order": 1,
+   "steps": [
+    {
+     "kind": "machine",
+     "machineId": "grader-hopper",
      "title": "GRADER WITH HOPPER"
     }
    ]
@@ -519,6 +556,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "grader-hopper",
      "title": "GRADER WITH HOPPER"
     }
    ]
@@ -530,6 +568,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "grader-hopper",
      "title": "GRADER WITH HOPPER"
     }
    ]
@@ -541,7 +580,8 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "HOPPER WITH GRADER"
+     "machineId": "grader-hopper",
+     "title": "GRADER WITH HOPPER"
     }
    ]
   },
@@ -552,6 +592,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "grader-hopper",
      "title": "GRADER WITH HOPPER"
     }
    ]
@@ -563,6 +604,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "aspirator-destoner",
      "title": "ASPIRATOR WITH DESTONER"
     }
    ]
@@ -574,6 +616,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "destoner-hopper",
      "title": "DESTONER WITH HOPPER"
     }
    ]
@@ -585,6 +628,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "destoner-hopper",
      "title": "DESTONER WITH HOPPER"
     }
    ]
@@ -596,11 +640,13 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "Aspirator with grader"
+     "machineId": "aspirator-grader",
+     "title": "ASPIRATOR WITH GRADER"
     },
     {
      "kind": "machine",
-     "title": "Destoner"
+     "machineId": "destoner",
+     "title": "DESTONER"
     }
    ]
   },
@@ -611,27 +657,33 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "Aspirator with grader"
+     "machineId": "aspirator-grader",
+     "title": "ASPIRATOR WITH GRADER"
     },
     {
      "kind": "machine",
-     "title": "Destoner"
+     "machineId": "destoner",
+     "title": "DESTONER"
     },
     {
      "kind": "machine",
-     "title": "Pulveriser"
+     "machineId": "pulveriser",
+     "title": "PULVERISER"
     },
     {
      "kind": "machine",
-     "title": "Screw conveyor"
+     "machineId": "screw-conveyor",
+     "title": "SCREW CONVEYOR"
     },
     {
      "kind": "machine",
-     "title": "Grader with aspirator"
+     "machineId": "aspirator-grader",
+     "title": "ASPIRATOR WITH GRADER"
     },
     {
      "kind": "machine",
-     "title": "Destoner"
+     "machineId": "destoner",
+     "title": "DESTONER"
     }
    ]
   },
@@ -642,7 +694,8 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "Grader with Aspirator"
+     "machineId": "aspirator-grader",
+     "title": "ASPIRATOR WITH GRADER"
     }
    ]
   },
@@ -653,27 +706,33 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "Grader with Aspirator"
+     "machineId": "aspirator-grader",
+     "title": "ASPIRATOR WITH GRADER"
     },
     {
      "kind": "machine",
-     "title": "Soaking Tank"
+     "machineId": "soaking-tank",
+     "title": "SOAKING TANK"
     },
     {
      "kind": "machine",
-     "title": "Boiling Tank"
+     "machineId": "boiling-tank",
+     "title": "BOILING TANK"
     },
     {
      "kind": "machine",
-     "title": "Paddy Cart"
+     "machineId": "paddy-cart",
+     "title": "PADDY CART"
     },
     {
      "kind": "machine",
-     "title": "Bed Cooler"
+     "machineId": "bed-cooler",
+     "title": "BED COOLER"
     },
     {
      "kind": "machine",
-     "title": "Paddy Dryer"
+     "machineId": "paddy-dryer",
+     "title": "PADDY DRYER"
     }
    ]
   },
@@ -684,15 +743,18 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "Classifier"
+     "machineId": "classifier",
+     "title": "CLASSIFIER"
     },
     {
      "kind": "machine",
-     "title": "Destoner"
+     "machineId": "destoner",
+     "title": "DESTONER"
     },
     {
      "kind": "machine",
-     "title": "Double spiral separator"
+     "machineId": "double-spiral-separator",
+     "title": "SPIRAL SEPARATOR"
     }
    ]
   },
@@ -703,15 +765,18 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "Classifier"
+     "machineId": "classifier",
+     "title": "CLASSIFIER"
     },
     {
      "kind": "machine",
-     "title": "Double spiral separator"
+     "machineId": "double-spiral-separator",
+     "title": "SPIRAL SEPARATOR"
     },
     {
      "kind": "machine",
-     "title": "Destoner"
+     "machineId": "destoner",
+     "title": "DESTONER"
     }
    ]
   },
@@ -722,6 +787,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "adg-3-in-1",
      "title": "3 IN 1 (ADG)"
     }
    ]
@@ -733,11 +799,13 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "Destoner"
+     "machineId": "destoner",
+     "title": "DESTONER"
     },
     {
      "kind": "machine",
-     "title": "Destoner"
+     "machineId": "destoner",
+     "title": "DESTONER"
     }
    ]
   },
@@ -748,7 +816,8 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "DESTONER WITH ASPIRATOR"
+     "machineId": "aspirator-destoner",
+     "title": "ASPIRATOR WITH DESTONER"
     }
    ]
   },
@@ -759,6 +828,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "destoner-hopper",
      "title": "DESTONER WITH HOPPER"
     }
    ]
@@ -770,7 +840,8 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "HOPPER WITH DESTONER"
+     "machineId": "destoner-hopper",
+     "title": "DESTONER WITH HOPPER"
     }
    ]
   },
@@ -781,6 +852,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "destoner-hopper",
      "title": "DESTONER WITH HOPPER"
     }
    ]
@@ -792,6 +864,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "adg-3-in-1",
      "title": "3 IN 1 (ADG)"
     }
    ]
@@ -803,6 +876,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "adg-3-in-1",
      "title": "3 IN 1 (ADG)"
     }
    ]
@@ -814,6 +888,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "adg-3-in-1",
      "title": "3 IN 1 (ADG)"
     }
    ]
@@ -825,7 +900,8 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "3 IN 1(ADG)"
+     "machineId": "adg-3-in-1",
+     "title": "3 IN 1 (ADG)"
     }
    ]
   },
@@ -836,6 +912,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "adg-3-in-1",
      "title": "3 IN 1 (ADG)"
     }
    ]
@@ -847,6 +924,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "adg-3-in-1",
      "title": "3 IN 1 (ADG)"
     }
    ]
@@ -858,10 +936,12 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "BUCKET ELVATOR"
+     "machineId": "bucket-elevator",
+     "title": "BUCKET ELEVATOR"
     },
     {
      "kind": "machine",
+     "machineId": "adg-3-in-1",
      "title": "3 IN 1 (ADG)"
     }
    ]
@@ -873,11 +953,13 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "bucket-elevator",
      "title": "BUCKET ELEVATOR"
     },
     {
      "kind": "machine",
-     "title": "3 IN 1"
+     "machineId": "adg-3-in-1",
+     "title": "3 IN 1 (ADG)"
     }
    ]
   },
@@ -888,6 +970,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "adg-3-in-1",
      "title": "3 IN 1 (ADG)"
     }
    ]
@@ -899,15 +982,30 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "BUCKET ELVATOR"
+     "machineId": "bucket-elevator",
+     "title": "BUCKET ELEVATOR"
     },
     {
      "kind": "machine",
-     "title": "3 IN 1 (AGD)"
+     "machineId": "adg-3-in-1",
+     "title": "3 IN 1 (ADG)"
     },
     {
      "kind": "machine",
+     "machineId": "destoner",
      "title": "DESTONER"
+    }
+   ]
+  },
+  {
+   "id": "stone-removing-5d67",
+   "commodityId": "carbon-xc8v",
+   "order": 2,
+   "steps": [
+    {
+     "kind": "machine",
+     "machineId": "destoner-hopper",
+     "title": "DESTONER WITH HOPPER"
     }
    ]
   },
@@ -918,7 +1016,20 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "adg-3-in-1",
      "title": "3 IN 1 (ADG)"
+    }
+   ]
+  },
+  {
+   "id": "stone-removing-7hqj",
+   "commodityId": "carbon-xc8v",
+   "order": 3,
+   "steps": [
+    {
+     "kind": "machine",
+     "machineId": "ppc-destoner",
+     "title": "PPC DESTONER"
     }
    ]
   },
@@ -929,6 +1040,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "adg-3-in-1",
      "title": "3 IN 1 (ADG)"
     }
    ]
@@ -940,6 +1052,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "adg-3-in-1",
      "title": "3 IN 1 (ADG)"
     }
    ]
@@ -951,6 +1064,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "destoner-grader",
      "title": "DESTONER WITH GRADER"
     }
    ]
@@ -962,7 +1076,8 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "DESTONER (PPC)"
+     "machineId": "ppc-destoner",
+     "title": "PPC DESTONER"
     }
    ]
   },
@@ -973,6 +1088,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "adg-3-in-1",
      "title": "3 IN 1 (ADG)"
     }
    ]
@@ -984,6 +1100,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "adg-3-in-1",
      "title": "3 IN 1 (ADG)"
     }
    ]
@@ -995,6 +1112,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "adg-3-in-1",
      "title": "3 IN 1 (ADG)"
     }
    ]
@@ -1006,7 +1124,8 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "ASPIRATOR WITH DESTONER (PPC)"
+     "machineId": "ppc-destoner",
+     "title": "PPC DESTONER"
     }
    ]
   },
@@ -1017,6 +1136,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "destoner-hopper",
      "title": "DESTONER WITH HOPPER"
     }
    ]
@@ -1028,10 +1148,12 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "GRADER WITH ASPIRATOR"
+     "machineId": "aspirator-grader",
+     "title": "ASPIRATOR WITH GRADER"
     },
     {
      "kind": "machine",
+     "machineId": "destoner-hopper",
      "title": "DESTONER WITH HOPPER"
     }
    ]
@@ -1043,6 +1165,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "aspirator-ppc",
      "title": "ASPIRATOR WITH PPC"
     }
    ]
@@ -1054,6 +1177,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "destoner-hopper",
      "title": "DESTONER WITH HOPPER"
     }
    ]
@@ -1065,10 +1189,12 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "BUCKET ELVATOR"
+     "machineId": "bucket-elevator",
+     "title": "BUCKET ELEVATOR"
     },
     {
      "kind": "machine",
+     "machineId": "adg-3-in-1",
      "title": "3 IN 1 (ADG)"
     }
    ]
@@ -1080,7 +1206,8 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "3 IN 1 (ADG) (PPC)"
+     "machineId": "adg-3-in-1",
+     "title": "3 IN 1 (ADG)"
     }
    ]
   },
@@ -1091,6 +1218,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "adg-3-in-1",
      "title": "3 IN 1 (ADG)"
     }
    ]
@@ -1102,6 +1230,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "adg-3-in-1",
      "title": "3 IN 1 (ADG)"
     }
    ]
@@ -1113,6 +1242,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "adg-3-in-1",
      "title": "3 IN 1 (ADG)"
     }
    ]
@@ -1124,10 +1254,12 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "GRADER WITH ASPIRATOR"
+     "machineId": "aspirator-grader",
+     "title": "ASPIRATOR WITH GRADER"
     },
     {
      "kind": "machine",
+     "machineId": "destoner-hopper",
      "title": "DESTONER WITH HOPPER"
     }
    ]
@@ -1139,7 +1271,8 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "NEW TYPE (ASPIRATOR GRADER DESTONER)"
+     "machineId": "new-type-adg",
+     "title": "NEW TYPE 3 IN 1 (AGD)"
     }
    ]
   },
@@ -1150,6 +1283,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "destoner-hopper",
      "title": "DESTONER WITH HOPPER"
     }
    ]
@@ -1161,10 +1295,12 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "bucket-elevator",
      "title": "BUCKET ELEVATOR"
     },
     {
      "kind": "machine",
+     "machineId": "adg-3-in-1",
      "title": "3 IN 1 (ADG)"
     }
    ]
@@ -1176,7 +1312,8 @@
    "steps": [
     {
      "kind": "machine",
-     "title": "3 IN 1"
+     "machineId": "adg-3-in-1",
+     "title": "3 IN 1 (ADG)"
     }
    ]
   },
@@ -1187,6 +1324,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "adg-3-in-1",
      "title": "3 IN 1 (ADG)"
     }
    ]
@@ -1198,6 +1336,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "adg-3-in-1",
      "title": "3 IN 1 (ADG)"
     }
    ]
@@ -1209,6 +1348,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "adg-3-in-1",
      "title": "3 IN 1 (ADG)"
     }
    ]
@@ -1220,6 +1360,7 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "destoner-hopper",
      "title": "DESTONER WITH HOPPER"
     }
    ]
@@ -1231,54 +1372,133 @@
    "steps": [
     {
      "kind": "machine",
+     "machineId": "adg-3-in-1",
      "title": "3 IN 1 (ADG)"
     }
    ]
+  }
+ ],
+ "machines": [
+  {
+   "id": "adg-3-in-1",
+   "name": "3 in 1 (ADG)",
+   "group": "Cleaning"
   },
   {
-   "id": "grading-gb74",
-   "commodityId": "carbon-xc8v",
-   "order": 1,
-   "steps": [
-    {
-     "kind": "elevator",
-     "title": "BUCKET ELEVATOR"
-    },
-    {
-     "kind": "machine",
-     "title": "GRADER WITH HOPPER OR CLASSIFIER"
-    }
-   ]
+   "id": "aspirator-destoner",
+   "name": "Aspirator with destoner",
+   "group": "Cleaning"
   },
   {
-   "id": "stone-removing-5d67",
-   "commodityId": "carbon-xc8v",
-   "order": 2,
-   "steps": [
-    {
-     "kind": "elevator",
-     "title": "BUCKET ELEVATOR"
-    },
-    {
-     "kind": "machine",
-     "title": "DESTONER WITH HOPPER"
-    }
-   ]
+   "id": "aspirator-grader",
+   "name": "Aspirator with grader",
+   "group": "Cleaning"
   },
   {
-   "id": "stone-removing-7hqj",
-   "commodityId": "carbon-xc8v",
-   "order": 3,
-   "steps": [
-    {
-     "kind": "elevator",
-     "title": "BUCKET ELEVATOR"
-    },
-    {
-     "kind": "machine",
-     "title": "PPC"
-    }
-   ]
+   "id": "aspirator-ppc",
+   "name": "Aspirator with PPC",
+   "group": "Cleaning"
+  },
+  {
+   "id": "bed-cooler",
+   "name": "Bed cooler",
+   "group": "Processing"
+  },
+  {
+   "id": "belt-conveyor",
+   "name": "Belt conveyor",
+   "group": "Conveying"
+  },
+  {
+   "id": "boiling-tank",
+   "name": "Boiling tank",
+   "group": "Processing"
+  },
+  {
+   "id": "bucket-elevator",
+   "name": "Bucket elevator",
+   "group": "Conveying"
+  },
+  {
+   "id": "classifier",
+   "name": "Classifier",
+   "group": "Grading"
+  },
+  {
+   "id": "destoner",
+   "name": "Destoner",
+   "group": "Cleaning"
+  },
+  {
+   "id": "destoner-grader",
+   "name": "Destoner with grader",
+   "group": "Cleaning"
+  },
+  {
+   "id": "destoner-hopper",
+   "name": "Destoner with hopper",
+   "group": "Cleaning"
+  },
+  {
+   "id": "double-spiral-separator",
+   "name": "Spiral separator",
+   "group": "Grading"
+  },
+  {
+   "id": "grader",
+   "name": "Grader",
+   "group": "Grading"
+  },
+  {
+   "id": "grader-hopper",
+   "name": "Grader with hopper",
+   "group": "Grading"
+  },
+  {
+   "id": "new-type-adg",
+   "name": "New type 3 in 1 (AGD)",
+   "group": "Cleaning"
+  },
+  {
+   "id": "paddy-cart",
+   "name": "Paddy cart",
+   "group": "Handling"
+  },
+  {
+   "id": "paddy-dryer",
+   "name": "Paddy dryer",
+   "group": "Processing"
+  },
+  {
+   "id": "pipe-conveyor",
+   "name": "Pipe conveyor",
+   "group": "Conveying"
+  },
+  {
+   "id": "ppc-destoner",
+   "name": "PPC destoner",
+   "group": "Cleaning"
+  },
+  {
+   "id": "pulveriser",
+   "name": "Pulveriser",
+   "group": "Processing",
+   "boughtOut": true
+  },
+  {
+   "id": "screw-conveyor",
+   "name": "Screw conveyor",
+   "group": "Conveying"
+  },
+  {
+   "id": "soaking-tank",
+   "name": "Soaking tank",
+   "group": "Processing"
+  },
+  {
+   "id": "z-type-conveyor",
+   "name": "Z type conveyor",
+   "group": "Conveying"
   }
  ]
 }

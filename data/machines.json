@@ -1,0 +1,126 @@
+{
+ "note": "Machine catalog from the Commodity Process Library (machines collection). Used for machine names when the export has no machines list.",
+ "machines": [
+  {
+   "id": "adg-3-in-1",
+   "name": "3 in 1 (ADG)",
+   "group": "Cleaning"
+  },
+  {
+   "id": "aspirator-destoner",
+   "name": "Aspirator with destoner",
+   "group": "Cleaning"
+  },
+  {
+   "id": "aspirator-grader",
+   "name": "Aspirator with grader",
+   "group": "Cleaning"
+  },
+  {
+   "id": "aspirator-ppc",
+   "name": "Aspirator with PPC",
+   "group": "Cleaning"
+  },
+  {
+   "id": "bed-cooler",
+   "name": "Bed cooler",
+   "group": "Processing"
+  },
+  {
+   "id": "belt-conveyor",
+   "name": "Belt conveyor",
+   "group": "Conveying"
+  },
+  {
+   "id": "boiling-tank",
+   "name": "Boiling tank",
+   "group": "Processing"
+  },
+  {
+   "id": "bucket-elevator",
+   "name": "Bucket elevator",
+   "group": "Conveying"
+  },
+  {
+   "id": "classifier",
+   "name": "Classifier",
+   "group": "Grading"
+  },
+  {
+   "id": "destoner",
+   "name": "Destoner",
+   "group": "Cleaning"
+  },
+  {
+   "id": "destoner-grader",
+   "name": "Destoner with grader",
+   "group": "Cleaning"
+  },
+  {
+   "id": "destoner-hopper",
+   "name": "Destoner with hopper",
+   "group": "Cleaning"
+  },
+  {
+   "id": "double-spiral-separator",
+   "name": "Spiral separator",
+   "group": "Grading"
+  },
+  {
+   "id": "grader",
+   "name": "Grader",
+   "group": "Grading"
+  },
+  {
+   "id": "grader-hopper",
+   "name": "Grader with hopper",
+   "group": "Grading"
+  },
+  {
+   "id": "new-type-adg",
+   "name": "New type 3 in 1 (AGD)",
+   "group": "Cleaning"
+  },
+  {
+   "id": "paddy-cart",
+   "name": "Paddy cart",
+   "group": "Handling"
+  },
+  {
+   "id": "paddy-dryer",
+   "name": "Paddy dryer",
+   "group": "Processing"
+  },
+  {
+   "id": "pipe-conveyor",
+   "name": "Pipe conveyor",
+   "group": "Conveying"
+  },
+  {
+   "id": "ppc-destoner",
+   "name": "PPC destoner",
+   "group": "Cleaning"
+  },
+  {
+   "id": "pulveriser",
+   "name": "Pulveriser",
+   "group": "Processing",
+   "boughtOut": true
+  },
+  {
+   "id": "screw-conveyor",
+   "name": "Screw conveyor",
+   "group": "Conveying"
+  },
+  {
+   "id": "soaking-tank",
+   "name": "Soaking tank",
+   "group": "Processing"
+  },
+  {
+   "id": "z-type-conveyor",
+   "name": "Z type conveyor",
+   "group": "Conveying"
+  }
+ ]
+}
