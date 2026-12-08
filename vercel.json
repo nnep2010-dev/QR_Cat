@@ -4,6 +4,10 @@
     "api/webhook.js": {
       "maxDuration": 30,
       "includeFiles": "data/**"
+    },
+    "api/add.js": {
+      "maxDuration": 30,
+      "includeFiles": "data/**"
     }
   },
   "rewrites": [
@@ -22,6 +26,10 @@
     {
       "source": "/stats",
       "destination": "/api/stats"
+    },
+    {
+      "source": "/add",
+      "destination": "/api/add"
     }
   ]
 }
