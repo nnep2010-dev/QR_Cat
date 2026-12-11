@@ -8,6 +8,10 @@
     "api/add.js": {
       "maxDuration": 30,
       "includeFiles": "data/**"
+    },
+    "api/manage.js": {
+      "maxDuration": 30,
+      "includeFiles": "data/**"
     }
   },
   "rewrites": [
@@ -30,6 +34,10 @@
     {
       "source": "/add",
       "destination": "/api/add"
+    },
+    {
+      "source": "/manage",
+      "destination": "/api/manage"
     }
   ]
 }
