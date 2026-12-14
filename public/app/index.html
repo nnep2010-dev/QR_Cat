@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="/app/img/logo.png">
+<meta name="theme-color" content="#1B2A7A">
+<title>N N Engineering Products – Find your cleaning solution</title>
+<style>
+:root{--navy:#1B2A7A;--red:#D71920;--ink:#1E2433;--soft:#4A5163;--muted:#6B7280;--bg:#F4F6FB;--card:#FFFFFF;--line:#DDE1EA;--tint:#EEF1F7;--ok:#15803D}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
+body{display:flex;flex-direction:column;min-height:100%}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+/* top bar */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(16px,env(safe-area-inset-right)) 10px max(16px,env(safe-area-inset-left));background:#fff;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.brand img{width:40px;height:40px;object-fit:contain}
+.brand b{color:var(--navy);font-size:17px;letter-spacing:.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lang{position:relative}
+.lang>button{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;min-height:44px;color:var(--ink);font-weight:600}
+.lang ul{position:absolute;right:0;top:50px;margin:0;padding:6px;list-style:none;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px #0002;min-width:200px;z-index:5}
+.lang li button{width:100%;text-align:left;border:0;background:none;padding:12px;border-radius:8px;min-height:44px;color:var(--ink)}
+.lang li button[aria-pressed=true]{background:var(--tint);font-weight:700}
+.lang li span{display:block;padding:8px 12px;color:var(--muted);font-size:13px}
+/* screens */
+main{flex:1;display:flex;flex-direction:column}
+.screen{flex:1;display:flex;flex-direction:column;padding:20px max(16px,env(safe-area-inset-right)) 24px max(16px,env(safe-area-inset-left));max-width:1100px;width:100%;margin:0 auto;gap:16px}
+h1,h2{margin:0;color:var(--navy);line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(30px,5vw,48px)}
+h2{font-size:clamp(24px,3.6vw,34px)}
+.lead{margin:0;color:var(--soft);font-size:clamp(16px,2.2vw,20px);line-height:1.5}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.14em;color:var(--red);text-transform:uppercase}
+.btn{border:0;background:var(--red);color:#fff;font-weight:800;font-size:19px;border-radius:14px;padding:16px 28px;min-height:60px}
+.btn.navy{background:var(--navy)}
+.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line);font-weight:700}
+.btn:disabled{opacity:.55}
+.actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:auto;padding-top:8px}
+.actions .btn{flex:1 1 220px}
+.back{border:0;background:none;color:var(--navy);font-weight:700;padding:10px 4px;min-height:44px;align-self:flex-start}
+/* welcome */
+#welcome{justify-content:center;align-items:center;text-align:center;gap:22px}
+#welcome .logo{width:min(180px,40vw);height:auto}
+#welcome .since{font-weight:800;letter-spacing:.12em;color:var(--navy);font-size:14px;margin-top:-12px}
+#welcome .contact{color:var(--soft);font-size:16px;line-height:1.7}
+#welcome .start{font-size:24px;padding:20px 56px;min-height:72px;border-radius:18px}
+/* intro */
+#intro{gap:12px}
+.scene{display:grid;grid-template-columns:1fr 1fr;gap:14px;flex:1;min-height:0}
+@media (max-width:640px){.scene{grid-template-columns:1fr}}
+.panel{border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:10px;min-height:0}
+.panel.without{background:#ECEDEF}
+.panel.with{background:var(--tint);box-shadow:inset 0 0 0 2px var(--navy)}
+.panel .tag{font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.panel.without .tag{color:#6B7280}.panel.with .tag{color:var(--navy)}
+.panel svg{width:100%;flex:1;min-height:150px;max-height:42vh}
+.panel p{margin:0;font-size:clamp(16px,2.1vw,20px);font-weight:600;line-height:1.35}
+.dots{display:flex;gap:8px;justify-content:center}
+.dots i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.dots i.on{background:var(--navy)}
+/* tiles */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.tile{border:0;background:var(--card);border-radius:16px;padding:16px;min-height:120px;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:10px;text-align:left;box-shadow:0 1px 3px #0001,inset 0 0 0 1px var(--line);color:var(--ink)}
+.tile:hover{box-shadow:0 4px 14px #0002,inset 0 0 0 2px var(--navy)}
+.tile svg{width:64px;height:40px}
+.tile b{font-size:18px;color:var(--navy);line-height:1.2}
+.tile small{color:var(--muted);font-size:13px}
+.tile.small{min-height:76px;justify-content:center}
+.tile.small b{font-size:17px}
+/* contaminants */
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.cc{background:#fff;border-radius:16px;padding:14px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;box-shadow:inset 0 0 0 1px var(--line);animation:pop .4s both}
+.cc svg{width:96px;height:72px}
+.cc b{font-size:16px}
+.cc small{color:var(--muted);font-size:13px;line-height:1.3}
+@keyframes pop{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:none}}
+.note{background:#FFF7E6;border-radius:12px;padding:12px 14px;color:#7A4B00;font-weight:600;font-size:15px}
+/* plant */
+.plantwrap{background:#fff;border-radius:18px;box-shadow:inset 0 0 0 1px var(--line);padding:10px;overflow-x:auto}
+.plantwrap svg{display:block;width:100%;min-width:640px;height:auto;max-height:none}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14px;color:var(--soft)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:12px;height:12px;border-radius:50%}
+/* machines */
+.mlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.mc{background:#fff;border-radius:16px;padding:14px;display:flex;gap:12px;align-items:center;box-shadow:inset 0 0 0 1px var(--line)}
+.mc .pic{width:72px;height:88px;flex:none;display:grid;place-items:center;background:var(--tint);border-radius:12px;overflow:hidden}
+.mc .pic img{width:100%;height:100%;object-fit:contain}
+.mc .pic svg{width:56px;height:56px}
+.mc b{color:var(--navy);font-size:17px;display:block}
+.mc small{color:var(--soft);font-size:14px;line-height:1.35}
+.q{display:flex;flex-direction:column;gap:10px}
+.q h3{margin:0;font-size:20px;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:12px 18px;min-height:52px;font-weight:700;font-size:16px;color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+/* form */
+form{display:flex;flex-direction:column;gap:14px;max-width:560px;width:100%}
+label{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:16px}
+input[type=text],input[type=tel]{font:inherit;font-size:20px;padding:14px 16px;border:2px solid var(--line);border-radius:12px;min-height:60px;width:100%}
+input:focus{border-color:var(--navy);outline:none}
+.check{flex-direction:row;align-items:center;gap:12px;font-weight:600}
+.check input{width:26px;height:26px}
+.err{background:#FDECEA;color:#7F1D1D;border-radius:12px;padding:12px 14px;font-weight:700}
+.privacy{color:var(--muted);font-size:13px;margin:0}
+/* thanks */
+#thanks{justify-content:center;align-items:center;text-align:center}
+.tick{width:96px;height:96px;border-radius:50%;background:#E6F4EA;display:grid;place-items:center}
+.tick svg{width:56px;height:56px}
+/* animation helpers */
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes climb{0%{transform:translate(0,0)}100%{transform:translate(120px,-120px)}}
+@keyframes rock{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+@keyframes fall{0%{transform:translateY(0);opacity:1}100%{transform:translateY(60px);opacity:0}}
+@keyframes up{from{transform:translateY(0)}to{transform:translateY(-40px)}}
+@keyframes flow{from{stroke-dashoffset:40}to{stroke-dashoffset:0}}
+@keyframes rain{0%{transform:translateY(-10px);opacity:0}30%{opacity:1}100%{transform:translateY(40px);opacity:0}}
+@keyframes fill{from{transform:scaleY(.1)}to{transform:scaleY(1)}}
+@keyframes heat{0%{transform:translateY(0);opacity:.9}100%{transform:translateY(-30px);opacity:0}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><img src="/app/img/logo.png" alt=""><b>N N ENGINEERING PRODUCTS</b></div>
+  <div class="lang">
+    <button type="button" id="langBtn" aria-haspopup="true" aria-expanded="false">English ▾</button>
+    <ul id="langMenu" hidden role="menu">
+      <li><button type="button" role="menuitem" aria-pressed="true" data-lang="en">English</button></li>
+      <li><span data-t="moreLang">More languages coming soon</span></li>
+    </ul>
+  </div>
+</header>
+<main>
+
+<!-- 1. Welcome -->
+<section class="screen" id="welcome">
+  <img class="logo" src="/app/img/logo.png" alt="NNEP logo">
+  <div class="since">SINCE 1991</div>
+  <h1>N N Engineering Products</h1>
+  <p class="lead" data-t="tagline">Grain cleaning, drying and handling machines – made in Coimbatore</p>
+  <button type="button" class="btn start" id="startBtn" data-t="start">Tap to start</button>
+  <div class="contact">📞 +91 99439 91015 &nbsp;·&nbsp; www.nnepindia.com<br>Coimbatore, Tamil Nadu, India</div>
+</section>
+
+<!-- 2. Intro animation -->
+<section class="screen" id="intro" hidden>
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+    <h2 id="sceneTitle"></h2>
+    <button type="button" class="btn ghost" id="skipBtn" style="flex:none;min-height:48px;padding:10px 20px;font-size:16px" data-t="skip">Skip ›</button>
+  </div>
+  <div class="scene" id="scene"></div>
+  <div class="dots" id="dots"></div>
+</section>
+
+<!-- 3. Choose product -->
+<section class="screen" id="pick" hidden>
+  <span class="eyebrow" data-t="step1">Step 1 of 4</span>
+  <h2 data-t="pickTitle">What do you want to clean?</h2>
+  <div class="grid" id="groups"></div>
+</section>
+
+<section class="screen" id="pick2" hidden>
+  <button type="button" class="back" data-go="pick" data-t="back">‹ Back</button>
+  <span class="eyebrow" data-t="step1">Step 1 of 4</span>
+  <h2 id="pick2Title"></h2>
+  <div class="grid" id="commodities"></div>
+</section>
+
+<!-- 4. Contaminants -->
+<section class="screen" id="contam" hidden>
+  <button type="button" class="back" id="contamBack" data-t="back">‹ Back</button>
+  <span class="eyebrow" data-t="step2">Step 2 of 4</span>
+  <h2 id="contamTitle"></h2>
+  <p class="lead" data-t="contamLead">These usually get mixed in during harvest, drying and transport. They lower the price you get and wear out your mill.</p>
+  <div class="cgrid" id="cgrid"></div>
+  <div class="actions"><button type="button" class="btn" id="toPlant" data-t="seeHow">See how we clean it ›</button></div>
+</section>
+
+<!-- 5. Plant animation -->
+<section class="screen" id="plant" hidden>
+  <button type="button" class="back" data-go="contam" data-t="back">‹ Back</button>
+  <span class="eyebrow" data-t="step3">Step 3 of 4</span>
+  <h2 id="plantTitle"></h2>
+  <p class="lead" data-t="plantLead">Watch the raw grain move through the plant. Each impurity is taken out at its own machine.</p>
+  <div class="plantwrap"><svg id="plantSvg" role="img" aria-label="Animated cleaning plant"></svg></div>
+  <div class="legend" id="legend"></div>
+  <div class="actions"><button type="button" class="btn ghost" id="replay" data-t="replay">↻ Play again</button><button type="button" class="btn" id="toMachines" data-t="seeMachines">See the machines ›</button></div>
+</section>
+
+<!-- 6. Machines + capacity -->
+<section class="screen" id="machines" hidden>
+  <button type="button" class="back" data-go="plant" data-t="back">‹ Back</button>
+  <span class="eyebrow" data-t="step4">Step 4 of 4</span>
+  <h2 data-t="machinesTitle">The machines in your plant</h2>
+  <div class="mlist" id="mlist"></div>
+  <div class="q" id="capQ"><h3 data-t="capQ">How much do you want to clean per hour?</h3><div class="chips" id="capChips"></div></div>
+  <div class="q"><h3 data-t="whenQ">When are you planning to buy?</h3><div class="chips" id="timeChips"></div></div>
+  <div class="actions"><button type="button" class="btn" id="toContact" data-t="getLayout">Get this plant on WhatsApp ›</button></div>
+</section>
+
+<!-- 7. Contact -->
+<section class="screen" id="contact" hidden>
+  <button type="button" class="back" data-go="machines" data-t="back">‹ Back</button>
+  <h2 data-t="contactTitle">Get this plant layout and our catalogue on WhatsApp</h2>
+  <form id="form" novalidate>
+    <label><span data-t="yourName">Your name</span><input type="text" name="name" autocomplete="name" required></label>
+    <label><span data-t="mobile">WhatsApp number</span><input type="tel" name="mobile" inputmode="tel" autocomplete="tel" placeholder="10-digit mobile" required></label>
+    <label><span data-t="city">City (optional)</span><input type="text" name="city" autocomplete="address-level2"></label>
+    <label class="check"><input type="checkbox" name="sendCatalogue" checked><span data-t="sendCat">Send me the catalogue on WhatsApp</span></label>
+    <div class="err" id="formErr" hidden role="alert"></div>
+    <button type="submit" class="btn" id="submitBtn" data-t="submit">Send it to me</button>
+    <p class="privacy" data-t="privacy">We use your number only to send this information and to follow up on your enquiry.</p>
+  </form>
+</section>
+
+<!-- 8. Thanks -->
+<section class="screen" id="thanks" hidden>
+  <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#15803D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+  <h2 id="thanksTitle"></h2>
+  <p class="lead" id="thanksText"></p>
+  <button type="button" class="btn navy" id="restart" data-t="restart">Start again</button>
+</section>
+</main>
+
+<script>
+(function(){
+'use strict';
+/* ---------------- text (add other languages here later) ---------------- */
+const STR = {
+  en: {
+    tagline:'Grain cleaning, drying and handling machines – made in Coimbatore', start:'Tap to start', skip:'Skip ›', back:'‹ Back',
+    step1:'Step 1 of 4', step2:'Step 2 of 4', step3:'Step 3 of 4', step4:'Step 4 of 4',
+    pickTitle:'What do you want to clean?', whichOne:'Choose one – {group}', contamTitle:'What is usually mixed in your {c}',
+    contamLead:'These usually get mixed in during harvest, drying and transport. They lower the price you get and wear out your mill.',
+    seeHow:'See how we clean it ›', plantTitle:'Your {c} cleaning plant', plantLead:'Watch the raw grain move through the plant. Each impurity is taken out at its own machine.',
+    replay:'↻ Play again', seeMachines:'See the machines ›', machinesTitle:'The machines in your plant', capQ:'How much do you want to clean per hour?',
+    whenQ:'When are you planning to buy?', getLayout:'Get this plant on WhatsApp ›', contactTitle:'Get this plant layout and our catalogue on WhatsApp',
+    yourName:'Your name', mobile:'WhatsApp number', city:'City (optional)', sendCat:'Send me the catalogue on WhatsApp', submit:'Send it to me',
+    privacy:'We use your number only to send this information and to follow up on your enquiry.', restart:'Start again',
+    thanksTitle:'Thank you, {name}!', thanksCat:'Our catalogue is on its way to your WhatsApp. Our team will call you about your {c} plant.',
+    thanksNoCat:'Our team will contact you soon about your {c} plant.', thanksOffline:'Saved on this device – it will be sent as soon as the internet is back.',
+    errName:'Please enter your name.', errMobile:'Please enter a valid 10-digit mobile number.', sending:'Sending…', moreLang:'More languages coming soon',
+    raw:'Raw {c}', clean:'Clean {c}', removes:'Removes', processing:'Processing step', elevator:'Elevator',
+    without:'Without', withNnep:'With NNEP',
+    s1t:'Lifting the grain', s1a:'Carrying sacks up by hand – slow and tiring', s1b:'A bucket elevator lifts the grain straight into the machine',
+    s2t:'Cleaning', s2a:'Cleaning by hand – hours for just a few bags', s2b:'A cleaning machine removes dust, stones and husk – tonnes every hour',
+    s3t:'Drying', s3a:'Sun drying needs a big yard and stops when it rains', s3b:'A dryer works in any weather and needs very little space',
+    s4t:'Storing', s4a:'Dozens of gunny bags – handling, wastage and pests', s4b:'A storage bin keeps it all safely in one place',
+    c_stones:'Stones', c_dust:'Dust & fines', c_husk:'Husk & skin', c_straw:'Straw & stems', c_broken:'Broken & immature grains', c_seeds:'Other seeds', c_other:'Others',
+    d_stones:'Small stones and mud balls', d_dust:'Dust, sand and fine powder', d_husk:'Loose husk, chaff and skin', d_straw:'Straw, sticks and stems',
+    d_broken:'Broken, shrivelled and empty grains', d_seeds:'Weed seeds and other grains', notSure:'Not sure yet'
+  }
+};
+let lang = 'en';
+const t = (k, v) => { let s = (STR[lang] && STR[lang][k]) || STR.en[k] || k; for (const x in (v || {})) s = s.split('{' + x + '}').join(v[x]); return s; };
+function applyText(){ document.querySelectorAll('[data-t]').forEach(el => { el.textContent = t(el.dataset.t); }); }
+
+/* ---------------- state ---------------- */
+const $ = id => document.getElementById(id);
+const S = { data:null, group:null, com:null, capacity:'', timeline:'' };
+const COLORS = { grain:'#C9932B', stones:'#6B7280', dust:'#B9A88C', husk:'#E2C26A', straw:'#8DA14B', broken:'#9A6B3A', seeds:'#3F7F6E', other:'#B45309' };
+
+function show(id){
+  document.querySelectorAll('.screen').forEach(s => { s.hidden = s.id !== id; });
+  window.scrollTo(0,0);
+  if (id !== 'intro') stopIntro();
+  if (id !== 'plant') stopPlant();
+  const h = document.querySelector('#' + id + ' h1, #' + id + ' h2'); if (h) { h.setAttribute('tabindex','-1'); h.focus({preventScroll:true}); }
+}
+document.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => show(b.dataset.go)));
+
+/* ---------------- language picker ---------------- */
+$('langBtn').onclick = () => { const m = $('langMenu'); m.hidden = !m.hidden; $('langBtn').setAttribute('aria-expanded', String(!m.hidden)); };
+document.querySelectorAll('[data-lang]').forEach(b => b.onclick = () => { lang = b.dataset.lang; applyText(); $('langMenu').hidden = true; });
+document.addEventListener('click', e => { if (!e.target.closest('.lang')) $('langMenu').hidden = true; });
+
+/* ---------------- idle reset (kiosk) ---------------- */
+let idle; function bump(){ clearTimeout(idle); idle = setTimeout(() => { if ($('welcome').hidden) resetAll(); }, 150000); }
+['pointerdown','keydown'].forEach(ev => document.addEventListener(ev, bump, {passive:true})); bump();
+function resetAll(){ S.group = S.com = null; S.capacity = S.timeline = ''; $('form').reset(); $('formErr').hidden = true; show('welcome'); }
+
+/* ---------------- 2. intro scenes ---------------- */
+const SVGNS = 'http://www.w3.org/2000/svg';
+const SCENES = [
+  { t:'s1t', a:'s1a', b:'s1b',
+    left:`<svg viewBox="0 0 240 170" aria-hidden="true"><path d="M20 160h200" stroke="#9CA3AF" stroke-width="3"/><path d="M40 160 l0-20 h30 v-20 h30 v-20 h30 v-20 h30 v-20 h40 v100" fill="#D1D5DB"/>
+      <g style="animation:climb 3.5s ease-in-out infinite alternate"><g transform="translate(50 108)"><circle cx="10" cy="-30" r="7" fill="#4B5563"/><path d="M10-23v22M10-1l-8 14M10-1l8 14M10-16l-10 6" stroke="#4B5563" stroke-width="4" stroke-linecap="round"/><rect x="10" y="-34" width="22" height="20" rx="5" fill="#C8B48A"/></g></g>
+      <text x="200" y="135" font-size="13" fill="#6B7280" text-anchor="middle">again and</text><text x="200" y="150" font-size="13" fill="#6B7280" text-anchor="middle">⟳ again</text></svg>`,
+    right:`<svg viewBox="0 0 240 170" aria-hidden="true"><path d="M20 160h200" stroke="#1B2A7A" stroke-width="3"/>
+      <rect x="40" y="120" width="40" height="40" fill="#C9932B" opacity=".35"/><path d="M30 118 l30 18 l30-18z" fill="#1B2A7A"/>
+      <rect x="95" y="20" width="34" height="140" rx="6" fill="#fff" stroke="#1B2A7A" stroke-width="3"/>
+      <g clip-path="url(#clipE)"><g style="animation:up 1s linear infinite">${[0,1,2,3,4,5,6].map(i=>`<rect x="103" y="${30+i*20}" width="18" height="9" rx="2" fill="#D71920"/><circle cx="112" cy="${28+i*20}" r="3" fill="#C9932B"/>`).join('')}</g></g>
+      <clipPath id="clipE"><rect x="95" y="20" width="34" height="140"/></clipPath>
+      <path d="M129 28 h30 l20 30" stroke="#1B2A7A" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <rect x="165" y="60" width="50" height="60" rx="6" fill="#1B2A7A"/><text x="190" y="95" font-size="12" fill="#fff" text-anchor="middle">Cleaner</text></svg>` },
+  { t:'s2t', a:'s2a', b:'s2b',
+    left:`<svg viewBox="0 0 240 170" aria-hidden="true"><g style="transform-origin:120px 70px;animation:rock 1.2s ease-in-out infinite"><ellipse cx="120" cy="70" rx="70" ry="14" fill="#D6C29A" stroke="#8B7355" stroke-width="3"/>${[0,1,2,3,4,5,6,7].map(i=>`<circle cx="${80+i*11}" cy="${66+(i%2)*4}" r="3.5" fill="#C9932B"/>`).join('')}</g>
+      ${[0,1,2,3].map(i=>`<circle cx="${95+i*16}" cy="86" r="2.5" fill="#9CA3AF" style="animation:fall 1.2s ${i*.3}s linear infinite"/>`).join('')}
+      <circle cx="40" cy="60" r="9" fill="#4B5563"/><path d="M40 69v40M40 80l20-8M40 109l-8 30M40 109l8 30" stroke="#4B5563" stroke-width="5" stroke-linecap="round"/>
+      <text x="120" y="160" font-size="13" fill="#6B7280" text-anchor="middle">🕐 hours of work</text></svg>`,
+    right:`<svg viewBox="0 0 240 170" aria-hidden="true"><path d="M70 20 h60 l-15 25 h-30z" fill="#1B2A7A"/>${[0,1,2,3,4].map(i=>`<circle cx="${88+i*6}" cy="${14+(i%2)*3}" r="3" fill="#C9932B"/>`).join('')}
+      <rect x="60" y="45" width="80" height="70" rx="8" fill="#fff" stroke="#1B2A7A" stroke-width="3"/><path d="M68 70 h64 M68 85 h64 M68 100 h64" stroke="#C7CDE0" stroke-width="3" stroke-dasharray="6 4" style="animation:flow .6s linear infinite"/>
+      <path d="M140 95 q30 0 40 30" stroke="#C9932B" stroke-width="7" fill="none" stroke-dasharray="4 6" style="animation:flow .5s linear infinite"/>
+      <rect x="165" y="125" width="44" height="30" rx="4" fill="#C9932B"/><text x="187" y="166" font-size="11" fill="#1B2A7A" text-anchor="middle">clean</text>
+      <path d="M85 115 v20" stroke="#6B7280" stroke-width="5" stroke-dasharray="3 6" style="animation:flow .5s linear infinite"/><rect x="68" y="135" width="34" height="20" rx="3" fill="#9CA3AF"/><text x="85" y="166" font-size="11" fill="#6B7280" text-anchor="middle">stones</text>
+      <text x="200" y="40" font-size="13" fill="#1B2A7A" font-weight="700" text-anchor="middle">⚡ t/hr</text></svg>` },
+  { t:'s3t', a:'s3a', b:'s3b',
+    left:`<svg viewBox="0 0 240 170" aria-hidden="true"><path d="M10 150h220" stroke="#9CA3AF" stroke-width="3"/><path d="M20 150 q100-26 200 0z" fill="#E2C26A"/>
+      <ellipse cx="150" cy="40" rx="42" ry="18" fill="#9CA3AF"/><ellipse cx="120" cy="46" rx="30" ry="14" fill="#9CA3AF"/>
+      ${[0,1,2,3,4,5].map(i=>`<path d="M${110+i*10} 62 l-4 10" stroke="#3B82F6" stroke-width="3" stroke-linecap="round" style="animation:rain 1s ${i*.15}s linear infinite"/>`).join('')}
+      <circle cx="45" cy="40" r="16" fill="#FBBF24" opacity=".5"/></svg>`,
+    right:`<svg viewBox="0 0 240 170" aria-hidden="true"><path d="M10 150h220" stroke="#1B2A7A" stroke-width="3"/>
+      <rect x="95" y="20" width="50" height="130" rx="6" fill="#fff" stroke="#1B2A7A" stroke-width="3"/>${[0,1,2,3,4].map(i=>`<path d="M103 ${40+i*22} h34" stroke="#C9932B" stroke-width="6" stroke-dasharray="3 3"/>`).join('')}
+      ${[0,1,2].map(i=>`<path d="M${108+i*12} 18 q4-8 0-14" stroke="#D71920" stroke-width="3" fill="none" stroke-linecap="round" style="animation:heat 1.4s ${i*.4}s ease-out infinite"/>`).join('')}
+      <rect x="150" y="110" width="34" height="40" rx="4" fill="#1B2A7A"/><circle cx="167" cy="128" r="9" fill="none" stroke="#fff" stroke-width="3" style="transform-origin:167px 128px;animation:spin 1s linear infinite" stroke-dasharray="10 5"/>
+      <text x="60" y="80" font-size="13" fill="#1B2A7A" text-anchor="middle">☂ any</text><text x="60" y="96" font-size="13" fill="#1B2A7A" text-anchor="middle">weather</text></svg>` },
+  { t:'s4t', a:'s4a', b:'s4b',
+    left:`<svg viewBox="0 0 240 170" aria-hidden="true"><path d="M10 155h220" stroke="#9CA3AF" stroke-width="3"/>${[0,1,2,3,4,5].map(i=>[0,1,2].map(j=>`<rect x="${20+i*34+(j%2)*12}" y="${125-j*28}" width="30" height="28" rx="8" fill="${(i+j)%2?'#C8B48A':'#B8A276'}" stroke="#8B7355" stroke-width="1.5"/>`).join('')).join('')}
+      <circle cx="200" cy="40" r="5" fill="#4B5563"/><path d="M195 40 l-6-4 M205 40 l6-4" stroke="#4B5563" stroke-width="2"/></svg>`,
+    right:`<svg viewBox="0 0 240 170" aria-hidden="true"><path d="M10 155h220" stroke="#1B2A7A" stroke-width="3"/>
+      <path d="M90 40 l30-20 l30 20 v90 l-30 20 l-30-20z" fill="#fff" stroke="#1B2A7A" stroke-width="3"/>
+      <clipPath id="clipB"><path d="M92 42 l28-19 l28 19 v87 l-28 19 l-28-19z"/></clipPath>
+      <g clip-path="url(#clipB)"><rect x="88" y="40" width="64" height="112" fill="#C9932B" style="transform-origin:120px 150px;animation:fill 3s ease-out infinite alternate"/></g>
+      <path d="M120 150 v8" stroke="#1B2A7A" stroke-width="4"/></svg>` }
+];
+let sceneIdx = 0, sceneTimer = null;
+function renderScene(){
+  const sc = SCENES[sceneIdx];
+  $('sceneTitle').textContent = t(sc.t);
+  $('scene').innerHTML = '';
+  const mk = (cls, tag, svg, txt) => { const d = document.createElement('div'); d.className = 'panel ' + cls; const s = document.createElement('span'); s.className = 'tag'; s.textContent = tag; const p = document.createElement('p'); p.textContent = txt; d.append(s); d.insertAdjacentHTML('beforeend', svg); d.append(p); return d; };
+  $('scene').append(mk('without', t('without'), sc.left, t(sc.a)), mk('with', t('withNnep'), sc.right, t(sc.b)));
+  $('dots').innerHTML = SCENES.map((_, i) => `<i class="${i === sceneIdx ? 'on' : ''}"></i>`).join('');
+}
+function startIntro(){ sceneIdx = 0; renderScene(); show('intro'); clearInterval(sceneTimer); sceneTimer = setInterval(() => { sceneIdx++; if (sceneIdx >= SCENES.length) { stopIntro(); show('pick'); } else renderScene(); }, 7000); }
+function stopIntro(){ clearInterval(sceneTimer); sceneTimer = null; }
+$('startBtn').onclick = startIntro;
+$('skipBtn').onclick = () => { stopIntro(); show('pick'); };
+
+/* ---------------- 3. product picker ---------------- */
+function grainIcon(seed){ const cols = ['#C9932B','#B07A2A','#D9B44A','#8C6A3F','#A8843C']; let h = 0; for (const ch of seed) h = (h * 31 + ch.charCodeAt(0)) % 997;
+  return `<svg viewBox="0 0 64 40" aria-hidden="true">${[0,1,2,3,4,5].map(i => `<ellipse cx="${10 + i * 9}" cy="${20 + ((i + h) % 3 - 1) * 7}" rx="6" ry="4" transform="rotate(${(h * (i + 3)) % 60 - 30} ${10 + i * 9} ${20 + ((i + h) % 3 - 1) * 7})" fill="${cols[(h + i) % cols.length]}"/>`).join('')}</svg>`; }
+function renderGroups(){
+  const box = $('groups'); box.innerHTML = '';
+  S.data.groups.forEach(g => {
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'tile';
+    b.innerHTML = grainIcon(g.key) + '<span><b></b><br><small></small></span>';
+    b.querySelector('b').textContent = g.title;
+    b.querySelector('small').textContent = g.commodities.length > 1 ? g.commodities.length + ' types' : '';
+    b.onclick = () => { S.group = g; if (g.commodities.length === 1) pickCom(g.commodities[0]); else { renderComs(); show('pick2'); } };
+    box.append(b);
+  });
+}
+function renderComs(){
+  $('pick2Title').textContent = t('whichOne', { group: S.group.short.toLowerCase() });
+  const box = $('commodities'); box.innerHTML = '';
+  S.group.commodities.forEach(c => { const b = document.createElement('button'); b.type = 'button'; b.className = 'tile small'; const x = document.createElement('b'); x.textContent = c.name; b.append(x); b.onclick = () => pickCom(c); box.append(b); });
+}
+function pickCom(c){ S.com = c; S.capacity = ''; S.timeline = ''; renderContam(); show('contam'); }
+$('contamBack').onclick = () => show(S.group && S.group.commodities.length > 1 ? 'pick2' : 'pick');
+
+/* ---------------- 4. contaminants ---------------- */
+const ICONS = {
+  stones:`<svg viewBox="0 0 96 72" aria-hidden="true"><ellipse cx="30" cy="48" rx="16" ry="12" fill="#9CA3AF"/><ellipse cx="58" cy="44" rx="12" ry="9" fill="#6B7280"/><ellipse cx="72" cy="56" rx="9" ry="7" fill="#A8A29E"/><ellipse cx="46" cy="26" rx="8" ry="6" fill="#78716C"/></svg>`,
+  dust:`<svg viewBox="0 0 96 72" aria-hidden="true">${Array.from({length:40},(_,i)=>`<circle cx="${14+((i*37)%70)}" cy="${12+((i*23)%50)}" r="${1+(i%3)}" fill="#B9A88C" opacity="${.5+(i%5)/10}"/>`).join('')}</svg>`,
+  husk:`<svg viewBox="0 0 96 72" aria-hidden="true"><path d="M20 40 q14-24 28-6 q-14 4-28 6z" fill="#E2C26A"/><path d="M52 52 q16-20 30-2 q-16 4-30 2z" fill="#D4B15A"/><path d="M40 20 q10-14 22-2 q-12 3-22 2z" fill="#EBD08A"/></svg>`,
+  straw:`<svg viewBox="0 0 96 72" aria-hidden="true"><path d="M14 60 L80 18" stroke="#8DA14B" stroke-width="5" stroke-linecap="round"/><path d="M22 30 L74 56" stroke="#A3B65F" stroke-width="4" stroke-linecap="round"/><path d="M40 64 L60 10" stroke="#7C8F3E" stroke-width="3" stroke-linecap="round"/></svg>`,
+  broken:`<svg viewBox="0 0 96 72" aria-hidden="true"><path d="M20 40 a12 8 0 0 1 20 -6 l-6 14 z" fill="#9A6B3A"/><path d="M44 30 a12 8 0 0 1 4 18 l-12-6z" fill="#B07A2A"/><ellipse cx="66" cy="44" rx="10" ry="4" fill="#C9A86A"/><ellipse cx="72" cy="26" rx="6" ry="3" fill="#A8843C"/></svg>`,
+  seeds:`<svg viewBox="0 0 96 72" aria-hidden="true"><circle cx="28" cy="36" r="6" fill="#3F7F6E"/><circle cx="48" cy="28" r="4" fill="#111827"/><ellipse cx="62" cy="46" rx="7" ry="4" fill="#6B8E23"/><circle cx="72" cy="28" r="5" fill="#7C2D12"/><circle cx="40" cy="52" r="4" fill="#3F7F6E"/></svg>`,
+  other:`<svg viewBox="0 0 96 72" aria-hidden="true"><circle cx="48" cy="36" r="22" fill="none" stroke="#B45309" stroke-width="4"/><path d="M48 24v14M48 46v2" stroke="#B45309" stroke-width="5" stroke-linecap="round"/></svg>`
+};
+const KEYS = ['stones','dust','husk','straw','broken','seeds'];
+function presentKeys(){ const c = S.com.contaminants; const k = KEYS.filter(x => c[x]); if (c.other) k.push('other'); return k; }
+function renderContam(){
+  $('contamTitle').textContent = t('contamTitle', { c: S.com.name.toLowerCase() });
+  const box = $('cgrid'); box.innerHTML = '';
+  presentKeys().forEach((k, i) => {
+    const d = document.createElement('div'); d.className = 'cc'; d.style.animationDelay = (i * .12) + 's';
+    d.insertAdjacentHTML('beforeend', ICONS[k]);
+    const b = document.createElement('b'); b.textContent = t('c_' + k);
+    const s = document.createElement('small'); s.textContent = k === 'other' ? S.com.contaminants.other : t('d_' + k);
+    d.append(b, s); box.append(d);
+  });
+}
+$('toPlant').onclick = () => { show('plant'); drawPlant(); };
+
+/* ---------------- 5. plant animation ---------------- */
+let raf = null, particles = [], lastSpawn = 0;
+function stopPlant(){ if (raf) cancelAnimationFrame(raf); raf = null; }
+function el(name, attrs, parent){ const e = document.createElementNS(SVGNS, name); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.append(e); return e; }
+function txt(parent, x, y, s, attrs){ const e = el('text', Object.assign({ x, y, 'text-anchor':'middle', 'font-size':13, fill:'#1E2433', 'font-family':'system-ui,sans-serif' }, attrs || {}), parent); e.textContent = s; return e; }
+function wrapLabel(parent, x, y, s, max, attrs){ const words = s.split(' '); const lines = []; let cur = ''; words.forEach(w => { if ((cur + ' ' + w).trim().length > max) { lines.push(cur.trim()); cur = w; } else cur += ' ' + w; }); if (cur.trim()) lines.push(cur.trim()); lines.forEach((l, i) => txt(parent, x, y + i * 15, l, attrs)); return lines.length; }
+function drawPlant(){
+  stopPlant();
+  const svg = $('plantSvg'); svg.innerHTML = '';
+  $('plantTitle').textContent = t('plantTitle', { c: S.com.name });
+  const plant = S.com.plant, n = plant.length, gap = 150;
+  const vertical = $('plant').clientWidth < 620 || svg.parentNode.clientWidth < 620;
+  svg.style.minWidth = vertical ? '0' : '640px';
+  // Layout: "a" runs along the conveyor, "c" across it. P(a, c) turns it into screen x/y.
+  let A0, LINE, W, H, P;
+  if (vertical) { A0 = 70; LINE = 120; W = 360; H = A0 + (n + 1) * 120 + 90; P = (a, c) => [c, a]; }
+  else { const need = 90 + (n + 1) * gap + 40; W = Math.max(need, 900); H = 330; A0 = 90 + (W - need) / 2; LINE = 120; P = (a, c) => [a, c]; }
+  const step = vertical ? 120 : gap;
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  const box = (a, c, wa, wc, attrs) => { const [x, y] = P(a - wa / 2, c - wc / 2); const [w, h] = vertical ? [wc, wa] : [wa, wc]; return el('rect', Object.assign({ x, y, width:w, height:h }, attrs), svg); };
+  // input hopper + label
+  if (vertical) { el('path', { d:`M${LINE-40} 12 h80 l-22 34 h-36z`, fill:'#C9932B', opacity:.35, stroke:'#8B6A2B', 'stroke-width':2 }, svg); txt(svg, LINE + 60, 34, t('raw', { c: S.com.name }), { 'font-weight':700, 'text-anchor':'start' }); }
+  else { el('path', { d:`M${A0-45} 70 h90 l-25 40 h-40z`, fill:'#C9932B', opacity:.35, stroke:'#8B6A2B', 'stroke-width':2 }, svg); wrapLabel(svg, A0, 52, t('raw', { c: S.com.name }), 18, { 'font-weight':700 }); }
+  const aEnd = A0 + (n + 1) * step;
+  { const [x1, y1] = P(A0 - (vertical ? 20 : 0), LINE), [x2, y2] = P(aEnd, LINE); el('path', { d:`M${x1} ${y1} L${x2} ${y2}`, stroke:'#C7CDE0', 'stroke-width':10, 'stroke-linecap':'round' }, svg); }
+  const layer = el('g', {}, svg); // particles go behind the machines
+  const machineA = [];
+  plant.forEach((p, i) => {
+    const a = A0 + (i + 1) * step; machineA.push(a);
+    if (!vertical) box(a - 69, LINE - 23, 12, 46, { rx:3, fill:'#fff', stroke:'#D71920', 'stroke-width':2 });
+    const proc = !p.removes.length && !/destoner|grader|aspirator|cleaner|separator/i.test(p.machine);
+    const [mw, mh] = vertical ? [70, 130] : [96, 80];
+    box(a, LINE, vertical ? mw : mw, vertical ? mh : mh, { rx:10, fill: proc ? '#fff' : '#1B2A7A', stroke:'#1B2A7A', 'stroke-width':3 });
+    const [lx, ly] = P(a, LINE);
+    wrapLabel(svg, lx, ly + (vertical ? -4 : -8), p.machine, vertical ? 15 : 13, { fill: proc ? '#1B2A7A' : '#fff', 'font-size':12, 'font-weight':700 });
+    const labels = p.removes.map(k => k === 'other' ? (S.com.contaminants.other.split(',')[0] || t('c_other')) : t('c_' + k));
+    const shown = labels.slice(0, 5); if (labels.length > 5) shown[4] = '+ ' + (labels.length - 4) + ' more';
+    if (p.removes.length) {
+      if (vertical) {
+        el('path', { d:`M${LINE + 65} ${a} h35`, stroke:'#9CA3AF', 'stroke-width':3, 'stroke-dasharray':'4 4' }, svg);
+        el('rect', { x:LINE + 100, y:a - 22, width:16, height:44, rx:4, fill:'#F3F4F6', stroke:'#D1D5DB' }, svg);
+        const top = a - (shown.length - 1) * 8.5;
+        shown.forEach((l, j) => { el('circle', { cx:LINE + 128, cy:top + j * 17 - 4, r:5, fill: COLORS[p.removes[j]] || '#9CA3AF' }, svg); txt(svg, LINE + 138, top + j * 17, l.length > 18 ? l.slice(0, 17) + '…' : l, { 'text-anchor':'start', 'font-size':12, fill:'#4A5163' }); });
+      } else {
+        el('path', { d:`M${a} ${LINE + 40} v40`, stroke:'#9CA3AF', 'stroke-width':3, 'stroke-dasharray':'4 4' }, svg);
+        el('rect', { x:a - 50, y:LINE + 80, width:100, height:22, rx:5, fill:'#F3F4F6', stroke:'#D1D5DB' }, svg);
+        shown.forEach((l, j) => { el('circle', { cx:a - 44, cy:LINE + 118 + j * 17, r:5, fill: COLORS[p.removes[j]] || '#9CA3AF' }, svg); txt(svg, a - 34, LINE + 122 + j * 17, l.length > 16 ? l.slice(0, 15) + '…' : l, { 'text-anchor':'start', 'font-size':12, fill:'#4A5163' }); });
+      }
+    } else if (proc) { const [px, py] = vertical ? [LINE + 75, a + 4] : [a, LINE + 62]; txt(svg, px, py, t('processing'), { 'font-size':11, fill:'#6B7280', 'text-anchor': vertical ? 'start' : 'middle' }); }
+  });
+  // output bin
+  if (vertical) { el('path', { d:`M${LINE-30} ${aEnd-20} h60 v44 l-30 18 l-30-18z`, fill:'#C9932B', stroke:'#8B6A2B', 'stroke-width':2 }, svg); txt(svg, LINE + 45, aEnd + 10, t('clean', { c: S.com.name }), { 'font-weight':700, fill:'#15803D', 'text-anchor':'start' }); }
+  else { el('path', { d:`M${aEnd-30} ${LINE-10} h60 v70 l-30 20 l-30-20z`, fill:'#C9932B', stroke:'#8B6A2B', 'stroke-width':2 }, svg); wrapLabel(svg, aEnd, LINE + 100, t('clean', { c: S.com.name }), 14, { 'font-weight':700, fill:'#15803D' }); }
+  // legend
+  const keys = presentKeys(); $('legend').innerHTML = '';
+  [['grain', S.com.name]].concat(keys.map(k => [k, k === 'other' ? S.com.contaminants.other : t('c_' + k)])).forEach(([k, l]) => { const s = document.createElement('span'); const i = document.createElement('i'); i.style.background = COLORS[k]; s.append(i, document.createTextNode(l)); $('legend').append(s); });
+  // particles: drop in, ride the conveyor, leave at the machine that removes them
+  const dropAt = {}; plant.forEach((p, i) => p.removes.forEach(k => { dropAt[k] = machineA[i]; }));
+  particles = []; lastSpawn = 0; const t0 = performance.now(); const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const outLen = vertical ? 92 : 92;
+  function spawn(){
+    const isGrain = Math.random() < .62 || !keys.length; const k = isGrain ? 'grain' : keys[Math.floor(Math.random() * keys.length)];
+    const c = el('circle', { r: k === 'dust' ? 3 : 5, fill: COLORS[k] }, layer);
+    particles.push(vertical ? { c, k, a:A0 - 40, c2:LINE - 8 + Math.random() * 16, state:'move', stop: k === 'grain' ? aEnd : (dropAt[k] || aEnd) }
+                            : { c, k, a:A0 - 20 + Math.random() * 10, c2:LINE - 30, state:'fall', stop: k === 'grain' ? aEnd : (dropAt[k] || aEnd) });
+  }
+  function tick(now){
+    if (now - lastSpawn > 140) { spawn(); lastSpawn = now; }
+    particles = particles.filter(p => {
+      if (p.state === 'fall') { p.c2 += 2.5; if (p.c2 >= LINE) { p.c2 = LINE; p.state = 'move'; } }
+      else if (p.state === 'move') { p.a += 2.2; if (p.a >= p.stop) { p.a = p.stop; p.state = p.k === 'grain' ? 'bin' : 'drop'; } }
+      else if (p.state === 'drop') { p.c2 += 2.5; if (p.c2 > LINE + (vertical ? 108 : outLen)) { p.c.remove(); return false; } }
+      else if (p.state === 'bin') { if (vertical) { p.a += 1.5; if (p.a > aEnd + 25) { p.c.remove(); return false; } } else { p.c2 += 2; if (p.c2 > LINE + 50) { p.c.remove(); return false; } } }
+      const wob = p.state === 'move' ? Math.sin(p.a / 9) * 2 : 0;
+      const [x, y] = P(p.a, p.c2 + wob); p.c.setAttribute('cx', x); p.c.setAttribute('cy', y); return true;
+    });
+    if (!reduce || now - t0 < 4000) raf = requestAnimationFrame(tick);
+  }
+  raf = requestAnimationFrame(tick);
+}
+$('replay').onclick = drawPlant;
+$('toMachines').onclick = () => { renderMachines(); show('machines'); };
+
+/* ---------------- 6. machines + capacity ---------------- */
+function photoFor(m){ const n = m.toLowerCase();
+  if (n.includes('3-in-1') || n.includes('3 in 1')) return '/app/img/machine-3in1.png';
+  if (n.includes('destoner') && n.includes('aspirator')) return '/app/img/machine-destoner-aspirator.png';
+  if (n.includes('destoner')) return '/app/img/machine-destoner.png';
+  return null; }
+const GEAR = `<svg viewBox="0 0 24 24" fill="none" stroke="#1B2A7A" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>`;
+function chipRow(box, options, key){ box.innerHTML = ''; options.forEach(o => { const b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.textContent = o; b.setAttribute('aria-pressed', String(S[key] === o)); b.onclick = () => { S[key] = o; box.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', String(x === b))); }; box.append(b); }); }
+function renderMachines(){
+  const box = $('mlist'); box.innerHTML = '';
+  S.com.plant.forEach(p => {
+    const d = document.createElement('div'); d.className = 'mc';
+    const pic = document.createElement('div'); pic.className = 'pic'; const src = photoFor(p.machine);
+    if (src) { const im = document.createElement('img'); im.src = src; im.alt = ''; pic.append(im); } else pic.innerHTML = GEAR;
+    const tx = document.createElement('div'); const b = document.createElement('b'); b.textContent = p.machine; const s = document.createElement('small');
+    s.textContent = p.removes.length ? t('removes') + ': ' + p.removes.map(k => k === 'other' ? S.com.contaminants.other : t('c_' + k).toLowerCase()).join(', ') : t('processing');
+    tx.append(b, s); d.append(pic, tx); box.append(d);
+  });
+  $('capQ').hidden = (S.com.skip || []).includes('capacity');
+  chipRow($('capChips'), S.data.capacity, 'capacity');
+  chipRow($('timeChips'), S.data.timeline, 'timeline');
+}
+$('toContact').onclick = () => { show('contact'); };
+
+/* ---------------- 7. contact + save (works offline: queued until online) ---------------- */
+const QKEY = 'nnep-app-queue';
+function readQ(){ try { return JSON.parse(localStorage.getItem(QKEY) || '[]'); } catch { return []; } }
+function writeQ(q){ try { localStorage.setItem(QKEY, JSON.stringify(q)); } catch {} }
+async function post(body){ const r = await fetch('/api/app', { method:'POST', headers:{ 'Content-Type':'application/json' }, body: JSON.stringify(body) }); return r.json(); }
+async function flushQ(){ const q = readQ(); if (!q.length || !navigator.onLine) return; const left = []; for (const b of q) { try { const j = await post(b); if (!j.ok && !j.error) left.push(b); } catch { left.push(b); } } writeQ(left); }
+window.addEventListener('online', flushQ); setInterval(flushQ, 60000);
+$('form').onsubmit = async e => {
+  e.preventDefault();
+  const f = e.target, err = $('formErr'); err.hidden = true;
+  const name = f.name.value.trim(), mobile = f.mobile.value.replace(/\D/g, '');
+  if (!name) { err.textContent = t('errName'); err.hidden = false; f.name.focus(); return; }
+  if (mobile.length < 10) { err.textContent = t('errMobile'); err.hidden = false; f.mobile.focus(); return; }
+  const body = { name, mobile: f.mobile.value, city: f.city.value.trim(), group: S.group.key, commodity: S.com.name, plant: S.com.plant.map(p => p.machine),
+    contaminants: presentKeys(), capacity: S.capacity, timeline: S.timeline, sendCatalogue: f.sendCatalogue.checked };
+  const btn = $('submitBtn'); btn.disabled = true; btn.textContent = t('sending');
+  let offline = false;
+  try { const j = await post(body); if (!j.ok) { err.textContent = j.error || 'Error'; err.hidden = false; btn.disabled = false; btn.textContent = t('submit'); return; } }
+  catch { const q = readQ(); q.push(body); writeQ(q); offline = true; }
+  btn.disabled = false; btn.textContent = t('submit');
+  $('thanksTitle').textContent = t('thanksTitle', { name });
+  $('thanksText').textContent = offline ? t('thanksOffline') : t(body.sendCatalogue && S.data.template ? 'thanksCat' : 'thanksNoCat', { c: S.com.name.toLowerCase() });
+  show('thanks');
+  clearTimeout(window.__thx); window.__thx = setTimeout(resetAll, 30000);
+};
+$('restart').onclick = () => { clearTimeout(window.__thx); resetAll(); };
+
+/* ---------------- boot ---------------- */
+applyText();
+fetch('/api/app').then(r => r.json()).then(d => { S.data = d; try { localStorage.setItem('nnep-app-data', JSON.stringify(d)); } catch {} renderGroups(); })
+  .catch(() => { try { S.data = JSON.parse(localStorage.getItem('nnep-app-data')); if (S.data) renderGroups(); } catch {} });
+flushQ();
+})();
+</script>
+</body>
+</html>

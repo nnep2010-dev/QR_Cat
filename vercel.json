@@ -12,6 +12,10 @@
     "api/manage.js": {
       "maxDuration": 30,
       "includeFiles": "data/**"
+    },
+    "api/app.js": {
+      "maxDuration": 30,
+      "includeFiles": "data/**"
     }
   },
   "rewrites": [
@@ -38,6 +42,10 @@
     {
       "source": "/manage",
       "destination": "/api/manage"
+    },
+    {
+      "source": "/app",
+      "destination": "/app/index.html"
     }
   ]
 }

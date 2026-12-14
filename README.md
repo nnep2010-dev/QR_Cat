@@ -79,3 +79,10 @@ The product and machine questions are built from `data/commodity-process-library
 **To update:** open the Commodity Process Library → **Export backup** → upload the downloaded
 `commodity-process-library.json` into this repo's `data/` folder (replace the old one) → Commit.
 Vercel redeploys and the bot uses the new lists.
+
+## Interactive app (expo.nnepindia.com/app)
+Tablet/phone kiosk: welcome → 4 short "without / with NNEP" scenes → choose product → impurities → animated cleaning plant → machines + capacity → name & WhatsApp number.
+- Saved as a lead with Source "Interactive app" (shows in leads.csv and /manage). Catalogue goes by the CATALOGUE_TEMPLATE template if set.
+- Impurities come from data/contaminants.json (export of the "Commodity Contaminants" sheet). Machines come from the Commodity Process Library.
+- Leaves itself after 2½ minutes idle and returns to the welcome screen. If the internet drops, entries are kept on the tablet and sent when it's back.
+- Text is in one place (STR in public/app/index.html) so more languages can be added.
