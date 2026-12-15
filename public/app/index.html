@@ -90,6 +90,7 @@ h2{font-size:clamp(24px,3.6vw,34px)}
 .mc .pic img{width:100%;height:100%;object-fit:contain}
 .mc .pic svg{width:56px;height:56px}
 .mc b{color:var(--navy);font-size:17px;display:block}
+.mc .en{display:block;font-style:normal;color:var(--muted);font-size:12px;margin:2px 0 4px}
 .mc small{color:var(--soft);font-size:14px;line-height:1.35}
 .q{display:flex;flex-direction:column;gap:10px}
 .q h3{margin:0;font-size:20px;color:var(--ink)}
@@ -128,10 +129,7 @@ input:focus{border-color:var(--navy);outline:none}
   <div class="brand"><img src="/app/img/logo.png" alt=""><b>N N ENGINEERING PRODUCTS</b></div>
   <div class="lang">
     <button type="button" id="langBtn" aria-haspopup="true" aria-expanded="false">English ▾</button>
-    <ul id="langMenu" hidden role="menu">
-      <li><button type="button" role="menuitem" aria-pressed="true" data-lang="en">English</button></li>
-      <li><span data-t="moreLang">More languages coming soon</span></li>
-    </ul>
+    <ul id="langMenu" hidden role="menu"></ul>
   </div>
 </header>
 <main>
@@ -208,7 +206,7 @@ input:focus{border-color:var(--navy);outline:none}
   <h2 data-t="contactTitle">Get this plant layout and our catalogue on WhatsApp</h2>
   <form id="form" novalidate>
     <label><span data-t="yourName">Your name</span><input type="text" name="name" autocomplete="name" required></label>
-    <label><span data-t="mobile">WhatsApp number</span><input type="tel" name="mobile" inputmode="tel" autocomplete="tel" placeholder="10-digit mobile" required></label>
+    <label><span data-t="mobile">WhatsApp number</span><input type="tel" name="mobile" inputmode="tel" autocomplete="tel" data-tph="mobilePh" placeholder="10-digit mobile" required></label>
     <label><span data-t="city">City (optional)</span><input type="text" name="city" autocomplete="address-level2"></label>
     <label class="check"><input type="checkbox" name="sendCatalogue" checked><span data-t="sendCat">Send me the catalogue on WhatsApp</span></label>
     <div class="err" id="formErr" hidden role="alert"></div>
@@ -226,10 +224,12 @@ input:focus{border-color:var(--navy);outline:none}
 </section>
 </main>
 
+<script src="/app/lang.js"></script>
 <script>
 (function(){
 'use strict';
 /* ---------------- text (add other languages here later) ---------------- */
+const $ = id => document.getElementById(id);
 const STR = {
   en: {
     tagline:'Grain cleaning, drying and handling machines – made in Coimbatore', start:'Tap to start', skip:'Skip ›', back:'‹ Back',
@@ -252,15 +252,28 @@ const STR = {
     s4t:'Storing', s4a:'Dozens of gunny bags – handling, wastage and pests', s4b:'A storage bin keeps it all safely in one place',
     c_stones:'Stones', c_dust:'Dust & fines', c_husk:'Husk & skin', c_straw:'Straw & stems', c_broken:'Broken & immature grains', c_seeds:'Other seeds', c_other:'Others',
     d_stones:'Small stones and mud balls', d_dust:'Dust, sand and fine powder', d_husk:'Loose husk, chaff and skin', d_straw:'Straw, sticks and stems',
-    d_broken:'Broken, shrivelled and empty grains', d_seeds:'Weed seeds and other grains', notSure:'Not sure yet'
+    d_broken:'Broken, shrivelled and empty grains', d_seeds:'Weed seeds and other grains', notSure:'Not sure yet',
+    mobilePh:'10-digit mobile', types:'{n} types', more:'+ {n} more',
+    sv_again1:'again and', sv_again2:'⟳ again', sv_cleaner:'Cleaner', sv_hours:'{{sv_hours}}', sv_clean:'clean', sv_stones:'stones', sv_tph:'{{sv_tph}}', sv_any:'{{sv_any}}', sv_weather:'weather'
   }
 };
-let lang = 'en';
+Object.assign(STR, window.STR_I18N || {});
+const LANGS = window.LANGS || [{ code:'en', name:'English', label:'English' }];
+const DICT = window.DICT_I18N || {};
+const DEFAULT_LANG = (() => { const q = new URLSearchParams(location.search).get('lang'); return LANGS.some(l => l.code === q) ? q : 'en'; })();
+let lang = DEFAULT_LANG;
 const t = (k, v) => { let s = (STR[lang] && STR[lang][k]) || STR.en[k] || k; for (const x in (v || {})) s = s.split('{' + x + '}').join(v[x]); return s; };
-function applyText(){ document.querySelectorAll('[data-t]').forEach(el => { el.textContent = t(el.dataset.t); }); }
+const tr = s => (lang !== 'en' && DICT[lang] && DICT[lang][s]) || s;   // data words (grains, machines, options)
+const lower = s => lang === 'en' ? s.toLowerCase() : s;
+function applyText(){
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-t]').forEach(el => { el.textContent = t(el.dataset.t); });
+  document.querySelectorAll('[data-tph]').forEach(el => { el.placeholder = t(el.dataset.tph); });
+  const cur = LANGS.find(l => l.code === lang); $('langBtn').textContent = (cur ? cur.name : 'English') + ' ▾';
+  document.querySelectorAll('#langMenu [data-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+}
 
 /* ---------------- state ---------------- */
-const $ = id => document.getElementById(id);
 const S = { data:null, group:null, com:null, capacity:'', timeline:'' };
 const COLORS = { grain:'#C9932B', stones:'#6B7280', dust:'#B9A88C', husk:'#E2C26A', straw:'#8DA14B', broken:'#9A6B3A', seeds:'#3F7F6E', other:'#B45309' };
 
@@ -275,13 +288,21 @@ document.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', 
 
 /* ---------------- language picker ---------------- */
 $('langBtn').onclick = () => { const m = $('langMenu'); m.hidden = !m.hidden; $('langBtn').setAttribute('aria-expanded', String(!m.hidden)); };
-document.querySelectorAll('[data-lang]').forEach(b => b.onclick = () => { lang = b.dataset.lang; applyText(); $('langMenu').hidden = true; });
+LANGS.forEach(l => { const li = document.createElement('li'); const b = document.createElement('button'); b.type = 'button'; b.setAttribute('role','menuitem'); b.dataset.lang = l.code; b.textContent = l.name; b.onclick = () => { setLang(l.code); $('langMenu').hidden = true; $('langBtn').setAttribute('aria-expanded','false'); }; li.append(b); $('langMenu').append(li); });
+function setLang(code){
+  lang = code; applyText();
+  // redraw whatever is on screen in the new language
+  if (sceneTimer) renderScene();
+  if (S.data) renderGroups();
+  if (S.group) renderComs();
+  if (S.com) { renderContam(); if (!$('machines').hidden) renderMachines(); if (!$('plant').hidden) drawPlant(); }
+}
 document.addEventListener('click', e => { if (!e.target.closest('.lang')) $('langMenu').hidden = true; });
 
 /* ---------------- idle reset (kiosk) ---------------- */
 let idle; function bump(){ clearTimeout(idle); idle = setTimeout(() => { if ($('welcome').hidden) resetAll(); }, 150000); }
 ['pointerdown','keydown'].forEach(ev => document.addEventListener(ev, bump, {passive:true})); bump();
-function resetAll(){ S.group = S.com = null; S.capacity = S.timeline = ''; $('form').reset(); $('formErr').hidden = true; show('welcome'); }
+function resetAll(){ if (lang !== DEFAULT_LANG) setLang(DEFAULT_LANG); S.group = S.com = null; S.capacity = S.timeline = ''; $('form').reset(); $('formErr').hidden = true; show('welcome'); }
 
 /* ---------------- 2. intro scenes ---------------- */
 const SVGNS = 'http://www.w3.org/2000/svg';
@@ -289,14 +310,14 @@ const SCENES = [
   { t:'s1t', a:'s1a', b:'s1b',
     left:`<svg viewBox="0 0 240 170" aria-hidden="true"><path d="M20 160h200" stroke="#9CA3AF" stroke-width="3"/><path d="M40 160 l0-20 h30 v-20 h30 v-20 h30 v-20 h30 v-20 h40 v100" fill="#D1D5DB"/>
       <g style="animation:climb 3.5s ease-in-out infinite alternate"><g transform="translate(50 108)"><circle cx="10" cy="-30" r="7" fill="#4B5563"/><path d="M10-23v22M10-1l-8 14M10-1l8 14M10-16l-10 6" stroke="#4B5563" stroke-width="4" stroke-linecap="round"/><rect x="10" y="-34" width="22" height="20" rx="5" fill="#C8B48A"/></g></g>
-      <text x="200" y="135" font-size="13" fill="#6B7280" text-anchor="middle">again and</text><text x="200" y="150" font-size="13" fill="#6B7280" text-anchor="middle">⟳ again</text></svg>`,
+      <text x="200" y="135" font-size="13" fill="#6B7280" text-anchor="middle">{{sv_again1}}</text><text x="200" y="150" font-size="13" fill="#6B7280" text-anchor="middle">{{sv_again2}}</text></svg>`,
     right:`<svg viewBox="0 0 240 170" aria-hidden="true"><path d="M20 160h200" stroke="#1B2A7A" stroke-width="3"/>
       <rect x="40" y="120" width="40" height="40" fill="#C9932B" opacity=".35"/><path d="M30 118 l30 18 l30-18z" fill="#1B2A7A"/>
       <rect x="95" y="20" width="34" height="140" rx="6" fill="#fff" stroke="#1B2A7A" stroke-width="3"/>
       <g clip-path="url(#clipE)"><g style="animation:up 1s linear infinite">${[0,1,2,3,4,5,6].map(i=>`<rect x="103" y="${30+i*20}" width="18" height="9" rx="2" fill="#D71920"/><circle cx="112" cy="${28+i*20}" r="3" fill="#C9932B"/>`).join('')}</g></g>
       <clipPath id="clipE"><rect x="95" y="20" width="34" height="140"/></clipPath>
       <path d="M129 28 h30 l20 30" stroke="#1B2A7A" stroke-width="6" fill="none" stroke-linecap="round"/>
-      <rect x="165" y="60" width="50" height="60" rx="6" fill="#1B2A7A"/><text x="190" y="95" font-size="12" fill="#fff" text-anchor="middle">Cleaner</text></svg>` },
+      <rect x="165" y="60" width="50" height="60" rx="6" fill="#1B2A7A"/><text x="190" y="95" font-size="12" fill="#fff" text-anchor="middle">{{sv_cleaner}}</text></svg>` },
   { t:'s2t', a:'s2a', b:'s2b',
     left:`<svg viewBox="0 0 240 170" aria-hidden="true"><g style="transform-origin:120px 70px;animation:rock 1.2s ease-in-out infinite"><ellipse cx="120" cy="70" rx="70" ry="14" fill="#D6C29A" stroke="#8B7355" stroke-width="3"/>${[0,1,2,3,4,5,6,7].map(i=>`<circle cx="${80+i*11}" cy="${66+(i%2)*4}" r="3.5" fill="#C9932B"/>`).join('')}</g>
       ${[0,1,2,3].map(i=>`<circle cx="${95+i*16}" cy="86" r="2.5" fill="#9CA3AF" style="animation:fall 1.2s ${i*.3}s linear infinite"/>`).join('')}
@@ -305,8 +326,8 @@ const SCENES = [
     right:`<svg viewBox="0 0 240 170" aria-hidden="true"><path d="M70 20 h60 l-15 25 h-30z" fill="#1B2A7A"/>${[0,1,2,3,4].map(i=>`<circle cx="${88+i*6}" cy="${14+(i%2)*3}" r="3" fill="#C9932B"/>`).join('')}
       <rect x="60" y="45" width="80" height="70" rx="8" fill="#fff" stroke="#1B2A7A" stroke-width="3"/><path d="M68 70 h64 M68 85 h64 M68 100 h64" stroke="#C7CDE0" stroke-width="3" stroke-dasharray="6 4" style="animation:flow .6s linear infinite"/>
       <path d="M140 95 q30 0 40 30" stroke="#C9932B" stroke-width="7" fill="none" stroke-dasharray="4 6" style="animation:flow .5s linear infinite"/>
-      <rect x="165" y="125" width="44" height="30" rx="4" fill="#C9932B"/><text x="187" y="166" font-size="11" fill="#1B2A7A" text-anchor="middle">clean</text>
-      <path d="M85 115 v20" stroke="#6B7280" stroke-width="5" stroke-dasharray="3 6" style="animation:flow .5s linear infinite"/><rect x="68" y="135" width="34" height="20" rx="3" fill="#9CA3AF"/><text x="85" y="166" font-size="11" fill="#6B7280" text-anchor="middle">stones</text>
+      <rect x="165" y="125" width="44" height="30" rx="4" fill="#C9932B"/><text x="187" y="166" font-size="11" fill="#1B2A7A" text-anchor="middle">{{sv_clean}}</text>
+      <path d="M85 115 v20" stroke="#6B7280" stroke-width="5" stroke-dasharray="3 6" style="animation:flow .5s linear infinite"/><rect x="68" y="135" width="34" height="20" rx="3" fill="#9CA3AF"/><text x="85" y="166" font-size="11" fill="#6B7280" text-anchor="middle">{{sv_stones}}</text>
       <text x="200" y="40" font-size="13" fill="#1B2A7A" font-weight="700" text-anchor="middle">⚡ t/hr</text></svg>` },
   { t:'s3t', a:'s3a', b:'s3b',
     left:`<svg viewBox="0 0 240 170" aria-hidden="true"><path d="M10 150h220" stroke="#9CA3AF" stroke-width="3"/><path d="M20 150 q100-26 200 0z" fill="#E2C26A"/>
@@ -317,7 +338,7 @@ const SCENES = [
       <rect x="95" y="20" width="50" height="130" rx="6" fill="#fff" stroke="#1B2A7A" stroke-width="3"/>${[0,1,2,3,4].map(i=>`<path d="M103 ${40+i*22} h34" stroke="#C9932B" stroke-width="6" stroke-dasharray="3 3"/>`).join('')}
       ${[0,1,2].map(i=>`<path d="M${108+i*12} 18 q4-8 0-14" stroke="#D71920" stroke-width="3" fill="none" stroke-linecap="round" style="animation:heat 1.4s ${i*.4}s ease-out infinite"/>`).join('')}
       <rect x="150" y="110" width="34" height="40" rx="4" fill="#1B2A7A"/><circle cx="167" cy="128" r="9" fill="none" stroke="#fff" stroke-width="3" style="transform-origin:167px 128px;animation:spin 1s linear infinite" stroke-dasharray="10 5"/>
-      <text x="60" y="80" font-size="13" fill="#1B2A7A" text-anchor="middle">☂ any</text><text x="60" y="96" font-size="13" fill="#1B2A7A" text-anchor="middle">weather</text></svg>` },
+      <text x="60" y="80" font-size="13" fill="#1B2A7A" text-anchor="middle">☂ any</text><text x="60" y="96" font-size="13" fill="#1B2A7A" text-anchor="middle">{{sv_weather}}</text></svg>` },
   { t:'s4t', a:'s4a', b:'s4b',
     left:`<svg viewBox="0 0 240 170" aria-hidden="true"><path d="M10 155h220" stroke="#9CA3AF" stroke-width="3"/>${[0,1,2,3,4,5].map(i=>[0,1,2].map(j=>`<rect x="${20+i*34+(j%2)*12}" y="${125-j*28}" width="30" height="28" rx="8" fill="${(i+j)%2?'#C8B48A':'#B8A276'}" stroke="#8B7355" stroke-width="1.5"/>`).join('')).join('')}
       <circle cx="200" cy="40" r="5" fill="#4B5563"/><path d="M195 40 l-6-4 M205 40 l6-4" stroke="#4B5563" stroke-width="2"/></svg>`,
@@ -332,7 +353,8 @@ function renderScene(){
   const sc = SCENES[sceneIdx];
   $('sceneTitle').textContent = t(sc.t);
   $('scene').innerHTML = '';
-  const mk = (cls, tag, svg, txt) => { const d = document.createElement('div'); d.className = 'panel ' + cls; const s = document.createElement('span'); s.className = 'tag'; s.textContent = tag; const p = document.createElement('p'); p.textContent = txt; d.append(s); d.insertAdjacentHTML('beforeend', svg); d.append(p); return d; };
+  const fill = svg => svg.replace(/\{\{(\w+)\}\}/g, (m, k) => t(k).replace(/[<>&]/g, ''));
+  const mk = (cls, tag, svg, txt) => { const d = document.createElement('div'); d.className = 'panel ' + cls; const s = document.createElement('span'); s.className = 'tag'; s.textContent = tag; const p = document.createElement('p'); p.textContent = txt; d.append(s); d.insertAdjacentHTML('beforeend', fill(svg)); d.append(p); return d; };
   $('scene').append(mk('without', t('without'), sc.left, t(sc.a)), mk('with', t('withNnep'), sc.right, t(sc.b)));
   $('dots').innerHTML = SCENES.map((_, i) => `<i class="${i === sceneIdx ? 'on' : ''}"></i>`).join('');
 }
@@ -349,16 +371,16 @@ function renderGroups(){
   S.data.groups.forEach(g => {
     const b = document.createElement('button'); b.type = 'button'; b.className = 'tile';
     b.innerHTML = grainIcon(g.key) + '<span><b></b><br><small></small></span>';
-    b.querySelector('b').textContent = g.title;
-    b.querySelector('small').textContent = g.commodities.length > 1 ? g.commodities.length + ' types' : '';
+    b.querySelector('b').textContent = tr(g.title);
+    b.querySelector('small').textContent = g.commodities.length > 1 ? t('types', { n: g.commodities.length }) : '';
     b.onclick = () => { S.group = g; if (g.commodities.length === 1) pickCom(g.commodities[0]); else { renderComs(); show('pick2'); } };
     box.append(b);
   });
 }
 function renderComs(){
-  $('pick2Title').textContent = t('whichOne', { group: S.group.short.toLowerCase() });
+  $('pick2Title').textContent = t('whichOne', { group: lower(tr(S.group.short)) });
   const box = $('commodities'); box.innerHTML = '';
-  S.group.commodities.forEach(c => { const b = document.createElement('button'); b.type = 'button'; b.className = 'tile small'; const x = document.createElement('b'); x.textContent = c.name; b.append(x); b.onclick = () => pickCom(c); box.append(b); });
+  S.group.commodities.forEach(c => { const b = document.createElement('button'); b.type = 'button'; b.className = 'tile small'; const x = document.createElement('b'); x.textContent = tr(c.name); b.append(x); b.onclick = () => pickCom(c); box.append(b); });
 }
 function pickCom(c){ S.com = c; S.capacity = ''; S.timeline = ''; renderContam(); show('contam'); }
 $('contamBack').onclick = () => show(S.group && S.group.commodities.length > 1 ? 'pick2' : 'pick');
@@ -376,13 +398,13 @@ const ICONS = {
 const KEYS = ['stones','dust','husk','straw','broken','seeds'];
 function presentKeys(){ const c = S.com.contaminants; const k = KEYS.filter(x => c[x]); if (c.other) k.push('other'); return k; }
 function renderContam(){
-  $('contamTitle').textContent = t('contamTitle', { c: S.com.name.toLowerCase() });
+  $('contamTitle').textContent = t('contamTitle', { c: lower(tr(S.com.name)) });
   const box = $('cgrid'); box.innerHTML = '';
   presentKeys().forEach((k, i) => {
     const d = document.createElement('div'); d.className = 'cc'; d.style.animationDelay = (i * .12) + 's';
     d.insertAdjacentHTML('beforeend', ICONS[k]);
     const b = document.createElement('b'); b.textContent = t('c_' + k);
-    const s = document.createElement('small'); s.textContent = k === 'other' ? S.com.contaminants.other : t('d_' + k);
+    const s = document.createElement('small'); s.textContent = k === 'other' ? tr(S.com.contaminants.other) : t('d_' + k);
     d.append(b, s); box.append(d);
   });
 }
@@ -397,7 +419,7 @@ function wrapLabel(parent, x, y, s, max, attrs){ const words = s.split(' '); con
 function drawPlant(){
   stopPlant();
   const svg = $('plantSvg'); svg.innerHTML = '';
-  $('plantTitle').textContent = t('plantTitle', { c: S.com.name });
+  $('plantTitle').textContent = t('plantTitle', { c: tr(S.com.name) });
   const plant = S.com.plant, n = plant.length, gap = 150;
   const vertical = $('plant').clientWidth < 620 || svg.parentNode.clientWidth < 620;
   svg.style.minWidth = vertical ? '0' : '640px';
@@ -409,8 +431,8 @@ function drawPlant(){
   svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
   const box = (a, c, wa, wc, attrs) => { const [x, y] = P(a - wa / 2, c - wc / 2); const [w, h] = vertical ? [wc, wa] : [wa, wc]; return el('rect', Object.assign({ x, y, width:w, height:h }, attrs), svg); };
   // input hopper + label
-  if (vertical) { el('path', { d:`M${LINE-40} 12 h80 l-22 34 h-36z`, fill:'#C9932B', opacity:.35, stroke:'#8B6A2B', 'stroke-width':2 }, svg); txt(svg, LINE + 60, 34, t('raw', { c: S.com.name }), { 'font-weight':700, 'text-anchor':'start' }); }
-  else { el('path', { d:`M${A0-45} 70 h90 l-25 40 h-40z`, fill:'#C9932B', opacity:.35, stroke:'#8B6A2B', 'stroke-width':2 }, svg); wrapLabel(svg, A0, 52, t('raw', { c: S.com.name }), 18, { 'font-weight':700 }); }
+  if (vertical) { el('path', { d:`M${LINE-40} 12 h80 l-22 34 h-36z`, fill:'#C9932B', opacity:.35, stroke:'#8B6A2B', 'stroke-width':2 }, svg); txt(svg, LINE + 60, 34, t('raw', { c: tr(S.com.name) }), { 'font-weight':700, 'text-anchor':'start' }); }
+  else { el('path', { d:`M${A0-45} 70 h90 l-25 40 h-40z`, fill:'#C9932B', opacity:.35, stroke:'#8B6A2B', 'stroke-width':2 }, svg); wrapLabel(svg, A0, 52, t('raw', { c: tr(S.com.name) }), 18, { 'font-weight':700 }); }
   const aEnd = A0 + (n + 1) * step;
   { const [x1, y1] = P(A0 - (vertical ? 20 : 0), LINE), [x2, y2] = P(aEnd, LINE); el('path', { d:`M${x1} ${y1} L${x2} ${y2}`, stroke:'#C7CDE0', 'stroke-width':10, 'stroke-linecap':'round' }, svg); }
   const layer = el('g', {}, svg); // particles go behind the machines
@@ -422,9 +444,9 @@ function drawPlant(){
     const [mw, mh] = vertical ? [70, 130] : [96, 80];
     box(a, LINE, vertical ? mw : mw, vertical ? mh : mh, { rx:10, fill: proc ? '#fff' : '#1B2A7A', stroke:'#1B2A7A', 'stroke-width':3 });
     const [lx, ly] = P(a, LINE);
-    wrapLabel(svg, lx, ly + (vertical ? -4 : -8), p.machine, vertical ? 15 : 13, { fill: proc ? '#1B2A7A' : '#fff', 'font-size':12, 'font-weight':700 });
-    const labels = p.removes.map(k => k === 'other' ? (S.com.contaminants.other.split(',')[0] || t('c_other')) : t('c_' + k));
-    const shown = labels.slice(0, 5); if (labels.length > 5) shown[4] = '+ ' + (labels.length - 4) + ' more';
+    wrapLabel(svg, lx, ly + (vertical ? -4 : -8), tr(p.machine), vertical ? 15 : 13, { fill: proc ? '#1B2A7A' : '#fff', 'font-size':12, 'font-weight':700 });
+    const labels = p.removes.map(k => k === 'other' ? (tr(S.com.contaminants.other).split(',')[0] || t('c_other')) : t('c_' + k));
+    const shown = labels.slice(0, 5); if (labels.length > 5) shown[4] = t('more', { n: labels.length - 4 });
     if (p.removes.length) {
       if (vertical) {
         el('path', { d:`M${LINE + 65} ${a} h35`, stroke:'#9CA3AF', 'stroke-width':3, 'stroke-dasharray':'4 4' }, svg);
@@ -439,11 +461,11 @@ function drawPlant(){
     } else if (proc) { const [px, py] = vertical ? [LINE + 75, a + 4] : [a, LINE + 62]; txt(svg, px, py, t('processing'), { 'font-size':11, fill:'#6B7280', 'text-anchor': vertical ? 'start' : 'middle' }); }
   });
   // output bin
-  if (vertical) { el('path', { d:`M${LINE-30} ${aEnd-20} h60 v44 l-30 18 l-30-18z`, fill:'#C9932B', stroke:'#8B6A2B', 'stroke-width':2 }, svg); txt(svg, LINE + 45, aEnd + 10, t('clean', { c: S.com.name }), { 'font-weight':700, fill:'#15803D', 'text-anchor':'start' }); }
-  else { el('path', { d:`M${aEnd-30} ${LINE-10} h60 v70 l-30 20 l-30-20z`, fill:'#C9932B', stroke:'#8B6A2B', 'stroke-width':2 }, svg); wrapLabel(svg, aEnd, LINE + 100, t('clean', { c: S.com.name }), 14, { 'font-weight':700, fill:'#15803D' }); }
+  if (vertical) { el('path', { d:`M${LINE-30} ${aEnd-20} h60 v44 l-30 18 l-30-18z`, fill:'#C9932B', stroke:'#8B6A2B', 'stroke-width':2 }, svg); txt(svg, LINE + 45, aEnd + 10, t('clean', { c: tr(S.com.name) }), { 'font-weight':700, fill:'#15803D', 'text-anchor':'start' }); }
+  else { el('path', { d:`M${aEnd-30} ${LINE-10} h60 v70 l-30 20 l-30-20z`, fill:'#C9932B', stroke:'#8B6A2B', 'stroke-width':2 }, svg); wrapLabel(svg, aEnd, LINE + 100, t('clean', { c: tr(S.com.name) }), 14, { 'font-weight':700, fill:'#15803D' }); }
   // legend
   const keys = presentKeys(); $('legend').innerHTML = '';
-  [['grain', S.com.name]].concat(keys.map(k => [k, k === 'other' ? S.com.contaminants.other : t('c_' + k)])).forEach(([k, l]) => { const s = document.createElement('span'); const i = document.createElement('i'); i.style.background = COLORS[k]; s.append(i, document.createTextNode(l)); $('legend').append(s); });
+  [['grain', tr(S.com.name)]].concat(keys.map(k => [k, k === 'other' ? tr(S.com.contaminants.other) : t('c_' + k)])).forEach(([k, l]) => { const s = document.createElement('span'); const i = document.createElement('i'); i.style.background = COLORS[k]; s.append(i, document.createTextNode(l)); $('legend').append(s); });
   // particles: drop in, ride the conveyor, leave at the machine that removes them
   const dropAt = {}; plant.forEach((p, i) => p.removes.forEach(k => { dropAt[k] = machineA[i]; }));
   particles = []; lastSpawn = 0; const t0 = performance.now(); const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -478,16 +500,18 @@ function photoFor(m){ const n = m.toLowerCase();
   if (n.includes('destoner')) return '/app/img/machine-destoner.png';
   return null; }
 const GEAR = `<svg viewBox="0 0 24 24" fill="none" stroke="#1B2A7A" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>`;
-function chipRow(box, options, key){ box.innerHTML = ''; options.forEach(o => { const b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.textContent = o; b.setAttribute('aria-pressed', String(S[key] === o)); b.onclick = () => { S[key] = o; box.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', String(x === b))); }; box.append(b); }); }
+function chipRow(box, options, key){ box.innerHTML = ''; options.forEach(o => { const b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.textContent = tr(o); b.setAttribute('aria-pressed', String(S[key] === o)); b.onclick = () => { S[key] = o; box.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', String(x === b))); }; box.append(b); }); }
 function renderMachines(){
   const box = $('mlist'); box.innerHTML = '';
   S.com.plant.forEach(p => {
     const d = document.createElement('div'); d.className = 'mc';
     const pic = document.createElement('div'); pic.className = 'pic'; const src = photoFor(p.machine);
     if (src) { const im = document.createElement('img'); im.src = src; im.alt = ''; pic.append(im); } else pic.innerHTML = GEAR;
-    const tx = document.createElement('div'); const b = document.createElement('b'); b.textContent = p.machine; const s = document.createElement('small');
-    s.textContent = p.removes.length ? t('removes') + ': ' + p.removes.map(k => k === 'other' ? S.com.contaminants.other : t('c_' + k).toLowerCase()).join(', ') : t('processing');
-    tx.append(b, s); d.append(pic, tx); box.append(d);
+    const tx = document.createElement('div'); const b = document.createElement('b'); b.textContent = tr(p.machine); const s = document.createElement('small');
+    s.textContent = p.removes.length ? t('removes') + ': ' + p.removes.map(k => k === 'other' ? tr(S.com.contaminants.other) : lower(t('c_' + k))).join(', ') : t('processing');
+    tx.append(b);
+    if (lang !== 'en' && tr(p.machine) !== p.machine) { const en = document.createElement('i'); en.className = 'en'; en.textContent = p.machine; tx.append(en); }
+    tx.append(s); d.append(pic, tx); box.append(d);
   });
   $('capQ').hidden = (S.com.skip || []).includes('capacity');
   chipRow($('capChips'), S.data.capacity, 'capacity');
@@ -509,14 +533,15 @@ $('form').onsubmit = async e => {
   if (!name) { err.textContent = t('errName'); err.hidden = false; f.name.focus(); return; }
   if (mobile.length < 10) { err.textContent = t('errMobile'); err.hidden = false; f.mobile.focus(); return; }
   const body = { name, mobile: f.mobile.value, city: f.city.value.trim(), group: S.group.key, commodity: S.com.name, plant: S.com.plant.map(p => p.machine),
-    contaminants: presentKeys(), capacity: S.capacity, timeline: S.timeline, sendCatalogue: f.sendCatalogue.checked };
+    contaminants: presentKeys(), capacity: S.capacity, timeline: S.timeline, sendCatalogue: f.sendCatalogue.checked,
+    language: (LANGS.find(l => l.code === lang) || {}).label || 'English' };
   const btn = $('submitBtn'); btn.disabled = true; btn.textContent = t('sending');
   let offline = false;
   try { const j = await post(body); if (!j.ok) { err.textContent = j.error || 'Error'; err.hidden = false; btn.disabled = false; btn.textContent = t('submit'); return; } }
   catch { const q = readQ(); q.push(body); writeQ(q); offline = true; }
   btn.disabled = false; btn.textContent = t('submit');
   $('thanksTitle').textContent = t('thanksTitle', { name });
-  $('thanksText').textContent = offline ? t('thanksOffline') : t(body.sendCatalogue && S.data.template ? 'thanksCat' : 'thanksNoCat', { c: S.com.name.toLowerCase() });
+  $('thanksText').textContent = offline ? t('thanksOffline') : t(body.sendCatalogue && S.data.template ? 'thanksCat' : 'thanksNoCat', { c: lower(tr(S.com.name)) });
   show('thanks');
   clearTimeout(window.__thx); window.__thx = setTimeout(resetAll, 30000);
 };
